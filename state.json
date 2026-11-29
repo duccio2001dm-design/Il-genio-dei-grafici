@@ -12,10 +12,10 @@
     "XAUUSD:pullback_long": 1793867315.0393622,
     "XAUUSD:overextension": 1795536711.1097145,
     "XAUUSD:squeeze": 1795724823.838205,
-    "BTCUSD:overextension": 1795326743.8440611,
+    "BTCUSD:overextension": 1795942376.5538547,
     "BTCUSD:squeeze": 1795782397.0303748
   },
-  "last_summary": 1795896476.5703459,
+  "last_summary": 1795942377.0779858,
   "update_offset": 917340068,
   "trade_journal": [
     {
@@ -3508,22 +3508,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-11-29T01:18:57.282484+00:00",
+    "last_cycle_started_at": "2026-11-29T08:52:51.213585+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-11-29T01:18:59.207788+00:00",
-        "last_candle_ts": 1795914000000,
-        "data_age_minutes": 4.0,
-        "price": 59150.73,
-        "signals_detected": 0
+        "checked_at": "2026-11-29T08:52:56.026308+00:00",
+        "last_candle_ts": 1795941000000,
+        "data_age_minutes": 7.9,
+        "price": 58733.79,
+        "signals_detected": 2
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-11-29T01:18:59.212537+00:00"
+        "checked_at": "2026-11-29T08:52:56.553961+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-11-29T01:18:59.212550+00:00",
+    "last_cycle_completed_at": "2026-11-29T08:52:57.078040+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -3765,6 +3765,11 @@
         "from": "2026-11-28T20:07+00:00",
         "to": "2026-11-29T01:18+00:00",
         "minutes": 311
+      },
+      {
+        "from": "2026-11-29T01:18+00:00",
+        "to": "2026-11-29T08:52+00:00",
+        "minutes": 454
       }
     ],
     "cycles": [
@@ -3958,6 +3963,10 @@
       },
       {
         "at": "2026-11-29T01:18+00:00",
+        "trigger": "schedule"
+      },
+      {
+        "at": "2026-11-29T08:52+00:00",
         "trigger": "schedule"
       }
     ],
@@ -5783,6 +5792,57 @@
         "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
       ],
       "plan": null
+    },
+    {
+      "observed_at": "2026-11-29T08:52:56.553868+00:00",
+      "candle_ts": 1795941000000,
+      "symbol": "BTCUSD",
+      "key": "overextension",
+      "title": "Prezzo molto esteso al ribasso",
+      "direction": "neutro",
+      "score": 45,
+      "decision": "sent",
+      "detail": "invio Telegram confermato",
+      "price": 58733.79,
+      "atr_15m": 172.326366683524,
+      "ema20_15m": 59253.12475913351,
+      "candle_range_atr": 1.6106066955483447,
+      "data_age_minutes": 7.9,
+      "reasons": [
+        "Il prezzo dista 3.0 ATR dalla EMA20 sui 15m",
+        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
+        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-11-29T08:52:56.553939+00:00",
+      "candle_ts": 1795941000000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 58733.79,
+      "atr_15m": 172.326366683524,
+      "ema20_15m": 59253.12475913351,
+      "candle_range_atr": 1.6106066955483447,
+      "data_age_minutes": 7.9,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 68 a 58",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 58733.79,
+        "sl": 59636.31791000506,
+        "tp1": 57831.26208999494,
+        "tp2": 56928.73417998988,
+        "structural_target": 58607.424999999996,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.14R: meno di mezzo R di spazio utile."
+      }
     }
   ],
   "oracle": {
@@ -6050,7 +6110,5 @@
       }
     ]
   },
-  "pending_notices": [
-    "\u23f1\ufe0f <b>Il bot \u00e8 rimasto fermo 5 ore e 11 minuti</b>\nDalle 28/11 20:07 alle 01:18 UTC.\nGli esiti delle operazioni aperte sono stati recuperati; eventuali segnali di quel periodo sono persi."
-  ]
+  "pending_notices": []
 }
