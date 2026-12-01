@@ -1,7 +1,7 @@
 {
   "last_alerts": {
     "BTCUSD:pullback_long": 1793867314.3126047,
-    "BTCUSD:level_approach": 1796053471.0099971,
+    "BTCUSD:level_approach": 1796105417.596203,
     "XAUUSD:level_approach": 1795692140.2003841,
     "XAUUSD:breakout_short": 1795536711.1098022,
     "BTCUSD:breakout_long": 1791733766.012543,
@@ -15,7 +15,7 @@
     "BTCUSD:overextension": 1795994336.996336,
     "BTCUSD:squeeze": 1795782397.0303748
   },
-  "last_summary": 1796053471.7517028,
+  "last_summary": 1796105418.387619,
   "update_offset": 917340068,
   "trade_journal": [
     {
@@ -3554,44 +3554,44 @@
       "money_at_risk": 10.0,
       "entry_ts": 1796051700000,
       "created_at": 1796053470.5231926,
-      "status": "open",
+      "status": "sl",
       "tp1_hit": false,
       "tp2_hit": false,
       "risk_per_unit": 1364.5771394726762,
-      "mfe_units": 0.0,
-      "mae_units": 0.0,
-      "mfe_r": 0.0,
-      "mae_r": 0.0,
+      "mfe_units": 804.4599999999991,
+      "mae_units": 1829.2099999999991,
+      "mfe_r": 0.589530614818062,
+      "mae_r": 1.3404958555196627,
       "tp1_ts": null,
-      "last_checked_ts": 1796051700000,
-      "outcome_ts": null,
-      "outcome_note": null,
+      "last_checked_ts": 1796090400000,
+      "outcome_ts": 1796091300000,
+      "outcome_note": "Stop raggiunto sulla candela 15m.",
       "shadow": false,
       "be_hit": false,
-      "managed_r": null
+      "managed_r": -1.0
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-11-30T15:44:26.948519+00:00",
+    "last_cycle_started_at": "2026-12-01T06:10:13.991230+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-11-30T15:44:30.008146+00:00",
-        "last_candle_ts": 1796051700000,
-        "data_age_minutes": 14.5,
-        "price": 58581.1,
-        "signals_detected": 3
+        "checked_at": "2026-12-01T06:10:16.594133+00:00",
+        "last_candle_ts": 1796103900000,
+        "data_age_minutes": 10.3,
+        "price": 60364.86,
+        "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-11-30T15:44:31.278588+00:00",
-        "last_candle_ts": 1796051700000,
-        "data_age_minutes": 14.5,
-        "price": 3638.38205,
+        "checked_at": "2026-12-01T06:10:17.924681+00:00",
+        "last_candle_ts": 1796103900000,
+        "data_age_minutes": 10.3,
+        "price": 3630.74447,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-11-30T15:44:31.751747+00:00",
+    "last_cycle_completed_at": "2026-12-01T06:10:18.387673+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -3858,6 +3858,11 @@
         "from": "2026-11-30T04:18+00:00",
         "to": "2026-11-30T15:44+00:00",
         "minutes": 685
+      },
+      {
+        "from": "2026-11-30T15:44+00:00",
+        "to": "2026-12-01T06:10+00:00",
+        "minutes": 866
       }
     ],
     "cycles": [
@@ -4071,6 +4076,10 @@
       },
       {
         "at": "2026-11-30T15:44+00:00",
+        "trigger": "schedule"
+      },
+      {
+        "at": "2026-12-01T06:10+00:00",
         "trigger": "schedule"
       }
     ],
@@ -6102,10 +6111,65 @@
         "structural_target": 58677.767499999994,
         "warning": null
       }
+    },
+    {
+      "observed_at": "2026-12-01T06:10:17.596213+00:00",
+      "candle_ts": 1796103900000,
+      "symbol": "BTCUSD",
+      "key": "level_approach",
+      "title": "Prezzo sul resistenza a 60.451,5",
+      "direction": "neutro",
+      "score": 62,
+      "decision": "sent",
+      "detail": "invio Telegram confermato",
+      "price": 60364.86,
+      "atr_15m": 247.82714181986324,
+      "ema20_15m": 60150.71962609408,
+      "candle_range_atr": 0.9713625320949765,
+      "data_age_minutes": 10.3,
+      "reasons": [
+        "Livello costruito su 10 tocchi (max 24h)",
+        "Distanza attuale: 86,7, meno di mezzo ATR",
+        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
+      ],
+      "plan": null
     }
   ],
   "oracle": {
-    "pending": [],
+    "pending": [
+      {
+        "symbol": "BTCUSD",
+        "ts": 1796103900000,
+        "price": 60364.86,
+        "h": {
+          "1h": {
+            "p_up": 0.4922,
+            "lean": "none",
+            "b80": [
+              60013.95,
+              60713.14
+            ],
+            "b50": [
+              60194.77,
+              60538.8
+            ]
+          },
+          "4h": {
+            "p_up": 0.4801,
+            "lean": "none",
+            "b80": [
+              59592.95,
+              61126.44
+            ],
+            "b50": [
+              60012.99,
+              60733.0
+            ]
+          }
+        },
+        "done": []
+      }
+    ],
     "score": {
       "BTCUSD:1h": {
         "n": 15,
