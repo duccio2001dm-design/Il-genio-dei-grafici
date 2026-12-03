@@ -8,7 +8,7 @@
     "XAUUSD:breakout_long": 1795994337.739251,
     "XAUUSD:pullback_short": 1795598183.1801212,
     "BTCUSD:breakout_short": 1796053470.5231476,
-    "BTCUSD:pullback_short": 1795598182.3646328,
+    "BTCUSD:pullback_short": 1796329857.8406682,
     "XAUUSD:pullback_long": 1793867315.0393622,
     "XAUUSD:overextension": 1795994337.7391832,
     "XAUUSD:squeeze": 1795724823.838205,
@@ -3569,29 +3569,61 @@
       "shadow": false,
       "be_hit": false,
       "managed_r": -1.0
+    },
+    {
+      "id": "BTCUSD|pullback_short|1796328900000|52325.30000000",
+      "symbol": "BTCUSD",
+      "signal_key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 76,
+      "entry": 52325.3,
+      "sl": 54422.147586123596,
+      "tp1": 50228.45241387641,
+      "tp2": 48131.60482775282,
+      "structural_target": 50730.05,
+      "size_units": 0.004769063839535821,
+      "money_at_risk": 10.0,
+      "entry_ts": 1796328900000,
+      "created_at": 1796329857.8407085,
+      "status": "open",
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "risk_per_unit": 2096.847586123593,
+      "mfe_units": 0.0,
+      "mae_units": 0.0,
+      "mfe_r": 0.0,
+      "mae_r": 0.0,
+      "tp1_ts": null,
+      "last_checked_ts": 1796328900000,
+      "outcome_ts": null,
+      "outcome_note": null,
+      "shadow": false,
+      "be_hit": false,
+      "managed_r": null
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-03T20:25:34.385440+00:00",
+    "last_cycle_started_at": "2026-12-03T20:30:56.216317+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-03T20:25:35.709101+00:00",
-        "last_candle_ts": 1796328000000,
-        "data_age_minutes": 10.6,
-        "price": 53300.28,
-        "signals_detected": 0
+        "checked_at": "2026-12-03T20:30:57.482287+00:00",
+        "last_candle_ts": 1796328900000,
+        "data_age_minutes": 1.0,
+        "price": 52325.3,
+        "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-03T20:25:35.900451+00:00",
-        "last_candle_ts": 1796328000000,
-        "data_age_minutes": 10.6,
-        "price": 3755.14041,
+        "checked_at": "2026-12-03T20:30:58.005007+00:00",
+        "last_candle_ts": 1796328900000,
+        "data_age_minutes": 1.0,
+        "price": 3748.93906,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-03T20:25:35.900523+00:00",
+    "last_cycle_completed_at": "2026-12-03T20:30:58.005085+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -4135,6 +4167,10 @@
       },
       {
         "at": "2026-12-03T20:25+00:00",
+        "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-03T20:30+00:00",
         "trigger": "workflow_dispatch"
       }
     ],
@@ -6215,6 +6251,38 @@
         "tp2": 3587.528089062521,
         "structural_target": 3634.7791866666666,
         "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.19R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-03T20:30:57.840756+00:00",
+      "candle_ts": 1796328900000,
+      "symbol": "BTCUSD",
+      "key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 76,
+      "decision": "sent",
+      "detail": "invio Telegram confermato",
+      "price": 52325.3,
+      "atr_15m": 829.8252870786516,
+      "ema20_15m": 52508.99848389738,
+      "candle_range_atr": 1.5334071157069888,
+      "data_age_minutes": 1.0,
+      "reasons": [
+        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
+        "Chiusura nella parte bassa della candela (84% del range)",
+        "RSI a 47: rimbalzo tecnico, non ipercomprato",
+        "1h coerente (ribassista)",
+        "4h coerente (ribassista)",
+        "ADX 15m a 32: il movimento ha ancora direzionalita'"
+      ],
+      "plan": {
+        "entry": 52325.3,
+        "sl": 54422.147586123596,
+        "tp1": 50228.45241387641,
+        "tp2": 48131.60482775282,
+        "structural_target": 50730.05,
+        "warning": null
       }
     }
   ],
