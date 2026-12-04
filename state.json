@@ -1,7 +1,7 @@
 {
   "last_alerts": {
     "BTCUSD:pullback_long": 1793867314.3126047,
-    "BTCUSD:level_approach": 1796105417.596203,
+    "BTCUSD:level_approach": 1796368551.5516272,
     "XAUUSD:level_approach": 1796366748.4203367,
     "XAUUSD:breakout_short": 1795536711.1098022,
     "BTCUSD:breakout_long": 1791733766.012543,
@@ -3622,12 +3622,12 @@
       "tp1_hit": false,
       "tp2_hit": false,
       "risk_per_unit": 933.2289755677775,
-      "mfe_units": 597.489999999998,
+      "mfe_units": 872.1100000000006,
       "mae_units": 784.7699999999968,
-      "mfe_r": 0.6402394435261554,
+      "mfe_r": 0.9345080605425993,
       "mae_r": 0.8409190247468923,
       "tp1_ts": null,
-      "last_checked_ts": 1796366700000,
+      "last_checked_ts": 1796367600000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -3636,26 +3636,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-04T07:10:49.020139+00:00",
+    "last_cycle_started_at": "2026-12-04T07:15:49.201461+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-04T07:10:50.832536+00:00",
-        "last_candle_ts": 1796366700000,
-        "data_age_minutes": 10.8,
-        "price": 51380.09,
+        "checked_at": "2026-12-04T07:15:51.005841+00:00",
+        "last_candle_ts": 1796367600000,
+        "data_age_minutes": 0.9,
+        "price": 50961.88,
         "signals_detected": 2
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-04T07:10:51.092516+00:00",
-        "last_candle_ts": 1796366700000,
-        "data_age_minutes": 10.9,
-        "price": 3646.82809,
-        "signals_detected": 1
+        "checked_at": "2026-12-04T07:15:51.839648+00:00",
+        "last_candle_ts": 1796367600000,
+        "data_age_minutes": 0.9,
+        "price": 3638.30742,
+        "signals_detected": 2
       }
     },
-    "last_cycle_completed_at": "2026-12-04T07:10:51.092601+00:00",
+    "last_cycle_completed_at": "2026-12-04T07:15:51.839788+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -4719,6 +4719,10 @@
       },
       {
         "at": "2026-12-04T07:10+00:00",
+        "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-04T07:15+00:00",
         "trigger": "workflow_dispatch"
       }
     ],
@@ -11566,6 +11570,101 @@
         "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
       ],
       "plan": null
+    },
+    {
+      "observed_at": "2026-12-04T07:15:51.551639+00:00",
+      "candle_ts": 1796367600000,
+      "symbol": "BTCUSD",
+      "key": "level_approach",
+      "title": "Prezzo sul supporto a 50.785,2",
+      "direction": "neutro",
+      "score": 62,
+      "decision": "sent",
+      "detail": "invio Telegram confermato",
+      "price": 50961.88,
+      "atr_15m": 553.6196553965157,
+      "ema20_15m": 51872.616918312146,
+      "candle_range_atr": 0.8531850258490105,
+      "data_age_minutes": 0.9,
+      "reasons": [
+        "Livello costruito su 3 tocchi (min 24h)",
+        "Distanza attuale: 176,7, meno di mezzo ATR",
+        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-04T07:15:51.551735+00:00",
+      "candle_ts": 1796367600000,
+      "symbol": "BTCUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "one_alert_per_kind",
+      "detail": "avviso della stessa categoria gia' inviato nel ciclo",
+      "price": 50961.88,
+      "atr_15m": 553.6196553965157,
+      "ema20_15m": 51872.616918312146,
+      "candle_range_atr": 0.8531850258490105,
+      "data_age_minutes": 0.9,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: ribassista"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-04T07:15:51.839764+00:00",
+      "candle_ts": 1796367600000,
+      "symbol": "XAUUSD",
+      "key": "overextension",
+      "title": "Prezzo molto esteso al ribasso",
+      "direction": "neutro",
+      "score": 45,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 3638.30742,
+      "atr_15m": 9.525309603727468,
+      "ema20_15m": 3672.7378360801335,
+      "candle_range_atr": 1.3408803001009015,
+      "data_age_minutes": 0.9,
+      "reasons": [
+        "Il prezzo dista 3.6 ATR dalla EMA20 sui 15m",
+        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
+        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-04T07:15:51.839776+00:00",
+      "candle_ts": 1796367600000,
+      "symbol": "XAUUSD",
+      "key": "breakout_short",
+      "title": "Rottura al ribasso del range",
+      "direction": "short",
+      "score": 41,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3638.30742,
+      "atr_15m": 9.525309603727468,
+      "ema20_15m": 3672.7378360801335,
+      "candle_range_atr": 1.3408803001009015,
+      "data_age_minutes": 0.9,
+      "reasons": [
+        "Chiusura sotto il minimo delle ultime 40 candele da 15m",
+        "Candela ampia 1.3 volte l'ATR: c'e' partecipazione dietro la rottura",
+        "4h in contrasto (rialzista debole)"
+      ],
+      "plan": {
+        "entry": 3638.30742,
+        "sl": 3699.271724801864,
+        "tp1": 3577.3431151981363,
+        "tp2": 3516.3788103962725,
+        "structural_target": 3612.1010200000005,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.43R: meno di mezzo R di spazio utile."
+      }
     }
   ],
   "oracle": {
