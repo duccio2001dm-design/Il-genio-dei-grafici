@@ -3627,7 +3627,7 @@
       "mfe_r": 1.9061345570820283,
       "mae_r": 0.9710264294447944,
       "tp1_ts": 1796370300000,
-      "last_checked_ts": 1796398200000,
+      "last_checked_ts": 1796399100000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -3660,7 +3660,7 @@
       "mfe_r": 0.22789073319604244,
       "mae_r": 0.9767514819196932,
       "tp1_ts": null,
-      "last_checked_ts": 1796398200000,
+      "last_checked_ts": 1796399100000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -3692,7 +3692,7 @@
       "mfe_r": 0.30945928940739154,
       "mae_r": 0.9647973643308559,
       "tp1_ts": null,
-      "last_checked_ts": 1796398200000,
+      "last_checked_ts": 1796399100000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -3751,12 +3751,12 @@
       "tp1_hit": false,
       "tp2_hit": false,
       "risk_per_unit": 84.56801585793346,
-      "mfe_units": 25.17928000000029,
+      "mfe_units": 30.06743000000006,
       "mae_units": 12.175850000000082,
-      "mfe_r": 0.2977399876839866,
+      "mfe_r": 0.35554139109176447,
       "mae_r": 0.14397700923306983,
       "tp1_ts": null,
-      "last_checked_ts": 1796398200000,
+      "last_checked_ts": 1796399100000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": true,
@@ -3784,11 +3784,11 @@
       "tp2_hit": false,
       "risk_per_unit": 1725.9151525387933,
       "mfe_units": 497.09999999999854,
-      "mae_units": 151.3000000000029,
+      "mae_units": 249.66999999999825,
       "mfe_r": 0.28802111115878,
-      "mae_r": 0.08766363733318121,
+      "mae_r": 0.1446594866687031,
       "tp1_ts": null,
-      "last_checked_ts": 1796398200000,
+      "last_checked_ts": 1796399100000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -3797,26 +3797,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-04T15:55:42.994454+00:00",
+    "last_cycle_started_at": "2026-12-04T16:01:16.737923+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-04T15:55:44.455759+00:00",
-        "last_candle_ts": 1796398200000,
-        "data_age_minutes": 10.7,
-        "price": 51056.95,
-        "signals_detected": 0
+        "checked_at": "2026-12-04T16:01:18.768024+00:00",
+        "last_candle_ts": 1796399100000,
+        "data_age_minutes": 1.3,
+        "price": 51057.58,
+        "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-04T15:55:44.739505+00:00",
-        "last_candle_ts": 1796398200000,
-        "data_age_minutes": 10.7,
-        "price": 3730.28505,
+        "checked_at": "2026-12-04T16:01:19.063359+00:00",
+        "last_candle_ts": 1796399100000,
+        "data_age_minutes": 1.3,
+        "price": 3734.44463,
         "signals_detected": 2
       }
     },
-    "last_cycle_completed_at": "2026-12-04T15:55:44.739690+00:00",
+    "last_cycle_completed_at": "2026-12-04T16:01:19.063553+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -5296,6 +5296,10 @@
       },
       {
         "at": "2026-12-04T15:55+00:00",
+        "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-04T16:01+00:00",
         "trigger": "workflow_dispatch"
       }
     ],
@@ -16368,44 +16372,92 @@
         "structural_target": 3752.9085,
         "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.21R: meno di mezzo R di spazio utile."
       }
+    },
+    {
+      "observed_at": "2026-12-04T16:01:18.773104+00:00",
+      "candle_ts": 1796399100000,
+      "symbol": "BTCUSD",
+      "key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 70,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 51057.58,
+      "atr_15m": 585.5921175020906,
+      "ema20_15m": 51384.180974307135,
+      "candle_range_atr": 0.9160300898313974,
+      "data_age_minutes": 1.3,
+      "reasons": [
+        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
+        "Chiusura nella parte bassa della candela (62% del range)",
+        "RSI a 45: rimbalzo tecnico, non ipercomprato",
+        "1h coerente (ribassista)",
+        "4h coerente (ribassista)"
+      ],
+      "plan": {
+        "entry": 51057.58,
+        "sl": 52861.72763525063,
+        "tp1": 49253.43236474937,
+        "tp2": 47449.284729498744,
+        "structural_target": 50812.81,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.14R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-04T16:01:19.063519+00:00",
+      "candle_ts": 1796399100000,
+      "symbol": "XAUUSD",
+      "key": "overextension",
+      "title": "Prezzo molto esteso al rialzo",
+      "direction": "neutro",
+      "score": 45,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 3734.44463,
+      "atr_15m": 14.348626750466329,
+      "ema20_15m": 3696.18842699632,
+      "candle_range_atr": 0.6890763953894425,
+      "data_age_minutes": 1.3,
+      "reasons": [
+        "Il prezzo dista 2.7 ATR dalla EMA20 sui 15m",
+        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
+        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-04T16:01:19.063531+00:00",
+      "candle_ts": 1796399100000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bull",
+      "title": "Divergenza rialzista sull'RSI",
+      "direction": "long",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3734.44463,
+      "atr_15m": 14.348626750466329,
+      "ema20_15m": 3696.18842699632,
+      "candle_range_atr": 0.6890763953894425,
+      "data_age_minutes": 1.3,
+      "reasons": [
+        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
+        "RSI passato da 29 a 40",
+        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3734.44463,
+        "sl": 3624.059396624767,
+        "tp1": 3844.829863375233,
+        "tp2": 3955.215096750466,
+        "structural_target": 3759.97719,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.23R: meno di mezzo R di spazio utile."
+      }
     }
   ],
   "oracle": {
     "pending": [
-      {
-        "symbol": "BTCUSD",
-        "ts": 1796384700000,
-        "price": 51029.68,
-        "h": {
-          "1h": {
-            "p_up": 0.5148,
-            "lean": "none",
-            "b80": [
-              50324.17,
-              51735.54
-            ],
-            "b50": [
-              50687.0,
-              51381.5
-            ]
-          },
-          "4h": {
-            "p_up": 0.5284,
-            "lean": "none",
-            "b80": [
-              49367.5,
-              52702.7
-            ],
-            "b50": [
-              50267.82,
-              51834.28
-            ]
-          }
-        },
-        "done": [
-          "1h"
-        ]
-      },
       {
         "symbol": "BTCUSD",
         "ts": 1796388300000,
@@ -16504,27 +16556,61 @@
             ]
           }
         },
+        "done": [
+          "1h"
+        ]
+      },
+      {
+        "symbol": "BTCUSD",
+        "ts": 1796399100000,
+        "price": 51057.58,
+        "h": {
+          "1h": {
+            "p_up": 0.5476,
+            "lean": "up",
+            "b80": [
+              50139.78,
+              51979.69
+            ],
+            "b50": [
+              50611.3,
+              51516.7
+            ]
+          },
+          "4h": {
+            "p_up": 0.5595,
+            "lean": "up",
+            "b80": [
+              49491.68,
+              52630.64
+            ],
+            "b50": [
+              50340.23,
+              51814.48
+            ]
+          }
+        },
         "done": []
       }
     ],
     "score": {
       "BTCUSD:1h": {
-        "n": 36,
+        "n": 37,
         "hits": 14,
-        "brier": 9.28214586,
+        "brier": 9.55254586,
         "lean_n": 15,
         "lean_hits": 7,
-        "in80": 27,
-        "in50": 17
+        "in80": 28,
+        "in50": 18
       },
       "BTCUSD:4h": {
-        "n": 33,
-        "hits": 14,
-        "brier": 8.440983740000002,
+        "n": 34,
+        "hits": 15,
+        "brier": 8.663390300000001,
         "lean_n": 18,
         "lean_hits": 8,
-        "in80": 28,
-        "in50": 13
+        "in80": 29,
+        "in50": 14
       }
     },
     "history": [
@@ -17077,6 +17163,22 @@
         "ts": 1796391900000,
         "h": "1h",
         "p_up": 0.5199,
+        "up": 0,
+        "in80": 1
+      },
+      {
+        "symbol": "BTCUSD",
+        "ts": 1796384700000,
+        "h": "4h",
+        "p_up": 0.5284,
+        "up": 1,
+        "in80": 1
+      },
+      {
+        "symbol": "BTCUSD",
+        "ts": 1796395500000,
+        "h": "1h",
+        "p_up": 0.52,
         "up": 0,
         "in80": 1
       }
