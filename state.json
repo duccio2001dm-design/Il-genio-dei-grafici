@@ -2,7 +2,7 @@
   "last_alerts": {
     "BTCUSD:pullback_long": 1793867314.3126047,
     "BTCUSD:level_approach": 1796105417.596203,
-    "XAUUSD:level_approach": 1796360732.1479313,
+    "XAUUSD:level_approach": 1796366748.4203367,
     "XAUUSD:breakout_short": 1795536711.1098022,
     "BTCUSD:breakout_long": 1791733766.012543,
     "XAUUSD:breakout_long": 1795994337.739251,
@@ -3623,11 +3623,11 @@
       "tp2_hit": false,
       "risk_per_unit": 933.2289755677775,
       "mfe_units": 0.0,
-      "mae_units": 0.0,
+      "mae_units": 784.7699999999968,
       "mfe_r": 0.0,
-      "mae_r": 0.0,
+      "mae_r": 0.8409190247468923,
       "tp1_ts": null,
-      "last_checked_ts": 1796364900000,
+      "last_checked_ts": 1796365800000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -3636,26 +3636,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-04T06:40:40.203623+00:00",
+    "last_cycle_started_at": "2026-12-04T06:45:45.660842+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-04T06:40:41.536233+00:00",
-        "last_candle_ts": 1796364900000,
-        "data_age_minutes": 10.7,
-        "price": 51779.86,
-        "signals_detected": 2
+        "checked_at": "2026-12-04T06:45:47.627274+00:00",
+        "last_candle_ts": 1796365800000,
+        "data_age_minutes": 0.8,
+        "price": 52430.52,
+        "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-04T06:40:41.713839+00:00",
-        "last_candle_ts": 1796364900000,
-        "data_age_minutes": 10.7,
-        "price": 3645.53275,
-        "signals_detected": 1
+        "checked_at": "2026-12-04T06:45:47.914120+00:00",
+        "last_candle_ts": 1796365800000,
+        "data_age_minutes": 0.8,
+        "price": 3647.34335,
+        "signals_detected": 2
       }
     },
-    "last_cycle_completed_at": "2026-12-04T06:40:41.713965+00:00",
+    "last_cycle_completed_at": "2026-12-04T06:45:48.420405+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -4695,6 +4695,10 @@
       },
       {
         "at": "2026-12-04T06:40+00:00",
+        "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-04T06:45+00:00",
         "trigger": "workflow_dispatch"
       }
     ],
@@ -11117,6 +11121,72 @@
         "Il prezzo dista 3.9 ATR dalla EMA20 sui 15m",
         "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
         "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-04T06:45:47.632811+00:00",
+      "candle_ts": 1796365800000,
+      "symbol": "BTCUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 52430.52,
+      "atr_15m": 505.6351624716991,
+      "ema20_15m": 52030.420168907636,
+      "candle_range_atr": 1.5434448747295717,
+      "data_age_minutes": 0.8,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: ribassista"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-04T06:45:47.914201+00:00",
+      "candle_ts": 1796365800000,
+      "symbol": "XAUUSD",
+      "key": "overextension",
+      "title": "Prezzo molto esteso al ribasso",
+      "direction": "neutro",
+      "score": 45,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 3647.34335,
+      "atr_15m": 9.603248889530082,
+      "ema20_15m": 3679.4709325521853,
+      "candle_range_atr": 1.1117560445236747,
+      "data_age_minutes": 0.8,
+      "reasons": [
+        "Il prezzo dista 3.3 ATR dalla EMA20 sui 15m",
+        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
+        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-04T06:45:48.420346+00:00",
+      "candle_ts": 1796365800000,
+      "symbol": "XAUUSD",
+      "key": "level_approach",
+      "title": "Prezzo sul resistenza a 3.650,41",
+      "direction": "neutro",
+      "score": 62,
+      "decision": "sent",
+      "detail": "invio Telegram confermato",
+      "price": 3647.34335,
+      "atr_15m": 9.603248889530082,
+      "ema20_15m": 3679.4709325521853,
+      "candle_range_atr": 1.1117560445236747,
+      "data_age_minutes": 0.8,
+      "reasons": [
+        "Livello costruito su 17 tocchi (min 24h)",
+        "Distanza attuale: 3,06, meno di mezzo ATR",
+        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
       ],
       "plan": null
     }
