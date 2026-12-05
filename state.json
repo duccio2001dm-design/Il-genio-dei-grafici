@@ -4021,22 +4021,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-05T07:15:45.174858+00:00",
+    "last_cycle_started_at": "2026-12-05T07:20:40.775347+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-05T07:15:46.453649+00:00",
+        "checked_at": "2026-12-05T07:20:42.243267+00:00",
         "last_candle_ts": 1796454000000,
-        "data_age_minutes": 0.8,
+        "data_age_minutes": 5.7,
         "price": 44799.67,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-05T07:15:46.458420+00:00"
+        "checked_at": "2026-12-05T07:20:42.250925+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-05T07:15:46.458429+00:00",
+    "last_cycle_completed_at": "2026-12-05T07:20:42.250939+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -6260,6 +6260,10 @@
       },
       {
         "at": "2026-12-05T07:15+00:00",
+        "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-05T07:20+00:00",
         "trigger": "workflow_dispatch"
       }
     ],
@@ -21023,6 +21027,38 @@
       "ema20_15m": 44679.55598515107,
       "candle_range_atr": 0.43022878064516257,
       "data_age_minutes": 0.8,
+      "reasons": [
+        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
+        "Chiusura nella parte bassa della candela (68% del range)",
+        "RSI a 49: rimbalzo tecnico, non ipercomprato",
+        "1h coerente (ribassista)",
+        "4h coerente (ribassista)",
+        "ADX 15m a 30: il movimento ha ancora direzionalita'"
+      ],
+      "plan": {
+        "entry": 44799.67,
+        "sl": 45373.02000487123,
+        "tp1": 44226.31999512877,
+        "tp2": 43652.96999025754,
+        "structural_target": 41679.0,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-05T07:20:42.250890+00:00",
+      "candle_ts": 1796454000000,
+      "symbol": "BTCUSD",
+      "key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 76,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 44799.67,
+      "atr_15m": 658.5333495707531,
+      "ema20_15m": 44679.55598515107,
+      "candle_range_atr": 0.43022878064516257,
+      "data_age_minutes": 5.7,
       "reasons": [
         "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
         "Chiusura nella parte bassa della candela (68% del range)",
