@@ -8,7 +8,7 @@
     "XAUUSD:breakout_long": 1796411749.3956928,
     "XAUUSD:pullback_short": 1795598183.1801212,
     "BTCUSD:breakout_short": 1796475666.071766,
-    "BTCUSD:pullback_short": 1796481945.0499852,
+    "BTCUSD:pullback_short": 1796490947.8801837,
     "XAUUSD:pullback_long": 1793867315.0393622,
     "XAUUSD:overextension": 1796411749.0515583,
     "XAUUSD:squeeze": 1796380257.7416255,
@@ -4077,7 +4077,7 @@
       "mfe_r": 0.11517996867343792,
       "mae_r": 0.6703305932911279,
       "tp1_ts": null,
-      "last_checked_ts": 1796489100000,
+      "last_checked_ts": 1796490000000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -4105,11 +4105,43 @@
       "tp2_hit": false,
       "risk_per_unit": 1572.4061094079298,
       "mfe_units": 1000.2999999999956,
-      "mae_units": 472.1399999999994,
+      "mae_units": 513.0999999999985,
       "mfe_r": 0.6361588103830546,
-      "mae_r": 0.3002659409519707,
+      "mae_r": 0.3263151910502307,
       "tp1_ts": null,
-      "last_checked_ts": 1796489100000,
+      "last_checked_ts": 1796490000000,
+      "outcome_ts": null,
+      "outcome_note": null,
+      "shadow": false,
+      "be_hit": false,
+      "managed_r": null
+    },
+    {
+      "id": "BTCUSD|pullback_short|1796490000000|43037.57000000",
+      "symbol": "BTCUSD",
+      "signal_key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 76,
+      "entry": 43037.57,
+      "sl": 44084.992496692954,
+      "tp1": 41990.147503307046,
+      "tp2": 40942.72500661409,
+      "structural_target": 41100.10666666667,
+      "size_units": 0.009547245769088577,
+      "money_at_risk": 10.0,
+      "entry_ts": 1796490000000,
+      "created_at": 1796490947.8802648,
+      "status": "open",
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "risk_per_unit": 1047.4224966929542,
+      "mfe_units": 0.0,
+      "mae_units": 0.0,
+      "mfe_r": 0.0,
+      "mae_r": 0.0,
+      "tp1_ts": null,
+      "last_checked_ts": 1796490000000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -4118,22 +4150,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-05T17:10:43.469235+00:00",
+    "last_cycle_started_at": "2026-12-05T17:15:45.583357+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-05T17:10:57.379601+00:00",
-        "last_candle_ts": 1796489100000,
-        "data_age_minutes": 11.0,
-        "price": 43292.81,
-        "signals_detected": 0
+        "checked_at": "2026-12-05T17:15:47.347942+00:00",
+        "last_candle_ts": 1796490000000,
+        "data_age_minutes": 0.8,
+        "price": 43037.57,
+        "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-05T17:10:57.384406+00:00"
+        "checked_at": "2026-12-05T17:15:47.880352+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-05T17:10:57.926559+00:00",
+    "last_cycle_completed_at": "2026-12-05T17:15:47.880367+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -6837,6 +6869,10 @@
       },
       {
         "at": "2026-12-05T17:10+00:00",
+        "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-05T17:15+00:00",
         "trigger": "workflow_dispatch"
       }
     ],
@@ -24366,6 +24402,38 @@
         "tp1": 44919.6318931643,
         "tp2": 47097.783786328604,
         "structural_target": 45340.02,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-05T17:15:47.880318+00:00",
+      "candle_ts": 1796490000000,
+      "symbol": "BTCUSD",
+      "key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 76,
+      "decision": "sent",
+      "detail": "invio Telegram confermato",
+      "price": 43037.57,
+      "atr_15m": 767.4083223098507,
+      "ema20_15m": 42846.62096581237,
+      "candle_range_atr": 0.6075774609748582,
+      "data_age_minutes": 0.8,
+      "reasons": [
+        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
+        "Chiusura nella parte bassa della candela (89% del range)",
+        "RSI a 50: rimbalzo tecnico, non ipercomprato",
+        "1h coerente (ribassista)",
+        "4h coerente (ribassista)",
+        "ADX 15m a 27: il movimento ha ancora direzionalita'"
+      ],
+      "plan": {
+        "entry": 43037.57,
+        "sl": 44084.992496692954,
+        "tp1": 41990.147503307046,
+        "tp2": 40942.72500661409,
+        "structural_target": 41100.10666666667,
         "warning": null
       }
     }
