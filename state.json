@@ -4182,22 +4182,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-05T19:31:01.093010+00:00",
+    "last_cycle_started_at": "2026-12-05T19:35:29.603009+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-05T19:31:02.297645+00:00",
+        "checked_at": "2026-12-05T19:35:30.878595+00:00",
         "last_candle_ts": 1796498100000,
-        "data_age_minutes": 1.0,
+        "data_age_minutes": 5.5,
         "price": 43173.71,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-05T19:31:02.611905+00:00"
+        "checked_at": "2026-12-05T19:35:30.884461+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-05T19:31:02.611916+00:00",
+    "last_cycle_completed_at": "2026-12-05T19:35:30.884491+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -7013,6 +7013,10 @@
       },
       {
         "at": "2026-12-05T19:31+00:00",
+        "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-05T19:35+00:00",
         "trigger": "workflow_dispatch"
       }
     ],
@@ -24656,6 +24660,38 @@
       "ema20_15m": 43391.953669541705,
       "candle_range_atr": 0.549269399689189,
       "data_age_minutes": 1.0,
+      "reasons": [
+        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
+        "Chiusura nella parte bassa della candela (66% del range)",
+        "RSI a 48: rimbalzo tecnico, non ipercomprato",
+        "1h coerente (ribassista)",
+        "4h coerente (ribassista)",
+        "ADX 15m a 21: il movimento ha ancora direzionalita'"
+      ],
+      "plan": {
+        "entry": 43173.71,
+        "sl": 45150.116772906425,
+        "tp1": 41197.30322709357,
+        "tp2": 39220.89645418715,
+        "structural_target": 41100.10666666667,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-05T19:35:30.884422+00:00",
+      "candle_ts": 1796498100000,
+      "symbol": "BTCUSD",
+      "key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 76,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 43173.71,
+      "atr_15m": 710.489243021417,
+      "ema20_15m": 43391.953669541705,
+      "candle_range_atr": 0.549269399689189,
+      "data_age_minutes": 5.5,
       "reasons": [
         "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
         "Chiusura nella parte bassa della candela (66% del range)",
