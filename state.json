@@ -4012,7 +4012,7 @@
       "mfe_r": 0.050278949076992006,
       "mae_r": 0.8237140799036623,
       "tp1_ts": null,
-      "last_checked_ts": 1796455800000,
+      "last_checked_ts": 1796456700000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -4021,22 +4021,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-05T07:55:39.127915+00:00",
+    "last_cycle_started_at": "2026-12-05T08:01:06.879950+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-05T07:55:41.084167+00:00",
-        "last_candle_ts": 1796455800000,
-        "data_age_minutes": 10.7,
-        "price": 44841.12,
+        "checked_at": "2026-12-05T08:01:08.667410+00:00",
+        "last_candle_ts": 1796456700000,
+        "data_age_minutes": 1.1,
+        "price": 44760.13,
         "signals_detected": 2
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-05T07:55:41.089042+00:00"
+        "checked_at": "2026-12-05T08:01:08.673242+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-05T07:55:41.089050+00:00",
+    "last_cycle_completed_at": "2026-12-05T08:01:08.673253+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -6292,6 +6292,10 @@
       },
       {
         "at": "2026-12-05T07:55+00:00",
+        "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-05T08:01+00:00",
         "trigger": "workflow_dispatch"
       }
     ],
@@ -21297,44 +21301,64 @@
         "Contesto orario: ribassista"
       ],
       "plan": null
+    },
+    {
+      "observed_at": "2026-12-05T08:01:08.673202+00:00",
+      "candle_ts": 1796456700000,
+      "symbol": "BTCUSD",
+      "key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 76,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 44760.13,
+      "atr_15m": 598.9618946818313,
+      "ema20_15m": 44728.530094174625,
+      "candle_range_atr": 0.560135799921325,
+      "data_age_minutes": 1.1,
+      "reasons": [
+        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
+        "Chiusura nella parte bassa della candela (59% del range)",
+        "RSI a 49: rimbalzo tecnico, non ipercomprato",
+        "1h coerente (ribassista)",
+        "4h coerente (ribassista)",
+        "ADX 15m a 25: il movimento ha ancora direzionalita'"
+      ],
+      "plan": {
+        "entry": 44760.13,
+        "sl": 45417.44856840455,
+        "tp1": 44102.811431595444,
+        "tp2": 43445.49286319089,
+        "structural_target": 41679.0,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-05T08:01:08.673229+00:00",
+      "candle_ts": 1796456700000,
+      "symbol": "BTCUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 44760.13,
+      "atr_15m": 598.9618946818313,
+      "ema20_15m": 44728.530094174625,
+      "candle_range_atr": 0.560135799921325,
+      "data_age_minutes": 1.1,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: ribassista"
+      ],
+      "plan": null
     }
   ],
   "oracle": {
     "pending": [
-      {
-        "symbol": "BTCUSD",
-        "ts": 1796442300000,
-        "price": 44048.32,
-        "h": {
-          "1h": {
-            "p_up": 0.5148,
-            "lean": "none",
-            "b80": [
-              43388.17,
-              44709.57
-            ],
-            "b50": [
-              43727.58,
-              44377.81
-            ]
-          },
-          "4h": {
-            "p_up": 0.5209,
-            "lean": "none",
-            "b80": [
-              42944.17,
-              45151.23
-            ],
-            "b50": [
-              43543.29,
-              44579.78
-            ]
-          }
-        },
-        "done": [
-          "1h"
-        ]
-      },
       {
         "symbol": "BTCUSD",
         "ts": 1796445900000,
@@ -21433,26 +21457,60 @@
             ]
           }
         },
+        "done": [
+          "1h"
+        ]
+      },
+      {
+        "symbol": "BTCUSD",
+        "ts": 1796456700000,
+        "price": 44760.13,
+        "h": {
+          "1h": {
+            "p_up": 0.5091,
+            "lean": "none",
+            "b80": [
+              44195.45,
+              45324.4
+            ],
+            "b50": [
+              44485.94,
+              45041.46
+            ]
+          },
+          "4h": {
+            "p_up": 0.5163,
+            "lean": "none",
+            "b80": [
+              43736.28,
+              45780.56
+            ],
+            "b50": [
+              44292.11,
+              45252.12
+            ]
+          }
+        },
         "done": []
       }
     ],
     "score": {
       "BTCUSD:1h": {
-        "n": 52,
-        "hits": 20,
-        "brier": 13.625260209999997,
+        "n": 53,
+        "hits": 21,
+        "brier": 13.873363819999996,
         "lean_n": 22,
         "lean_hits": 8,
-        "in80": 40,
-        "in50": 22
+        "in80": 41,
+        "in50": 23
       },
       "BTCUSD:4h": {
-        "n": 49,
-        "hits": 18,
-        "brier": 12.955334270000003,
+        "n": 50,
+        "hits": 19,
+        "brier": 13.184871080000004,
         "lean_n": 27,
         "lean_hits": 8,
-        "in80": 35,
+        "in80": 36,
         "in50": 15
       }
     },
@@ -22263,6 +22321,22 @@
         "h": "1h",
         "p_up": 0.5263,
         "up": 1,
+        "in80": 1
+      },
+      {
+        "symbol": "BTCUSD",
+        "ts": 1796442300000,
+        "h": "4h",
+        "p_up": 0.5209,
+        "up": 1,
+        "in80": 1
+      },
+      {
+        "symbol": "BTCUSD",
+        "ts": 1796453100000,
+        "h": "1h",
+        "p_up": 0.4981,
+        "up": 0,
         "in80": 1
       }
     ]
