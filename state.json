@@ -3751,12 +3751,12 @@
       "tp1_hit": true,
       "tp2_hit": false,
       "risk_per_unit": 84.56801585793346,
-      "mfe_units": 96.63657999999987,
+      "mfe_units": 100.74107000000004,
       "mae_units": 12.175850000000082,
-      "mfe_r": 1.1427083752602225,
+      "mfe_r": 1.1912431547316402,
       "mae_r": 0.14397700923306983,
       "tp1_ts": 1796591700000,
-      "last_checked_ts": 1796598000000,
+      "last_checked_ts": 1796598900000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": true,
@@ -3815,12 +3815,12 @@
       "tp1_hit": false,
       "tp2_hit": false,
       "risk_per_unit": 129.64447313414485,
-      "mfe_units": 52.74987999999985,
+      "mfe_units": 56.85437000000002,
       "mae_units": 3.315360000000055,
-      "mfe_r": 0.4068810549711506,
+      "mfe_r": 0.4385406382975698,
       "mae_r": 0.025572706030974484,
       "tp1_ts": null,
-      "last_checked_ts": 1796598000000,
+      "last_checked_ts": 1796598900000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -3879,12 +3879,12 @@
       "tp1_hit": false,
       "tp2_hit": false,
       "risk_per_unit": 58.37308327748315,
-      "mfe_units": 24.0328499999996,
+      "mfe_units": 28.137339999999767,
       "mae_units": 5.10663999999997,
-      "mfe_r": 0.41171116293029597,
+      "mfe_r": 0.4820259342177574,
       "mae_r": 0.0874827868133155,
       "tp1_ts": null,
-      "last_checked_ts": 1796598000000,
+      "last_checked_ts": 1796598900000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -4232,12 +4232,12 @@
       "tp1_hit": false,
       "tp2_hit": false,
       "risk_per_unit": 23.10742360296399,
-      "mfe_units": 0.0,
-      "mae_units": 0.0,
-      "mfe_r": 0.0,
-      "mae_r": 0.0,
+      "mfe_units": 4.796440000000075,
+      "mae_units": 5.916670000000067,
+      "mfe_r": 0.20757138841670067,
+      "mae_r": 0.2560506139352176,
       "tp1_ts": null,
-      "last_checked_ts": 1796598000000,
+      "last_checked_ts": 1796598900000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": true,
@@ -4246,26 +4246,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-06T23:25:30.238308+00:00",
+    "last_cycle_started_at": "2026-12-06T23:31:00.793683+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-06T23:25:31.621981+00:00",
-        "last_candle_ts": 1796598000000,
-        "data_age_minutes": 10.5,
-        "price": 46204.22,
+        "checked_at": "2026-12-06T23:31:02.579789+00:00",
+        "last_candle_ts": 1796598900000,
+        "data_age_minutes": 1.0,
+        "price": 46396.46,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-06T23:25:31.792737+00:00",
-        "last_candle_ts": 1796598000000,
-        "data_age_minutes": 10.5,
-        "price": 3805.45313,
-        "signals_detected": 3
+        "checked_at": "2026-12-06T23:31:02.881767+00:00",
+        "last_candle_ts": 1796598900000,
+        "data_age_minutes": 1.0,
+        "price": 3800.95167,
+        "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-06T23:25:31.793247+00:00",
+    "last_cycle_completed_at": "2026-12-06T23:31:02.882309+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8437,6 +8437,10 @@
       },
       {
         "at": "2026-12-06T23:25+00:00",
+        "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-06T23:31+00:00",
         "trigger": "workflow_dispatch"
       }
     ],
@@ -29665,6 +29669,35 @@
         "tp2": 3801.981662794072,
         "structural_target": 3794.76675,
         "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-06T23:31:02.882287+00:00",
+      "candle_ts": 1796598900000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3800.95167,
+      "atr_15m": 2.7036774055050494,
+      "ema20_15m": 3793.936772508745,
+      "candle_range_atr": 3.962421692094928,
+      "data_age_minutes": 1.0,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 74 a 23",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3800.95167,
+        "sl": 3811.6014087027525,
+        "tp1": 3790.3019312972474,
+        "tp2": 3779.652192594495,
+        "structural_target": 3794.76675,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato."
       }
     }
   ],
