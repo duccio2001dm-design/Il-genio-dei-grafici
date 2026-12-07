@@ -4246,26 +4246,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-07T00:01:05.440095+00:00",
+    "last_cycle_started_at": "2026-12-07T00:05:36.005852+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-07T00:01:07.340657+00:00",
+        "checked_at": "2026-12-07T00:05:37.130908+00:00",
         "last_candle_ts": 1796600700000,
-        "data_age_minutes": 1.1,
+        "data_age_minutes": 5.6,
         "price": 46390.51,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-07T00:01:07.653164+00:00",
+        "checked_at": "2026-12-07T00:05:37.316245+00:00",
         "last_candle_ts": 1796600700000,
-        "data_age_minutes": 1.1,
+        "data_age_minutes": 5.6,
         "price": 3809.94177,
         "signals_detected": 3
       }
     },
-    "last_cycle_completed_at": "2026-12-07T00:01:07.653866+00:00",
+    "last_cycle_completed_at": "2026-12-07T00:05:37.316797+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8465,6 +8465,10 @@
       },
       {
         "at": "2026-12-07T00:01+00:00",
+        "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-07T00:05+00:00",
         "trigger": "workflow_dispatch"
       }
     ],
@@ -30001,6 +30005,85 @@
       "ema20_15m": 3796.6618413960477,
       "candle_range_atr": 3.264764637692314,
       "data_age_minutes": 1.1,
+      "reasons": [
+        "L'istogramma MACD sull'orario ha superato lo zero",
+        "Trend orario attuale: rialzista"
+      ],
+      "plan": {
+        "entry": 3809.94177,
+        "sl": 3781.322348644055,
+        "tp1": 3838.5611913559446,
+        "tp2": 3867.1806127118894,
+        "structural_target": 3817.23098,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.25R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-07T00:05:37.316758+00:00",
+      "candle_ts": 1796600700000,
+      "symbol": "XAUUSD",
+      "key": "overextension",
+      "title": "Prezzo molto esteso al rialzo",
+      "direction": "neutro",
+      "score": 45,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 3809.94177,
+      "atr_15m": 4.134282711889521,
+      "ema20_15m": 3796.6618413960477,
+      "candle_range_atr": 3.264764637692314,
+      "data_age_minutes": 5.6,
+      "reasons": [
+        "Il prezzo dista 3.2 ATR dalla EMA20 sui 15m",
+        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
+        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-07T00:05:37.316775+00:00",
+      "candle_ts": 1796600700000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bull",
+      "title": "Divergenza rialzista sull'RSI",
+      "direction": "long",
+      "score": 50,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 3809.94177,
+      "atr_15m": 4.134282711889521,
+      "ema20_15m": 3796.6618413960477,
+      "candle_range_atr": 3.264764637692314,
+      "data_age_minutes": 5.6,
+      "reasons": [
+        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
+        "RSI passato da 26 a 87",
+        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3809.94177,
+        "sl": 3781.322348644055,
+        "tp1": 3838.5611913559446,
+        "tp2": 3867.1806127118894,
+        "structural_target": 3817.23098,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.25R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-07T00:05:37.316786+00:00",
+      "candle_ts": 1796600700000,
+      "symbol": "XAUUSD",
+      "key": "momentum_up_1h",
+      "title": "L'inerzia oraria passa al rialzo",
+      "direction": "long",
+      "score": 48,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 3809.94177,
+      "atr_15m": 4.134282711889521,
+      "ema20_15m": 3796.6618413960477,
+      "candle_range_atr": 3.264764637692314,
+      "data_age_minutes": 5.6,
       "reasons": [
         "L'istogramma MACD sull'orario ha superato lo zero",
         "Trend orario attuale: rialzista"
