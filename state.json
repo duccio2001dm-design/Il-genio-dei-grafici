@@ -3756,7 +3756,7 @@
       "mfe_r": 1.3496655779620303,
       "mae_r": 0.14397700923306983,
       "tp1_ts": 1796591700000,
-      "last_checked_ts": 1796675400000,
+      "last_checked_ts": 1796679900000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": true,
@@ -3820,7 +3820,7 @@
       "mfe_r": 0.5418807165601992,
       "mae_r": 0.043927518561529114,
       "tp1_ts": null,
-      "last_checked_ts": 1796675400000,
+      "last_checked_ts": 1796679900000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -3884,7 +3884,7 @@
       "mfe_r": 0.7115404509739389,
       "mae_r": 0.5895181146491564,
       "tp1_ts": null,
-      "last_checked_ts": 1796675400000,
+      "last_checked_ts": 1796679900000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -4246,22 +4246,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-07T21:55:32.481379+00:00",
+    "last_cycle_started_at": "2026-12-07T22:01:05.202283+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-07T21:55:33.878258+00:00",
-        "last_candle_ts": 1796679000000,
-        "data_age_minutes": 10.6,
-        "price": 47497.39,
+        "checked_at": "2026-12-07T22:01:06.683186+00:00",
+        "last_candle_ts": 1796679900000,
+        "data_age_minutes": 1.1,
+        "price": 47669.11,
         "signals_detected": 1
       },
       "XAUUSD": {
-        "status": "market_closed",
-        "checked_at": "2026-12-07T21:55:33.886252+00:00"
+        "status": "ok",
+        "checked_at": "2026-12-07T22:01:06.841663+00:00",
+        "last_candle_ts": 1796679900000,
+        "data_age_minutes": 1.1,
+        "price": 3781.16286,
+        "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-07T21:55:33.886265+00:00",
+    "last_cycle_completed_at": "2026-12-07T22:01:06.842462+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9515,6 +9519,10 @@
       {
         "at": "2026-12-07T21:55+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-07T22:01+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -9529,28 +9537,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-04T04:05:39.477729+00:00",
-      "candle_ts": 1796355900000,
-      "symbol": "XAUUSD",
-      "key": "overextension",
-      "title": "Prezzo molto esteso al ribasso",
-      "direction": "neutro",
-      "score": 45,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 3689.69285,
-      "atr_15m": 9.453983442012701,
-      "ema20_15m": 3718.252770173461,
-      "candle_range_atr": 0.6170203317765023,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "Il prezzo dista 3.0 ATR dalla EMA20 sui 15m",
-        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
-        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-04T04:10:50.353431+00:00",
       "candle_ts": 1796355900000,
@@ -35194,44 +35180,32 @@
         "Contesto orario: laterale"
       ],
       "plan": null
+    },
+    {
+      "observed_at": "2026-12-07T22:01:06.688679+00:00",
+      "candle_ts": 1796679900000,
+      "symbol": "BTCUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 47669.11,
+      "atr_15m": 340.9758950972687,
+      "ema20_15m": 47568.147437129934,
+      "candle_range_atr": 1.1387901772036826,
+      "data_age_minutes": 1.1,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
+      ],
+      "plan": null
     }
   ],
   "oracle": {
     "pending": [
-      {
-        "symbol": "BTCUSD",
-        "ts": 1796665500000,
-        "price": 47302.53,
-        "h": {
-          "1h": {
-            "p_up": 0.5289,
-            "lean": "none",
-            "b80": [
-              46696.24,
-              47908.51
-            ],
-            "b50": [
-              47008.12,
-              47604.64
-            ]
-          },
-          "4h": {
-            "p_up": 0.5151,
-            "lean": "none",
-            "b80": [
-              46004.8,
-              48601.91
-            ],
-            "b50": [
-              46708.57,
-              47928.28
-            ]
-          }
-        },
-        "done": [
-          "1h"
-        ]
-      },
       {
         "symbol": "BTCUSD",
         "ts": 1796669100000,
@@ -35330,27 +35304,61 @@
             ]
           }
         },
+        "done": [
+          "1h"
+        ]
+      },
+      {
+        "symbol": "BTCUSD",
+        "ts": 1796679900000,
+        "price": 47669.11,
+        "h": {
+          "1h": {
+            "p_up": 0.4943,
+            "lean": "none",
+            "b80": [
+              47119.62,
+              48217.6
+            ],
+            "b50": [
+              47402.37,
+              47942.65
+            ]
+          },
+          "4h": {
+            "p_up": 0.4862,
+            "lean": "none",
+            "b80": [
+              46421.0,
+              48917.22
+            ],
+            "b50": [
+              47098.06,
+              48270.36
+            ]
+          }
+        },
         "done": []
       }
     ],
     "score": {
       "BTCUSD:1h": {
-        "n": 114,
+        "n": 115,
         "hits": 56,
-        "brier": 29.183458769999987,
+        "brier": 29.448169019999987,
         "lean_n": 48,
         "lean_hits": 21,
-        "in80": 87,
-        "in50": 48
+        "in80": 88,
+        "in50": 49
       },
       "BTCUSD:4h": {
-        "n": 111,
-        "hits": 47,
-        "brier": 28.638591260000013,
+        "n": 112,
+        "hits": 48,
+        "brier": 28.873719270000013,
         "lean_n": 57,
         "lean_hits": 22,
-        "in80": 79,
-        "in50": 42
+        "in80": 80,
+        "in50": 43
       }
     },
     "history": [
@@ -37151,6 +37159,22 @@
         "ts": 1796672700000,
         "h": "1h",
         "p_up": 0.5089,
+        "up": 1,
+        "in80": 1
+      },
+      {
+        "symbol": "BTCUSD",
+        "ts": 1796665500000,
+        "h": "4h",
+        "p_up": 0.5151,
+        "up": 1,
+        "in80": 1
+      },
+      {
+        "symbol": "BTCUSD",
+        "ts": 1796676300000,
+        "h": "1h",
+        "p_up": 0.4855,
         "up": 1,
         "in80": 1
       }
