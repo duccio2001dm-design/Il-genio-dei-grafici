@@ -3756,7 +3756,7 @@
       "mfe_r": 1.3496655779620303,
       "mae_r": 0.14397700923306983,
       "tp1_ts": 1796591700000,
-      "last_checked_ts": 1796640300000,
+      "last_checked_ts": 1796641200000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": true,
@@ -3820,7 +3820,7 @@
       "mfe_r": 0.5418807165601992,
       "mae_r": 0.025572706030974484,
       "tp1_ts": null,
-      "last_checked_ts": 1796640300000,
+      "last_checked_ts": 1796641200000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -3884,7 +3884,7 @@
       "mfe_r": 0.7115404509739389,
       "mae_r": 0.49546843127192436,
       "tp1_ts": null,
-      "last_checked_ts": 1796640300000,
+      "last_checked_ts": 1796641200000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -4246,26 +4246,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-07T11:10:42.818364+00:00",
+    "last_cycle_started_at": "2026-12-07T11:15:49.121475+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-07T11:10:45.201586+00:00",
-        "last_candle_ts": 1796640300000,
-        "data_age_minutes": 10.8,
-        "price": 47581.22,
-        "signals_detected": 2
+        "checked_at": "2026-12-07T11:15:50.309013+00:00",
+        "last_candle_ts": 1796641200000,
+        "data_age_minutes": 0.8,
+        "price": 47645.49,
+        "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-07T11:10:45.557987+00:00",
-        "last_candle_ts": 1796640300000,
-        "data_age_minutes": 10.8,
-        "price": 3769.72275,
+        "checked_at": "2026-12-07T11:15:50.387683+00:00",
+        "last_candle_ts": 1796641200000,
+        "data_age_minutes": 0.8,
+        "price": 3768.64683,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-07T11:10:45.558917+00:00",
+    "last_cycle_completed_at": "2026-12-07T11:15:50.388102+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9010,6 +9010,10 @@
       {
         "at": "2026-12-07T11:10+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-07T11:15+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -9024,28 +9028,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-11-19T10:40:52.855044+00:00",
-      "candle_ts": 1795083300000,
-      "symbol": "XAUUSD",
-      "key": "squeeze",
-      "title": "Compressione di volatilita'",
-      "direction": "neutro",
-      "score": 55,
-      "decision": "sent",
-      "detail": "invio Telegram confermato",
-      "price": 3727.35417,
-      "atr_15m": 8.23939470950177,
-      "ema20_15m": 3732.0499785512197,
-      "candle_range_atr": 0.6535989826764421,
-      "data_age_minutes": 10.9,
-      "reasons": [
-        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
-        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
-        "Contesto orario: ribassista"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-11-19T19:10:26.335077+00:00",
       "candle_ts": 1795113900000,
@@ -34729,6 +34711,35 @@
         "tp2": 45086.20628540052,
         "structural_target": 47054.42333333334,
         "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.42R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-07T11:15:50.313760+00:00",
+      "candle_ts": 1796641200000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 47645.49,
+      "atr_15m": 305.4676535468225,
+      "ema20_15m": 47890.918133676954,
+      "candle_range_atr": 0.938069863282857,
+      "data_age_minutes": 0.8,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 69 a 63",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 47645.49,
+        "sl": 48828.29029606405,
+        "tp1": 46462.68970393595,
+        "tp2": 45279.889407871895,
+        "structural_target": 47054.42333333334,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.50R: meno di mezzo R di spazio utile."
       }
     }
   ],
