@@ -3756,7 +3756,7 @@
       "mfe_r": 1.3496655779620303,
       "mae_r": 0.14397700923306983,
       "tp1_ts": 1796591700000,
-      "last_checked_ts": 1796604300000,
+      "last_checked_ts": 1796605200000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": true,
@@ -3820,7 +3820,7 @@
       "mfe_r": 0.5418807165601992,
       "mae_r": 0.025572706030974484,
       "tp1_ts": null,
-      "last_checked_ts": 1796604300000,
+      "last_checked_ts": 1796605200000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -3880,11 +3880,11 @@
       "tp2_hit": false,
       "risk_per_unit": 58.37308327748315,
       "mfe_units": 41.53480999999965,
-      "mae_units": 5.10663999999997,
+      "mae_units": 21.201840000000175,
       "mfe_r": 0.7115404509739389,
-      "mae_r": 0.0874827868133155,
+      "mae_r": 0.3632126111827055,
       "tp1_ts": null,
-      "last_checked_ts": 1796604300000,
+      "last_checked_ts": 1796605200000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -4228,44 +4228,44 @@
       "money_at_risk": 10.0,
       "entry_ts": 1796598000000,
       "created_at": 1796598941.9630208,
-      "status": "open",
+      "status": "sl",
       "tp1_hit": false,
       "tp2_hit": false,
       "risk_per_unit": 23.10742360296399,
       "mfe_units": 18.19390999999996,
-      "mae_units": 11.394629999999779,
+      "mae_units": 44.54273999999987,
       "mfe_r": 0.7873621184521076,
-      "mae_r": 0.4931155543683455,
+      "mae_r": 1.9276376616165192,
       "tp1_ts": null,
       "last_checked_ts": 1796604300000,
-      "outcome_ts": null,
-      "outcome_note": null,
+      "outcome_ts": 1796605200000,
+      "outcome_note": "Stop raggiunto sulla candela 15m.",
       "shadow": true,
       "be_hit": false,
-      "managed_r": null
+      "managed_r": -1.0
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-07T01:10:44.818445+00:00",
+    "last_cycle_started_at": "2026-12-07T01:15:47.366369+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-07T01:10:46.077064+00:00",
-        "last_candle_ts": 1796604300000,
-        "data_age_minutes": 10.8,
-        "price": 46160.85,
+        "checked_at": "2026-12-07T01:15:49.200003+00:00",
+        "last_candle_ts": 1796605200000,
+        "data_age_minutes": 0.8,
+        "price": 46103.75,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-07T01:10:46.209516+00:00",
-        "last_candle_ts": 1796604300000,
-        "data_age_minutes": 10.8,
-        "price": 3794.70542,
-        "signals_detected": 1
+        "checked_at": "2026-12-07T01:15:49.507115+00:00",
+        "last_candle_ts": 1796605200000,
+        "data_age_minutes": 0.8,
+        "price": 3764.17853,
+        "signals_detected": 3
       }
     },
-    "last_cycle_completed_at": "2026-12-07T01:10:46.210009+00:00",
+    "last_cycle_completed_at": "2026-12-07T01:15:49.507696+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8525,6 +8525,10 @@
       },
       {
         "at": "2026-12-07T01:10+00:00",
+        "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-07T01:15+00:00",
         "trigger": "workflow_dispatch"
       }
     ],
@@ -31131,6 +31135,88 @@
         "tp2": 3823.835563894582,
         "structural_target": 3823.64704,
         "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-07T01:15:49.507660+00:00",
+      "candle_ts": 1796605200000,
+      "symbol": "XAUUSD",
+      "key": "overextension",
+      "title": "Prezzo molto esteso al ribasso",
+      "direction": "neutro",
+      "score": 45,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 3764.17853,
+      "atr_15m": 8.679743616397898,
+      "ema20_15m": 3797.4170361336883,
+      "candle_range_atr": 4.2672596838028625,
+      "data_age_minutes": 0.8,
+      "reasons": [
+        "Il prezzo dista 3.8 ATR dalla EMA20 sui 15m",
+        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
+        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-07T01:15:49.507672+00:00",
+      "candle_ts": 1796605200000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bull",
+      "title": "Divergenza rialzista sull'RSI",
+      "direction": "long",
+      "score": 50,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 3764.17853,
+      "atr_15m": 8.679743616397898,
+      "ema20_15m": 3797.4170361336883,
+      "candle_range_atr": 4.2672596838028625,
+      "data_age_minutes": 0.8,
+      "reasons": [
+        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
+        "RSI passato da 26 a 87",
+        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3764.17853,
+        "sl": 3756.570518191801,
+        "tp1": 3771.786541808199,
+        "tp2": 3779.3945536163983,
+        "structural_target": 3776.14984,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-07T01:15:49.507682+00:00",
+      "candle_ts": 1796605200000,
+      "symbol": "XAUUSD",
+      "key": "breakout_short",
+      "title": "Rottura al ribasso del range",
+      "direction": "short",
+      "score": 30,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 3764.17853,
+      "atr_15m": 8.679743616397898,
+      "ema20_15m": 3797.4170361336883,
+      "candle_range_atr": 4.2672596838028625,
+      "data_age_minutes": 0.8,
+      "reasons": [
+        "Chiusura sotto il minimo delle ultime 40 candele da 15m",
+        "Candela ampia 4.3 volte l'ATR: c'e' partecipazione dietro la rottura",
+        "\u26a0\ufe0f BREAKOUT ESTESO: range candela 4.27 ATR. Rischio di inseguire il movimento; attendere conferma e non aumentare la size.",
+        "1h in contrasto (rialzista)",
+        "4h in contrasto (rialzista)"
+      ],
+      "plan": {
+        "entry": 3764.17853,
+        "sl": 3827.986911808199,
+        "tp1": 3700.3701481918015,
+        "tp2": 3636.561766383603,
+        "structural_target": 3752.9085,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.18R: meno di mezzo R di spazio utile."
       }
     }
   ],
