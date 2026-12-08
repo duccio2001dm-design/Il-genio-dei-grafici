@@ -4278,26 +4278,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-08T06:01:17.061876+00:00",
+    "last_cycle_started_at": "2026-12-08T06:05:39.474080+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-08T06:01:18.402045+00:00",
+        "checked_at": "2026-12-08T06:05:40.563263+00:00",
         "last_candle_ts": 1796708700000,
-        "data_age_minutes": 1.3,
+        "data_age_minutes": 5.7,
         "price": 47519.07,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-08T06:01:18.549264+00:00",
+        "checked_at": "2026-12-08T06:05:40.684979+00:00",
         "last_candle_ts": 1796708700000,
-        "data_age_minutes": 1.3,
+        "data_age_minutes": 5.7,
         "price": 3777.2965,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-08T06:01:18.549729+00:00",
+    "last_cycle_completed_at": "2026-12-08T06:05:40.685508+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9943,6 +9943,10 @@
       {
         "at": "2026-12-08T06:01+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-08T06:05+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -9957,28 +9961,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-04T07:35:35.277005+00:00",
-      "candle_ts": 1796368500000,
-      "symbol": "XAUUSD",
-      "key": "overextension",
-      "title": "Prezzo molto esteso al ribasso",
-      "direction": "neutro",
-      "score": 45,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 3642.48636,
-      "atr_15m": 9.2642732034612,
-      "ema20_15m": 3669.856743120121,
-      "candle_range_atr": 0.6337032459066856,
-      "data_age_minutes": 5.6,
-      "reasons": [
-        "Il prezzo dista 3.0 ATR dalla EMA20 sui 15m",
-        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
-        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-04T07:40:43.644531+00:00",
       "candle_ts": 1796368500000,
@@ -35523,6 +35505,28 @@
       "ema20_15m": 3777.54085223281,
       "candle_range_atr": 0.9195877404640709,
       "data_age_minutes": 1.3,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: rialzista"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-08T06:05:40.685481+00:00",
+      "candle_ts": 1796708700000,
+      "symbol": "XAUUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 3777.2965,
+      "atr_15m": 8.860274709500143,
+      "ema20_15m": 3777.54085223281,
+      "candle_range_atr": 0.9195877404640709,
+      "data_age_minutes": 5.7,
       "reasons": [
         "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
         "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
