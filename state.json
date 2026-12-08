@@ -4438,26 +4438,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-08T15:35:29.921166+00:00",
+    "last_cycle_started_at": "2026-12-08T15:40:40.846193+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-08T15:35:31.888207+00:00",
+        "checked_at": "2026-12-08T15:40:42.686624+00:00",
         "last_candle_ts": 1796742900000,
-        "data_age_minutes": 5.5,
+        "data_age_minutes": 10.7,
         "price": 46661.67,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-08T15:35:32.124577+00:00",
+        "checked_at": "2026-12-08T15:40:42.958703+00:00",
         "last_candle_ts": 1796742900000,
-        "data_age_minutes": 5.5,
+        "data_age_minutes": 10.7,
         "price": 3774.49319,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-08T15:35:32.125406+00:00",
+    "last_cycle_completed_at": "2026-12-08T15:40:42.959460+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -10567,6 +10567,10 @@
       {
         "at": "2026-12-08T15:35+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-08T15:40+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -10581,28 +10585,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-04T16:30:58.133509+00:00",
-      "candle_ts": 1796400900000,
-      "symbol": "XAUUSD",
-      "key": "overextension",
-      "title": "Prezzo molto esteso al rialzo",
-      "direction": "neutro",
-      "score": 45,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 3753.54218,
-      "atr_15m": 14.471272249126576,
-      "ema20_15m": 3706.5800709879168,
-      "candle_range_atr": 0.55560076968943,
-      "data_age_minutes": 1.0,
-      "reasons": [
-        "Il prezzo dista 3.2 ATR dalla EMA20 sui 15m",
-        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
-        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-04T16:35:43.781264+00:00",
       "candle_ts": 1796400900000,
@@ -36205,6 +36187,34 @@
       "ema20_15m": 3776.88204941058,
       "candle_range_atr": 0.8308042958434481,
       "data_age_minutes": 5.5,
+      "reasons": [
+        "L'istogramma MACD sull'orario ha superato lo zero",
+        "Trend orario attuale: rialzista debole"
+      ],
+      "plan": {
+        "entry": 3774.49319,
+        "sl": 3752.1950961268208,
+        "tp1": 3796.7912838731795,
+        "tp2": 3819.089377746359,
+        "structural_target": 3790.948153846154,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-08T15:40:42.959426+00:00",
+      "candle_ts": 1796742900000,
+      "symbol": "XAUUSD",
+      "key": "momentum_up_1h",
+      "title": "L'inerzia oraria passa al rialzo",
+      "direction": "long",
+      "score": 48,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3774.49319,
+      "atr_15m": 9.653127746358086,
+      "ema20_15m": 3776.88204941058,
+      "candle_range_atr": 0.8308042958434481,
+      "data_age_minutes": 10.7,
       "reasons": [
         "L'istogramma MACD sull'orario ha superato lo zero",
         "Trend orario attuale: rialzista debole"
