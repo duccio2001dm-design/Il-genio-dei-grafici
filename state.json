@@ -4342,26 +4342,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-08T09:30:57.516481+00:00",
+    "last_cycle_started_at": "2026-12-08T09:35:31.878844+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-08T09:30:59.420506+00:00",
+        "checked_at": "2026-12-08T09:35:33.325001+00:00",
         "last_candle_ts": 1796721300000,
-        "data_age_minutes": 1.0,
+        "data_age_minutes": 5.6,
         "price": 47925.2,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-08T09:30:59.945173+00:00",
+        "checked_at": "2026-12-08T09:35:33.615310+00:00",
         "last_candle_ts": 1796721300000,
-        "data_age_minutes": 1.0,
+        "data_age_minutes": 5.6,
         "price": 3779.79771,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-08T09:30:59.945867+00:00",
+    "last_cycle_completed_at": "2026-12-08T09:35:33.616360+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -10179,6 +10179,10 @@
       {
         "at": "2026-12-08T09:30+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-08T09:35+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -10193,37 +10197,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-04T09:31:05.608681+00:00",
-      "candle_ts": 1796375700000,
-      "symbol": "BTCUSD",
-      "key": "pullback_short",
-      "title": "Ritracciamento in trend ribassista",
-      "direction": "short",
-      "score": 70,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 50790.02,
-      "atr_15m": 609.9067562972177,
-      "ema20_15m": 51203.60323256526,
-      "candle_range_atr": 0.6730864935687823,
-      "data_age_minutes": 1.1,
-      "reasons": [
-        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
-        "Chiusura nella parte bassa della candela (76% del range)",
-        "RSI a 43: rimbalzo tecnico, non ipercomprato",
-        "1h coerente (ribassista)",
-        "4h coerente (ribassista)"
-      ],
-      "plan": {
-        "entry": 50790.02,
-        "sl": 52747.602026889166,
-        "tp1": 48832.43797311083,
-        "tp2": 46874.85594622166,
-        "structural_target": 50001.0,
-        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.40R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-04T09:31:05.608700+00:00",
       "candle_ts": 1796375700000,
@@ -35759,6 +35732,28 @@
       "ema20_15m": 3779.5639613139197,
       "candle_range_atr": 1.4155442108050602,
       "data_age_minutes": 1.0,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-08T09:35:33.616323+00:00",
+      "candle_ts": 1796721300000,
+      "symbol": "XAUUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 3779.79771,
+      "atr_15m": 7.745642923977899,
+      "ema20_15m": 3779.5639613139197,
+      "candle_range_atr": 1.4155442108050602,
+      "data_age_minutes": 5.6,
       "reasons": [
         "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
         "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
