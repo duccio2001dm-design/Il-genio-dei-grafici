@@ -15,7 +15,7 @@
     "BTCUSD:overextension": 1796742076.3423588,
     "BTCUSD:squeeze": 1796724943.1072521
   },
-  "last_summary": 1796735144.4325798,
+  "last_summary": 1796749559.4120102,
   "update_offset": 917340068,
   "trade_journal": [
     {
@@ -4470,27 +4470,24 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-08T17:01:11.259642+00:00",
+    "last_cycle_started_at": "2026-12-08T17:05:38.024026+00:00",
     "symbols": {
       "BTCUSD": {
-        "status": "ok",
-        "checked_at": "2026-12-08T17:01:13.175559+00:00",
-        "last_candle_ts": 1796748300000,
-        "data_age_minutes": 1.2,
-        "price": 46241.32,
-        "signals_detected": 0
+        "status": "data_error",
+        "checked_at": "2026-12-08T17:05:58.986017+00:00",
+        "error": "Errore di rete su https://api.exchange.coinbase.com/products/BTC-USD/candles: The read operation timed out"
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-08T17:01:13.488811+00:00",
+        "checked_at": "2026-12-08T17:05:59.066693+00:00",
         "last_candle_ts": 1796748300000,
-        "data_age_minutes": 1.2,
+        "data_age_minutes": 6.0,
         "price": 3769.51305,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-08T17:01:13.489658+00:00",
-    "last_cycle_status": "ok",
+    "last_cycle_completed_at": "2026-12-08T17:05:59.412060+00:00",
+    "last_cycle_status": "partial",
     "gaps": [
       {
         "from": "2026-11-14T07:41+00:00",
@@ -10667,11 +10664,15 @@
       {
         "at": "2026-12-08T17:01+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-08T17:05+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
       "BTCUSD": {
-        "since": null,
+        "since": "2026-12-08T17:05:38.024026+00:00",
         "alerted": false
       },
       "XAUUSD": {
@@ -10681,28 +10682,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-04T17:31:04.118999+00:00",
-      "candle_ts": 1796404500000,
-      "symbol": "XAUUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul resistenza a 3.772,68",
-      "direction": "neutro",
-      "score": 58,
-      "decision": "sent",
-      "detail": "invio Telegram confermato",
-      "price": 3769.66071,
-      "atr_15m": 13.39593585139799,
-      "ema20_15m": 3725.3541952960773,
-      "candle_range_atr": 0.9318356058488986,
-      "data_age_minutes": 1.1,
-      "reasons": [
-        "Livello costruito su 2 tocchi (max 24h)",
-        "Distanza attuale: 3,01, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-04T17:35:35.161253+00:00",
       "candle_ts": 1796404500000,
@@ -36341,6 +36320,34 @@
       "ema20_15m": 3776.4176701757087,
       "candle_range_atr": 0.5704860114836032,
       "data_age_minutes": 1.2,
+      "reasons": [
+        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
+        "Trend orario attuale: laterale"
+      ],
+      "plan": {
+        "entry": 3769.51305,
+        "sl": 3803.4123761589644,
+        "tp1": 3735.6137238410356,
+        "tp2": 3701.714397682071,
+        "structural_target": 3753.572907142857,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.47R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-08T17:05:59.067239+00:00",
+      "candle_ts": 1796748300000,
+      "symbol": "XAUUSD",
+      "key": "momentum_down_1h",
+      "title": "L'inerzia oraria passa al ribasso",
+      "direction": "short",
+      "score": 48,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3769.51305,
+      "atr_15m": 9.195212317929146,
+      "ema20_15m": 3776.4176701757087,
+      "candle_range_atr": 0.5704860114836032,
+      "data_age_minutes": 6.0,
       "reasons": [
         "L'istogramma MACD sull'orario e' sceso sotto lo zero",
         "Trend orario attuale: laterale"
