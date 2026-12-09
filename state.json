@@ -3756,7 +3756,7 @@
       "mfe_r": 1.6904052737875523,
       "mae_r": 0.14397700923306983,
       "tp1_ts": 1796591700000,
-      "last_checked_ts": 1796853600000,
+      "last_checked_ts": 1796854500000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": true,
@@ -3820,7 +3820,7 @@
       "mfe_r": 0.7641476540036812,
       "mae_r": 0.2550387162728312,
       "tp1_ts": null,
-      "last_checked_ts": 1796853600000,
+      "last_checked_ts": 1796854500000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -4557,7 +4557,7 @@
       "mfe_r": 1.1530520231271724,
       "mae_r": 0.45857963121883505,
       "tp1_ts": 1796830200000,
-      "last_checked_ts": 1796853600000,
+      "last_checked_ts": 1796854500000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -4622,7 +4622,7 @@
       "mfe_r": 0.44201468348720047,
       "mae_r": 0.7516638944117522,
       "tp1_ts": null,
-      "last_checked_ts": 1796853600000,
+      "last_checked_ts": 1796854500000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -4695,26 +4695,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-09T22:25:33.667584+00:00",
+    "last_cycle_started_at": "2026-12-09T22:30:56.026731+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-09T22:25:35.684305+00:00",
-        "last_candle_ts": 1796853600000,
-        "data_age_minutes": 10.6,
-        "price": 50122.42,
+        "checked_at": "2026-12-09T22:30:57.703632+00:00",
+        "last_candle_ts": 1796854500000,
+        "data_age_minutes": 1.0,
+        "price": 50118.9,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-09T22:25:35.956529+00:00",
-        "last_candle_ts": 1796853600000,
-        "data_age_minutes": 10.6,
-        "price": 3833.29208,
+        "checked_at": "2026-12-09T22:30:58.067915+00:00",
+        "last_candle_ts": 1796854500000,
+        "data_age_minutes": 1.0,
+        "price": 3833.79896,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-09T22:25:35.957333+00:00",
+    "last_cycle_completed_at": "2026-12-09T22:30:58.068555+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -12316,6 +12316,10 @@
       {
         "at": "2026-12-09T22:25+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-09T22:30+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -12330,28 +12334,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-07T01:25:32.526252+00:00",
-      "candle_ts": 1796605200000,
-      "symbol": "XAUUSD",
-      "key": "overextension",
-      "title": "Prezzo molto esteso al ribasso",
-      "direction": "neutro",
-      "score": 45,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 3764.17853,
-      "atr_15m": 8.679743616397898,
-      "ema20_15m": 3797.4170361336883,
-      "candle_range_atr": 4.2672596838028625,
-      "data_age_minutes": 10.5,
-      "reasons": [
-        "Il prezzo dista 3.8 ATR dalla EMA20 sui 15m",
-        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
-        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-07T01:25:32.526281+00:00",
       "candle_ts": 1796605200000,
@@ -37750,6 +37732,35 @@
         "tp2": 3774.5813192997603,
         "structural_target": 3820.220465,
         "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.45R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-09T22:30:58.068512+00:00",
+      "candle_ts": 1796854500000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3833.79896,
+      "atr_15m": 18.981423507366202,
+      "ema20_15m": 3807.3726770174862,
+      "candle_range_atr": 0.04934719462090371,
+      "data_age_minutes": 1.0,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 75 a 63",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3833.79896,
+        "sl": 3861.953431753683,
+        "tp1": 3805.644488246317,
+        "tp2": 3777.490016492634,
+        "structural_target": 3820.220465,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.48R: meno di mezzo R di spazio utile."
       }
     }
   ],
