@@ -4695,26 +4695,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-09T23:05:36.073716+00:00",
+    "last_cycle_started_at": "2026-12-09T23:10:41.964460+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-09T23:05:37.610862+00:00",
+        "checked_at": "2026-12-09T23:10:43.801615+00:00",
         "last_candle_ts": 1796856300000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.7,
         "price": 50368.99,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-09T23:05:37.898497+00:00",
+        "checked_at": "2026-12-09T23:10:44.036745+00:00",
         "last_candle_ts": 1796856300000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.7,
         "price": 3835.04889,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-09T23:05:37.898968+00:00",
+    "last_cycle_completed_at": "2026-12-09T23:10:44.037048+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -12348,6 +12348,10 @@
       {
         "at": "2026-12-09T23:05+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-09T23:10+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -12362,28 +12366,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-07T01:50:43.099012+00:00",
-      "candle_ts": 1796607000000,
-      "symbol": "XAUUSD",
-      "key": "overextension",
-      "title": "Prezzo molto esteso al ribasso",
-      "direction": "neutro",
-      "score": 45,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 3756.57241,
-      "atr_15m": 10.810945005975709,
-      "ema20_15m": 3792.042191483586,
-      "candle_range_atr": 2.2091889272212732,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "Il prezzo dista 3.3 ATR dalla EMA20 sui 15m",
-        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
-        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-07T01:50:43.099035+00:00",
       "candle_ts": 1796607000000,
@@ -37782,6 +37764,35 @@
       "ema20_15m": 3812.275413885063,
       "candle_range_atr": 0.11149249762563974,
       "data_age_minutes": 5.6,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 75 a 63",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3835.04889,
+        "sl": 3860.740093093737,
+        "tp1": 3809.357686906263,
+        "tp2": 3783.666483812526,
+        "structural_target": 3820.220465,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-09T23:10:44.037029+00:00",
+      "candle_ts": 1796856300000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3835.04889,
+      "atr_15m": 16.554746187473906,
+      "ema20_15m": 3812.275413885063,
+      "candle_range_atr": 0.11149249762563974,
+      "data_age_minutes": 10.7,
       "reasons": [
         "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
         "RSI passato da 75 a 63",
