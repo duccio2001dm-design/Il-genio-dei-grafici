@@ -4695,26 +4695,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-09T22:20:41.080394+00:00",
+    "last_cycle_started_at": "2026-12-09T22:25:33.667584+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-09T22:20:42.826624+00:00",
+        "checked_at": "2026-12-09T22:25:35.684305+00:00",
         "last_candle_ts": 1796853600000,
-        "data_age_minutes": 5.7,
+        "data_age_minutes": 10.6,
         "price": 50122.42,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-09T22:20:43.146992+00:00",
+        "checked_at": "2026-12-09T22:25:35.956529+00:00",
         "last_candle_ts": 1796853600000,
-        "data_age_minutes": 5.7,
+        "data_age_minutes": 10.6,
         "price": 3833.29208,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-09T22:20:43.147494+00:00",
+    "last_cycle_completed_at": "2026-12-09T22:25:35.957333+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -12312,6 +12312,10 @@
       {
         "at": "2026-12-09T22:20+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-09T22:25+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -12326,37 +12330,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-07T01:20:41.558268+00:00",
-      "candle_ts": 1796605200000,
-      "symbol": "XAUUSD",
-      "key": "breakout_short",
-      "title": "Rottura al ribasso del range",
-      "direction": "short",
-      "score": 30,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 3764.17853,
-      "atr_15m": 8.679743616397898,
-      "ema20_15m": 3797.4170361336883,
-      "candle_range_atr": 4.2672596838028625,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "Chiusura sotto il minimo delle ultime 40 candele da 15m",
-        "Candela ampia 4.3 volte l'ATR: c'e' partecipazione dietro la rottura",
-        "\u26a0\ufe0f BREAKOUT ESTESO: range candela 4.27 ATR. Rischio di inseguire il movimento; attendere conferma e non aumentare la size.",
-        "1h in contrasto (rialzista)",
-        "4h in contrasto (rialzista)"
-      ],
-      "plan": {
-        "entry": 3764.17853,
-        "sl": 3827.986911808199,
-        "tp1": 3700.3701481918015,
-        "tp2": 3636.561766383603,
-        "structural_target": 3752.9085,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.18R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-07T01:25:32.526252+00:00",
       "candle_ts": 1796605200000,
@@ -37736,6 +37709,35 @@
       "ema20_15m": 3804.590963019327,
       "candle_range_atr": 0.0848327959573196,
       "data_age_minutes": 5.7,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 75 a 63",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3833.29208,
+        "sl": 3862.64746035012,
+        "tp1": 3803.93669964988,
+        "tp2": 3774.5813192997603,
+        "structural_target": 3820.220465,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.45R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-09T22:25:35.957285+00:00",
+      "candle_ts": 1796853600000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3833.29208,
+      "atr_15m": 20.36948070024054,
+      "ema20_15m": 3804.590963019327,
+      "candle_range_atr": 0.0848327959573196,
+      "data_age_minutes": 10.6,
       "reasons": [
         "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
         "RSI passato da 75 a 63",
