@@ -4727,26 +4727,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-10T02:15:47.418132+00:00",
+    "last_cycle_started_at": "2026-12-10T02:20:48.359272+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-10T02:15:49.129967+00:00",
+        "checked_at": "2026-12-10T02:20:50.184334+00:00",
         "last_candle_ts": 1796868000000,
-        "data_age_minutes": 0.8,
+        "data_age_minutes": 5.8,
         "price": 49000.45,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-10T02:15:49.429700+00:00",
+        "checked_at": "2026-12-10T02:20:50.493867+00:00",
         "last_candle_ts": 1796868000000,
-        "data_age_minutes": 0.8,
+        "data_age_minutes": 5.8,
         "price": 3759.43882,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-10T02:15:49.430252+00:00",
+    "last_cycle_completed_at": "2026-12-10T02:20:50.494401+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -12532,6 +12532,10 @@
       {
         "at": "2026-12-10T02:15+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-10T02:20+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -12546,28 +12550,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-07T05:50:46.004140+00:00",
-      "candle_ts": 1796621400000,
-      "symbol": "XAUUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul supporto a 3.754,57",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 3755.08043,
-      "atr_15m": 9.172749476791864,
-      "ema20_15m": 3770.7936076271644,
-      "candle_range_atr": 1.229534288332538,
-      "data_age_minutes": 5.8,
-      "reasons": [
-        "Livello costruito su 3 tocchi (min 24h)",
-        "Distanza attuale: 0,51, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-07T05:50:46.004155+00:00",
       "candle_ts": 1796621400000,
@@ -37933,6 +37915,34 @@
       "ema20_15m": 3799.0520277275723,
       "candle_range_atr": 0.7925858881521278,
       "data_age_minutes": 0.8,
+      "reasons": [
+        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
+        "Trend orario attuale: laterale"
+      ],
+      "plan": {
+        "entry": 3759.43882,
+        "sl": 3850.4927297514982,
+        "tp1": 3668.3849102485015,
+        "tp2": 3577.331000497003,
+        "structural_target": 3751.78905125,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.08R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-10T02:20:50.494368+00:00",
+      "candle_ts": 1796868000000,
+      "symbol": "XAUUSD",
+      "key": "momentum_down_1h",
+      "title": "L'inerzia oraria passa al ribasso",
+      "direction": "short",
+      "score": 48,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 3759.43882,
+      "atr_15m": 16.657639502996282,
+      "ema20_15m": 3799.0520277275723,
+      "candle_range_atr": 0.7925858881521278,
+      "data_age_minutes": 5.8,
       "reasons": [
         "L'istogramma MACD sull'orario e' sceso sotto lo zero",
         "Trend orario attuale: laterale"
