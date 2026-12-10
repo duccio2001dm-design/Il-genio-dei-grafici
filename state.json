@@ -4791,26 +4791,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-10T09:20:47.849162+00:00",
+    "last_cycle_started_at": "2026-12-10T09:25:31.758607+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-10T09:20:49.651932+00:00",
+        "checked_at": "2026-12-10T09:25:33.065171+00:00",
         "last_candle_ts": 1796893200000,
-        "data_age_minutes": 5.8,
+        "data_age_minutes": 10.6,
         "price": 47606.87,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-10T09:20:49.907809+00:00",
+        "checked_at": "2026-12-10T09:25:33.277647+00:00",
         "last_candle_ts": 1796893200000,
-        "data_age_minutes": 5.8,
+        "data_age_minutes": 10.6,
         "price": 3767.34923,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-10T09:20:49.908338+00:00",
+    "last_cycle_completed_at": "2026-12-10T09:25:33.278498+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -12936,6 +12936,10 @@
       {
         "at": "2026-12-10T09:20+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-10T09:25+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -12950,34 +12954,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-07T13:50:43.032632+00:00",
-      "candle_ts": 1796650200000,
-      "symbol": "BTCUSD",
-      "key": "momentum_down_1h",
-      "title": "L'inerzia oraria passa al ribasso",
-      "direction": "short",
-      "score": 48,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 46695.54,
-      "atr_15m": 333.78357550907896,
-      "ema20_15m": 47327.785138498555,
-      "candle_range_atr": 0.8740993308463919,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
-        "Trend orario attuale: laterale"
-      ],
-      "plan": {
-        "entry": 46695.54,
-        "sl": 48146.16507265272,
-        "tp1": 45244.91492734728,
-        "tp2": 43794.28985469456,
-        "structural_target": 45457.45333333333,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato."
-      }
-    },
     {
       "observed_at": "2026-12-07T13:55:32.605905+00:00",
       "candle_ts": 1796650200000,
@@ -38151,6 +38127,28 @@
       "ema20_15m": 48431.367514885584,
       "candle_range_atr": 0.8466847211611005,
       "data_age_minutes": 5.8,
+      "reasons": [
+        "Il prezzo dista 3.1 ATR dalla EMA20 sui 15m",
+        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
+        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-10T09:25:33.076074+00:00",
+      "candle_ts": 1796893200000,
+      "symbol": "BTCUSD",
+      "key": "overextension",
+      "title": "Prezzo molto esteso al ribasso",
+      "direction": "neutro",
+      "score": 45,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 47606.87,
+      "atr_15m": 264.4668014003202,
+      "ema20_15m": 48431.367514885584,
+      "candle_range_atr": 0.8466847211611005,
+      "data_age_minutes": 10.6,
       "reasons": [
         "Il prezzo dista 3.1 ATR dalla EMA20 sui 15m",
         "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
