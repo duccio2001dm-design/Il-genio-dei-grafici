@@ -4553,11 +4553,11 @@
       "tp2_hit": false,
       "risk_per_unit": 1422.8499383319286,
       "mfe_units": 1640.6200000000026,
-      "mae_units": 804.9499999999971,
+      "mae_units": 859.2999999999956,
       "mfe_r": 1.1530520231271724,
-      "mae_r": 0.5657307761798664,
+      "mae_r": 0.6039287607570142,
       "tp1_ts": 1796830200000,
-      "last_checked_ts": 1796878800000,
+      "last_checked_ts": 1796879700000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -4618,11 +4618,11 @@
       "tp2_hit": false,
       "risk_per_unit": 1921.0447791031038,
       "mfe_units": 849.1299999999974,
-      "mae_units": 1596.4400000000023,
+      "mae_units": 1650.7900000000009,
       "mfe_r": 0.44201468348720047,
-      "mae_r": 0.8310269585414596,
+      "mae_r": 0.8593188550090544,
       "tp1_ts": null,
-      "last_checked_ts": 1796878800000,
+      "last_checked_ts": 1796879700000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -4759,23 +4759,23 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-10T05:25:38.300458+00:00",
+    "last_cycle_started_at": "2026-12-10T05:31:03.674964+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-10T05:25:39.365240+00:00",
-        "last_candle_ts": 1796878800000,
-        "data_age_minutes": 10.7,
-        "price": 48753.45,
-        "signals_detected": 2
+        "checked_at": "2026-12-10T05:31:04.875918+00:00",
+        "last_candle_ts": 1796879700000,
+        "data_age_minutes": 1.1,
+        "price": 48624.32,
+        "signals_detected": 1
       },
       "XAUUSD": {
         "status": "data_error",
-        "checked_at": "2026-12-10T05:25:59.414836+00:00",
-        "error": "Errore di rete su https://api.twelvedata.com/time_series: The read operation timed out"
+        "checked_at": "2026-12-10T05:31:04.915368+00:00",
+        "error": "HTTP 502 da https://api.twelvedata.com/time_series: b'error code: 502\\n'"
       }
     },
-    "last_cycle_completed_at": "2026-12-10T05:25:59.415607+00:00",
+    "last_cycle_completed_at": "2026-12-10T05:31:04.915490+00:00",
     "last_cycle_status": "partial",
     "gaps": [
       {
@@ -12713,6 +12713,10 @@
       {
         "at": "2026-12-10T05:25+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-10T05:31+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -12727,28 +12731,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-07T09:10:42.028781+00:00",
-      "candle_ts": 1796633100000,
-      "symbol": "XAUUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul supporto a 3.790,94",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 3791.88517,
-      "atr_15m": 9.28417134756847,
-      "ema20_15m": 3775.9534188403854,
-      "candle_range_atr": 0.8979422813198685,
-      "data_age_minutes": 10.7,
-      "reasons": [
-        "Livello costruito su 7 tocchi (min orario)",
-        "Distanza attuale: 0,95, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-07T09:15:47.681494+00:00",
       "candle_ts": 1796634000000,
@@ -38053,6 +38035,35 @@
         "tp2": 49152.517098678785,
         "structural_target": 48762.485,
         "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.05R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-10T05:31:04.880954+00:00",
+      "candle_ts": 1796879700000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bull",
+      "title": "Divergenza rialzista sull'RSI",
+      "direction": "long",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 48624.32,
+      "atr_15m": 271.14336700289937,
+      "ema20_15m": 49098.77507694121,
+      "candle_range_atr": 0.904023589842691,
+      "data_age_minutes": 1.1,
+      "reasons": [
+        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
+        "RSI passato da 30 a 33",
+        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 48624.32,
+        "sl": 48500.16698989913,
+        "tp1": 48748.47301010087,
+        "tp2": 48872.62602020174,
+        "structural_target": 48762.485,
+        "warning": null
       }
     }
   ],
