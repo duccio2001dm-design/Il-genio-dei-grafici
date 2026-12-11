@@ -4921,26 +4921,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-11T03:15:48.693045+00:00",
+    "last_cycle_started_at": "2026-12-11T03:20:38.934090+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-11T03:15:50.440559+00:00",
+        "checked_at": "2026-12-11T03:20:40.358821+00:00",
         "last_candle_ts": 1796958000000,
-        "data_age_minutes": 0.8,
+        "data_age_minutes": 5.7,
         "price": 46457.12,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-11T03:15:50.759476+00:00",
+        "checked_at": "2026-12-11T03:20:40.570259+00:00",
         "last_candle_ts": 1796958000000,
-        "data_age_minutes": 0.8,
+        "data_age_minutes": 5.7,
         "price": 3644.612,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-11T03:15:50.759955+00:00",
+    "last_cycle_completed_at": "2026-12-11T03:20:40.571146+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -13926,6 +13926,10 @@
       {
         "at": "2026-12-11T03:15+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-11T03:20+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -13940,50 +13944,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-08T06:55:33.200056+00:00",
-      "candle_ts": 1796711400000,
-      "symbol": "XAUUSD",
-      "key": "squeeze",
-      "title": "Compressione di volatilita'",
-      "direction": "neutro",
-      "score": 55,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 3782.8504,
-      "atr_15m": 8.237371084829402,
-      "ema20_15m": 3779.2575875547827,
-      "candle_range_atr": 0.633363478016506,
-      "data_age_minutes": 10.6,
-      "reasons": [
-        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
-        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
-        "Contesto orario: rialzista"
-      ],
-      "plan": null
-    },
-    {
-      "observed_at": "2026-12-08T07:01:14.126587+00:00",
-      "candle_ts": 1796712300000,
-      "symbol": "XAUUSD",
-      "key": "squeeze",
-      "title": "Compressione di volatilita'",
-      "direction": "neutro",
-      "score": 55,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 3786.05745,
-      "atr_15m": 8.06274315019875,
-      "ema20_15m": 3779.905193501946,
-      "candle_range_atr": 0.7184378681165704,
-      "data_age_minutes": 1.2,
-      "reasons": [
-        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
-        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
-        "Contesto orario: rialzista debole"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-08T07:05:33.556601+00:00",
       "candle_ts": 1796712300000,
@@ -39218,6 +39178,58 @@
       "ema20_15m": 3666.0320429018166,
       "candle_range_atr": 0.9208248021170976,
       "data_age_minutes": 0.8,
+      "reasons": [
+        "Livello costruito su 2 tocchi (min 24h)",
+        "Distanza attuale: 1,82, meno di mezzo ATR",
+        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-11T03:20:40.366607+00:00",
+      "candle_ts": 1796958000000,
+      "symbol": "BTCUSD",
+      "key": "breakout_short",
+      "title": "Rottura al ribasso del range",
+      "direction": "short",
+      "score": 76,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 46457.12,
+      "atr_15m": 273.42765989062826,
+      "ema20_15m": 47038.941365634906,
+      "candle_range_atr": 1.5777847792449429,
+      "data_age_minutes": 5.7,
+      "reasons": [
+        "Chiusura sotto il minimo delle ultime 40 candele da 15m",
+        "Candela ampia 1.6 volte l'ATR: c'e' partecipazione dietro la rottura",
+        "1h coerente (ribassista)",
+        "4h coerente (ribassista debole)"
+      ],
+      "plan": {
+        "entry": 46457.12,
+        "sl": 47514.34829796719,
+        "tp1": 45399.891702032815,
+        "tp2": 44342.66340406563,
+        "structural_target": 46104.18,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.33R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-11T03:20:40.571088+00:00",
+      "candle_ts": 1796958000000,
+      "symbol": "XAUUSD",
+      "key": "level_approach",
+      "title": "Prezzo sul resistenza a 3.646,43",
+      "direction": "neutro",
+      "score": 58,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 3644.612,
+      "atr_15m": 10.403509959739283,
+      "ema20_15m": 3666.0320429018166,
+      "candle_range_atr": 0.9208248021170976,
+      "data_age_minutes": 5.7,
       "reasons": [
         "Livello costruito su 2 tocchi (min 24h)",
         "Distanza attuale: 1,82, meno di mezzo ATR",
