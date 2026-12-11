@@ -4921,26 +4921,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-11T05:35:38.498122+00:00",
+    "last_cycle_started_at": "2026-12-11T05:40:50.078611+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-11T05:35:39.656368+00:00",
+        "checked_at": "2026-12-11T05:40:51.821428+00:00",
         "last_candle_ts": 1796966100000,
-        "data_age_minutes": 5.7,
+        "data_age_minutes": 10.9,
         "price": 46659.35,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-11T05:35:39.783001+00:00",
+        "checked_at": "2026-12-11T05:40:52.094791+00:00",
         "last_candle_ts": 1796966100000,
-        "data_age_minutes": 5.7,
+        "data_age_minutes": 10.9,
         "price": 3655.38339,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-11T05:35:39.783393+00:00",
+    "last_cycle_completed_at": "2026-12-11T05:40:52.095239+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -14038,6 +14038,10 @@
       {
         "at": "2026-12-11T05:35+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-11T05:40+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -14052,28 +14056,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-08T10:31:04.858267+00:00",
-      "candle_ts": 1796724900000,
-      "symbol": "XAUUSD",
-      "key": "squeeze",
-      "title": "Compressione di volatilita'",
-      "direction": "neutro",
-      "score": 55,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 3783.47404,
-      "atr_15m": 7.178476822202514,
-      "ema20_15m": 3780.304040842711,
-      "candle_range_atr": 0.7771885510230159,
-      "data_age_minutes": 1.1,
-      "reasons": [
-        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
-        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
-        "Contesto orario: rialzista debole"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-08T10:35:36.049920+00:00",
       "candle_ts": 1796724900000,
@@ -39446,6 +39428,35 @@
       "ema20_15m": 3657.4316874142273,
       "candle_range_atr": 0.7256363609748777,
       "data_age_minutes": 5.7,
+      "reasons": [
+        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
+        "RSI passato da 32 a 36",
+        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3655.38339,
+        "sl": 3638.3567545948495,
+        "tp1": 3672.4100254051505,
+        "tp2": 3689.436660810301,
+        "structural_target": 3675.4788825,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-11T05:40:52.095213+00:00",
+      "candle_ts": 1796966100000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bull",
+      "title": "Divergenza rialzista sull'RSI",
+      "direction": "long",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3655.38339,
+      "atr_15m": 8.46479081030083,
+      "ema20_15m": 3657.4316874142273,
+      "candle_range_atr": 0.7256363609748777,
+      "data_age_minutes": 10.9,
       "reasons": [
         "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
         "RSI passato da 32 a 36",
