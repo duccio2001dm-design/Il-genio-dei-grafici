@@ -4847,7 +4847,7 @@
       "mfe_r": 0.902054677935015,
       "mae_r": 0.35721408453252285,
       "tp1_ts": null,
-      "last_checked_ts": 1797066900000,
+      "last_checked_ts": 1797067800000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -5276,22 +5276,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-12T09:40:37.785595+00:00",
+    "last_cycle_started_at": "2026-12-12T09:45:51.062270+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-12T09:40:39.033423+00:00",
-        "last_candle_ts": 1797066900000,
-        "data_age_minutes": 10.7,
-        "price": 47624.66,
+        "checked_at": "2026-12-12T09:45:53.005124+00:00",
+        "last_candle_ts": 1797067800000,
+        "data_age_minutes": 0.9,
+        "price": 47607.39,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-12T09:40:39.040958+00:00"
+        "checked_at": "2026-12-12T09:45:53.009953+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-12T09:40:39.040975+00:00",
+    "last_cycle_completed_at": "2026-12-12T09:45:53.009964+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -5586,10 +5586,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-11-26T02:23+00:00",
-        "trigger": "schedule"
-      },
       {
         "at": "2026-11-26T11:22+00:00",
         "trigger": "schedule"
@@ -15585,6 +15581,10 @@
       {
         "at": "2026-12-12T09:40+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-12T09:45+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -15599,34 +15599,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-09T13:10:45.086217+00:00",
-      "candle_ts": 1796820300000,
-      "symbol": "BTCUSD",
-      "key": "breakout_long",
-      "title": "Rottura al rialzo del range",
-      "direction": "long",
-      "score": 57,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 49612.25,
-      "atr_15m": 299.63599959883004,
-      "ema20_15m": 48596.02057274099,
-      "candle_range_atr": 1.5453416833088756,
-      "data_age_minutes": 10.8,
-      "reasons": [
-        "Chiusura sopra il massimo delle ultime 40 candele da 15m",
-        "Candela ampia 1.5 volte l'ATR: c'e' partecipazione dietro la rottura"
-      ],
-      "plan": {
-        "entry": 49612.25,
-        "sl": 48014.18920012035,
-        "tp1": 51210.31079987965,
-        "tp2": 52808.371599759295,
-        "structural_target": 49857.045,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.15R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-09T13:15:43.928544+00:00",
       "candle_ts": 1796821200000,
@@ -40638,6 +40610,35 @@
         "sl": 47878.19898929618,
         "tp1": 47371.12101070383,
         "tp2": 47117.58202140765,
+        "structural_target": 47433.915,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-12T09:45:53.009917+00:00",
+      "candle_ts": 1797067800000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 47607.39,
+      "atr_15m": 151.0123478215125,
+      "ema20_15m": 47521.10439261514,
+      "candle_range_atr": 0.7545740573127115,
+      "data_age_minutes": 0.9,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 69 a 64",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 47607.39,
+        "sl": 47877.34370434646,
+        "tp1": 47337.43629565354,
+        "tp2": 47067.48259130708,
         "structural_target": 47433.915,
         "warning": null
       }
