@@ -4847,7 +4847,7 @@
       "mfe_r": 0.902054677935015,
       "mae_r": 0.31897018170040564,
       "tp1_ts": null,
-      "last_checked_ts": 1797059700000,
+      "last_checked_ts": 1797060600000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -5276,22 +5276,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-12T07:40:48.574333+00:00",
+    "last_cycle_started_at": "2026-12-12T07:45:48.738779+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-12T07:40:50.278166+00:00",
-        "last_candle_ts": 1797059700000,
-        "data_age_minutes": 10.8,
-        "price": 47594.36,
+        "checked_at": "2026-12-12T07:45:50.569666+00:00",
+        "last_candle_ts": 1797060600000,
+        "data_age_minutes": 0.8,
+        "price": 47555.18,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-12T07:40:50.283050+00:00"
+        "checked_at": "2026-12-12T07:45:50.574607+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-12T07:40:50.283062+00:00",
+    "last_cycle_completed_at": "2026-12-12T07:45:50.574618+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -5586,10 +5586,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-11-18T12:48+00:00",
-        "trigger": "schedule"
-      },
       {
         "at": "2026-11-18T20:56+00:00",
         "trigger": "schedule"
@@ -15585,6 +15581,10 @@
       {
         "at": "2026-12-12T07:40+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-12T07:45+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -15599,34 +15599,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-09T07:35:34.824098+00:00",
-      "candle_ts": 1796800500000,
-      "symbol": "XAUUSD",
-      "key": "momentum_down_1h",
-      "title": "L'inerzia oraria passa al ribasso",
-      "direction": "short",
-      "score": 48,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3759.58693,
-      "atr_15m": 8.025493947231032,
-      "ema20_15m": 3762.0307789172243,
-      "candle_range_atr": 0.4754573394596958,
-      "data_age_minutes": 5.6,
-      "reasons": [
-        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
-        "Trend orario attuale: laterale"
-      ],
-      "plan": {
-        "entry": 3759.58693,
-        "sl": 3788.8613669736155,
-        "tp1": 3730.3124930263843,
-        "tp2": 3701.0380560527688,
-        "structural_target": 3754.551685,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.17R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-09T07:40:46.988868+00:00",
       "candle_ts": 1796800500000,
@@ -40743,6 +40715,28 @@
       "ema20_15m": 47475.352113217086,
       "candle_range_atr": 1.412459895146331,
       "data_age_minutes": 10.8,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-12T07:45:50.574571+00:00",
+      "candle_ts": 1797060600000,
+      "symbol": "BTCUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 47555.18,
+      "atr_15m": 149.22483588921264,
+      "ema20_15m": 47482.954769101176,
+      "candle_range_atr": 1.1538293808399964,
+      "data_age_minutes": 0.8,
       "reasons": [
         "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
         "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
