@@ -13,9 +13,9 @@
     "XAUUSD:overextension": 1796987752.4930525,
     "XAUUSD:squeeze": 1796995863.8641064,
     "BTCUSD:overextension": 1797000354.0110471,
-    "BTCUSD:squeeze": 1797029143.2019236
+    "BTCUSD:squeeze": 1797051668.2391465
   },
-  "last_summary": 1797023444.8910332,
+  "last_summary": 1797051668.6355681,
   "update_offset": 917340068,
   "trade_journal": [
     {
@@ -4847,7 +4847,7 @@
       "mfe_r": 0.902054677935015,
       "mae_r": 0.29082876368063926,
       "tp1_ts": null,
-      "last_checked_ts": 1797049800000,
+      "last_checked_ts": 1797050700000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -4903,18 +4903,18 @@
       "money_at_risk": 10.0,
       "entry_ts": 1796941800000,
       "created_at": 1796942745.1647959,
-      "status": "open",
+      "status": "sl",
       "tp1_hit": true,
       "tp2_hit": false,
       "risk_per_unit": 724.1740017528282,
       "mfe_units": 1355.3700000000026,
-      "mae_units": 642.489999999998,
+      "mae_units": 740.1699999999983,
       "mfe_r": 1.8716082001278629,
-      "mae_r": 0.8872039018866763,
+      "mae_r": 1.0220886115884478,
       "tp1_ts": 1796975100000,
       "last_checked_ts": 1797049800000,
-      "outcome_ts": null,
-      "outcome_note": null,
+      "outcome_ts": 1797050700000,
+      "outcome_note": "Stop raggiunto sulla candela 15m.",
       "shadow": false,
       "be_hit": true,
       "managed_r": 0.5,
@@ -5276,22 +5276,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-12T04:55:32.074420+00:00",
+    "last_cycle_started_at": "2026-12-12T05:01:05.007672+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-12T04:55:33.861814+00:00",
-        "last_candle_ts": 1797049800000,
-        "data_age_minutes": 10.6,
-        "price": 47527.72,
+        "checked_at": "2026-12-12T05:01:07.378862+00:00",
+        "last_candle_ts": 1797050700000,
+        "data_age_minutes": 1.1,
+        "price": 47552.13,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-12T04:55:33.868558+00:00"
+        "checked_at": "2026-12-12T05:01:08.239244+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-12T04:55:33.868573+00:00",
+    "last_cycle_completed_at": "2026-12-12T05:01:08.635619+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -15509,6 +15509,10 @@
       {
         "at": "2026-12-12T04:55+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-12T05:01+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -15523,35 +15527,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-09T06:15:40.969478+00:00",
-      "candle_ts": 1796796000000,
-      "symbol": "XAUUSD",
-      "key": "divergence_bull",
-      "title": "Divergenza rialzista sull'RSI",
-      "direction": "long",
-      "score": 50,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3756.30295,
-      "atr_15m": 8.910621958441324,
-      "ema20_15m": 3765.1935169239982,
-      "candle_range_atr": 0.3459567709614087,
-      "data_age_minutes": 0.7,
-      "reasons": [
-        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
-        "RSI passato da 33 a 42",
-        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
-      ],
-      "plan": {
-        "entry": 3756.30295,
-        "sl": 3733.4432390207794,
-        "tp1": 3779.16266097922,
-        "tp2": 3802.0223719584405,
-        "structural_target": 3791.5100549999997,
-        "warning": null
-      }
-    },
     {
       "observed_at": "2026-12-09T06:20:42.802920+00:00",
       "candle_ts": 1796796000000,
@@ -40844,44 +40819,32 @@
         "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
       ],
       "plan": null
+    },
+    {
+      "observed_at": "2026-12-12T05:01:08.239160+00:00",
+      "candle_ts": 1797050700000,
+      "symbol": "BTCUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "sent",
+      "detail": "invio Telegram confermato",
+      "price": 47552.13,
+      "atr_15m": 164.79531739752676,
+      "ema20_15m": 47344.537118197855,
+      "candle_range_atr": 1.1216338116823856,
+      "data_age_minutes": 1.1,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
+      ],
+      "plan": null
     }
   ],
   "oracle": {
     "pending": [
-      {
-        "symbol": "BTCUSD",
-        "ts": 1797036300000,
-        "price": 47156.32,
-        "h": {
-          "1h": {
-            "p_up": 0.4657,
-            "lean": "down",
-            "b80": [
-              46837.63,
-              47472.91
-            ],
-            "b50": [
-              47001.81,
-              47314.4
-            ]
-          },
-          "4h": {
-            "p_up": 0.4635,
-            "lean": "down",
-            "b80": [
-              46552.52,
-              47752.04
-            ],
-            "b50": [
-              46881.08,
-              47444.29
-            ]
-          }
-        },
-        "done": [
-          "1h"
-        ]
-      },
       {
         "symbol": "BTCUSD",
         "ts": 1797039900000,
@@ -40980,26 +40943,60 @@
             ]
           }
         },
+        "done": [
+          "1h"
+        ]
+      },
+      {
+        "symbol": "BTCUSD",
+        "ts": 1797050700000,
+        "price": 47552.13,
+        "h": {
+          "1h": {
+            "p_up": 0.4472,
+            "lean": "down",
+            "b80": [
+              47322.37,
+              47779.94
+            ],
+            "b50": [
+              47440.79,
+              47665.93
+            ]
+          },
+          "4h": {
+            "p_up": 0.439,
+            "lean": "down",
+            "b80": [
+              47031.69,
+              48064.66
+            ],
+            "b50": [
+              47315.01,
+              47800.0
+            ]
+          }
+        },
         "done": []
       }
     ],
     "score": {
       "BTCUSD:1h": {
-        "n": 217,
+        "n": 218,
         "hits": 102,
-        "brier": 55.22100201999999,
-        "lean_n": 95,
+        "brier": 55.515416779999995,
+        "lean_n": 96,
         "lean_hits": 44,
-        "in80": 172,
+        "in80": 173,
         "in50": 109
       },
       "BTCUSD:4h": {
-        "n": 214,
+        "n": 215,
         "hits": 102,
-        "brier": 54.36180834,
-        "lean_n": 96,
+        "brier": 54.649640590000004,
+        "lean_n": 97,
         "lean_hits": 40,
-        "in80": 172,
+        "in80": 173,
         "in50": 95
       }
     },
@@ -44451,12 +44448,24 @@
         "p_up": 0.4615,
         "up": 1,
         "in80": 1
+      },
+      {
+        "symbol": "BTCUSD",
+        "ts": 1797036300000,
+        "h": "4h",
+        "p_up": 0.4635,
+        "up": 1,
+        "in80": 1
+      },
+      {
+        "symbol": "BTCUSD",
+        "ts": 1797047100000,
+        "h": "1h",
+        "p_up": 0.4574,
+        "up": 1,
+        "in80": 1
       }
     ]
   },
-  "pending_notices": [
-    "\ud83d\uded1 <b>BTCUSD \u00b7 Stop loss raggiunto</b>\nVENDI da 46.656,5 (Ritracciamento in trend ribassista, 11/12 12:30 UTC)\nStop 47.177,8 \u00b7 T1 46.135,1 \u00b7 T2 45.613,8\nIl Target 1 era gia' stato toccato: con la gestione suggerita eri a pareggio, +0,5R in totale.",
-    "\ud83d\uded1 <b>BTCUSD \u00b7 Stop loss raggiunto</b>\nVENDI da 45.899,1 (Rottura al ribasso del range, 11/12 14:30 UTC)\nStop 47.190,1 \u00b7 T1 44.608,1 \u00b7 T2 43.317,1\nOperazione chiusa in perdita.",
-    "\ud83d\uded1 <b>BTCUSD \u00b7 Stop loss raggiunto</b>\nVENDI da 46.658,9 (Ritracciamento in trend ribassista, 11/12 19:30 UTC)\nStop 47.098,2 \u00b7 T1 46.219,6 \u00b7 T2 45.780,2\nOperazione chiusa in perdita."
-  ]
+  "pending_notices": []
 }
