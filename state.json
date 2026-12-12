@@ -5276,22 +5276,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-12T06:50:47.151864+00:00",
+    "last_cycle_started_at": "2026-12-12T06:55:39.002159+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-12T06:50:48.983893+00:00",
+        "checked_at": "2026-12-12T06:55:40.304497+00:00",
         "last_candle_ts": 1797057000000,
-        "data_age_minutes": 5.8,
+        "data_age_minutes": 10.7,
         "price": 47527.49,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-12T06:50:48.988732+00:00"
+        "checked_at": "2026-12-12T06:55:40.309352+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-12T06:50:48.988742+00:00",
+    "last_cycle_completed_at": "2026-12-12T06:55:40.309362+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -5586,10 +5586,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-11-15T14:58+00:00",
-        "trigger": "schedule"
-      },
       {
         "at": "2026-11-15T20:14+00:00",
         "trigger": "schedule"
@@ -15585,6 +15581,10 @@
       {
         "at": "2026-12-12T06:50+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-12T06:55+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -15599,34 +15599,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-09T07:15:40.684343+00:00",
-      "candle_ts": 1796799600000,
-      "symbol": "XAUUSD",
-      "key": "momentum_down_1h",
-      "title": "L'inerzia oraria passa al ribasso",
-      "direction": "short",
-      "score": 48,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3759.96419,
-      "atr_15m": 8.349318097018008,
-      "ema20_15m": 3762.288026171669,
-      "candle_range_atr": 1.1822390625559676,
-      "data_age_minutes": 0.7,
-      "reasons": [
-        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
-        "Trend orario attuale: laterale"
-      ],
-      "plan": {
-        "entry": 3759.96419,
-        "sl": 3789.0232790485093,
-        "tp1": 3730.905100951491,
-        "tp2": 3701.846011902982,
-        "structural_target": 3754.551685,
-        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.19R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-09T07:20:46.412746+00:00",
       "candle_ts": 1796799600000,
@@ -40797,6 +40769,28 @@
       "ema20_15m": 47436.98828407982,
       "candle_range_atr": 0.6211717274353354,
       "data_age_minutes": 5.8,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-12T06:55:40.309329+00:00",
+      "candle_ts": 1797057000000,
+      "symbol": "BTCUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 47527.49,
+      "atr_15m": 149.4755731774098,
+      "ema20_15m": 47436.98828407982,
+      "candle_range_atr": 0.6211717274353354,
+      "data_age_minutes": 10.7,
       "reasons": [
         "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
         "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
