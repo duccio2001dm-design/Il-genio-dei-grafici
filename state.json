@@ -5276,22 +5276,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-12T00:15:37.824672+00:00",
+    "last_cycle_started_at": "2026-12-12T00:20:41.219828+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-12T00:15:39.660084+00:00",
+        "checked_at": "2026-12-12T00:20:43.257601+00:00",
         "last_candle_ts": 1797033600000,
-        "data_age_minutes": 0.7,
+        "data_age_minutes": 5.7,
         "price": 47104.4,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-12T00:15:39.666371+00:00"
+        "checked_at": "2026-12-12T00:20:43.262716+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-12T00:15:39.666399+00:00",
+    "last_cycle_completed_at": "2026-12-12T00:20:43.262727+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -15285,6 +15285,10 @@
       {
         "at": "2026-12-12T00:15+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-12T00:20+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -15299,34 +15303,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-09T05:35:33.522360+00:00",
-      "candle_ts": 1796793300000,
-      "symbol": "XAUUSD",
-      "key": "momentum_up_1h",
-      "title": "L'inerzia oraria passa al rialzo",
-      "direction": "long",
-      "score": 48,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3763.41165,
-      "atr_15m": 9.045582459700938,
-      "ema20_15m": 3767.645907253703,
-      "candle_range_atr": 0.9591632201301636,
-      "data_age_minutes": 5.6,
-      "reasons": [
-        "L'istogramma MACD sull'orario ha superato lo zero",
-        "Trend orario attuale: laterale"
-      ],
-      "plan": {
-        "entry": 3763.41165,
-        "sl": 3732.4567687701497,
-        "tp1": 3794.3665312298504,
-        "tp2": 3825.3214124597007,
-        "structural_target": 3776.14984,
-        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.41R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-09T05:40:41.104459+00:00",
       "candle_ts": 1796793300000,
@@ -40672,6 +40648,36 @@
       "ema20_15m": 46777.94241542545,
       "candle_range_atr": 2.250806291001135,
       "data_age_minutes": 0.7,
+      "reasons": [
+        "Chiusura sopra il massimo delle ultime 40 candele da 15m",
+        "Candela ampia 2.3 volte l'ATR: c'e' partecipazione dietro la rottura",
+        "4h in contrasto (ribassista debole)",
+        "La rottura arriva da una fase di compressione: espansioni cosi' tendono a durare di piu'"
+      ],
+      "plan": {
+        "entry": 47104.4,
+        "sl": 46305.45328132305,
+        "tp1": 47903.346718676956,
+        "tp2": 48702.29343735391,
+        "structural_target": 47297.424999999996,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.24R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-12T00:20:43.262689+00:00",
+      "candle_ts": 1797033600000,
+      "symbol": "BTCUSD",
+      "key": "breakout_long",
+      "title": "Rottura al rialzo del range",
+      "direction": "long",
+      "score": 56,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 47104.4,
+      "atr_15m": 197.95572892317503,
+      "ema20_15m": 46777.94241542545,
+      "candle_range_atr": 2.250806291001135,
+      "data_age_minutes": 5.7,
       "reasons": [
         "Chiusura sopra il massimo delle ultime 40 candele da 15m",
         "Candela ampia 2.3 volte l'ATR: c'e' partecipazione dietro la rottura",
