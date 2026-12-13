@@ -5373,22 +5373,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-13T14:01:06.894751+00:00",
+    "last_cycle_started_at": "2026-12-13T14:05:31.080778+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-13T14:01:12.491000+00:00",
+        "checked_at": "2026-12-13T14:05:32.914705+00:00",
         "last_candle_ts": 1797169500000,
-        "data_age_minutes": 1.2,
+        "data_age_minutes": 5.5,
         "price": 47864.61,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-13T14:01:12.496528+00:00"
+        "checked_at": "2026-12-13T14:05:32.922095+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-13T14:01:12.496546+00:00",
+    "last_cycle_completed_at": "2026-12-13T14:05:32.922118+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -5683,10 +5683,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-04T22:45+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-04T22:50+00:00",
         "trigger": "workflow_dispatch"
@@ -15682,6 +15678,10 @@
       {
         "at": "2026-12-13T14:01+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-13T14:05+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -15696,37 +15696,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-10T05:01:13.613442+00:00",
-      "candle_ts": 1796877900000,
-      "symbol": "XAUUSD",
-      "key": "pullback_long",
-      "title": "Ritracciamento in trend rialzista",
-      "direction": "long",
-      "score": 70,
-      "decision": "sent",
-      "detail": "invio Telegram confermato",
-      "price": 3796.41172,
-      "atr_15m": 13.327908858305564,
-      "ema20_15m": 3790.105321549659,
-      "candle_range_atr": 0.9293325856052193,
-      "data_age_minutes": 1.2,
-      "reasons": [
-        "Il prezzo e' rientrato sulla zona EMA20/50 dentro un trend orario rialzista",
-        "Chiusura nella parte alta della candela (54% del range)",
-        "RSI a 53: ritracciamento, non ipervenduto",
-        "1h coerente (rialzista debole)",
-        "4h coerente (rialzista debole)"
-      ],
-      "plan": {
-        "entry": 3796.41172,
-        "sl": 3748.259385570847,
-        "tp1": 3844.564054429153,
-        "tp2": 3892.7163888583063,
-        "structural_target": 3820.220465,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.49R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-10T05:05:40.941575+00:00",
       "candle_ts": 1796877900000,
@@ -40921,6 +40890,35 @@
       "ema20_15m": 47869.48162103255,
       "candle_range_atr": 1.6494772102596609,
       "data_age_minutes": 1.2,
+      "reasons": [
+        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
+        "RSI passato da 28 a 34",
+        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 47864.61,
+        "sl": 47438.2697420093,
+        "tp1": 48290.9502579907,
+        "tp2": 48717.290515981396,
+        "structural_target": 48185.094,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-13T14:05:32.922050+00:00",
+      "candle_ts": 1797169500000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bull",
+      "title": "Divergenza rialzista sull'RSI",
+      "direction": "long",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 47864.61,
+      "atr_15m": 174.8675266356598,
+      "ema20_15m": 47869.48162103255,
+      "candle_range_atr": 1.6494772102596609,
+      "data_age_minutes": 5.5,
       "reasons": [
         "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
         "RSI passato da 28 a 34",
