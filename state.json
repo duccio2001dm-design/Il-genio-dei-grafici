@@ -13,7 +13,7 @@
     "XAUUSD:overextension": 1796987752.4930525,
     "XAUUSD:squeeze": 1796995863.8641064,
     "BTCUSD:overextension": 1797157864.638123,
-    "BTCUSD:squeeze": 1797179730.736613
+    "BTCUSD:squeeze": 1797198352.732026
   },
   "last_summary": 1797196542.0696628,
   "update_offset": 917340068,
@@ -4847,7 +4847,7 @@
       "mfe_r": 0.902054677935015,
       "mae_r": 0.8624406575791093,
       "tp1_ts": null,
-      "last_checked_ts": 1797196500000,
+      "last_checked_ts": 1797197400000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -5373,22 +5373,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-13T21:40:44.402088+00:00",
+    "last_cycle_started_at": "2026-12-13T21:45:50.516756+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-13T21:40:46.192429+00:00",
-        "last_candle_ts": 1797196500000,
-        "data_age_minutes": 10.8,
-        "price": 47923.75,
-        "signals_detected": 0
+        "checked_at": "2026-12-13T21:45:52.187891+00:00",
+        "last_candle_ts": 1797197400000,
+        "data_age_minutes": 0.9,
+        "price": 47895.01,
+        "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-13T21:40:46.197165+00:00"
+        "checked_at": "2026-12-13T21:45:52.732105+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-13T21:40:46.197180+00:00",
+    "last_cycle_completed_at": "2026-12-13T21:45:52.732118+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -5683,10 +5683,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-05T06:20+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-05T06:25+00:00",
         "trigger": "workflow_dispatch"
@@ -15682,6 +15678,10 @@
       {
         "at": "2026-12-13T21:40+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-13T21:45+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -15696,28 +15696,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-10T09:50:44.424422+00:00",
-      "candle_ts": 1796895000000,
-      "symbol": "BTCUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul resistenza a 48.022,5",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 47929.28,
-      "atr_15m": 269.6941807992561,
-      "ema20_15m": 48318.693952094545,
-      "candle_range_atr": 1.3130427914704912,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "Livello costruito su 5 tocchi (max orario)",
-        "Distanza attuale: 93,2, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-10T09:55:33.604431+00:00",
       "candle_ts": 1796895000000,
@@ -41006,6 +40984,28 @@
       "ema20_15m": 47801.83725542054,
       "candle_range_atr": 0.7744808136821638,
       "data_age_minutes": 10.6,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-13T21:45:52.732037+00:00",
+      "candle_ts": 1797197400000,
+      "symbol": "BTCUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "sent",
+      "detail": "invio Telegram confermato",
+      "price": 47895.01,
+      "atr_15m": 126.88804298080365,
+      "ema20_15m": 47908.67794301073,
+      "candle_range_atr": 0.4485844265768165,
+      "data_age_minutes": 0.9,
       "reasons": [
         "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
         "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
