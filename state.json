@@ -4847,7 +4847,7 @@
       "mfe_r": 0.902054677935015,
       "mae_r": 0.8624406575791093,
       "tp1_ts": null,
-      "last_checked_ts": 1797158700000,
+      "last_checked_ts": 1797159600000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -5373,22 +5373,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-13T11:10:41.679940+00:00",
+    "last_cycle_started_at": "2026-12-13T11:15:44.906298+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-13T11:10:43.367292+00:00",
-        "last_candle_ts": 1797158700000,
-        "data_age_minutes": 10.7,
-        "price": 47664.32,
-        "signals_detected": 3
+        "checked_at": "2026-12-13T11:15:46.660916+00:00",
+        "last_candle_ts": 1797159600000,
+        "data_age_minutes": 0.8,
+        "price": 47647.71,
+        "signals_detected": 2
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-13T11:10:43.375193+00:00"
+        "checked_at": "2026-12-13T11:15:46.665671+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-13T11:10:43.375212+00:00",
+    "last_cycle_completed_at": "2026-12-13T11:15:46.665682+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -5683,10 +5683,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-04T19:55+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-04T20:01+00:00",
         "trigger": "workflow_dispatch"
@@ -15682,6 +15678,10 @@
       {
         "at": "2026-12-13T11:10+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-13T11:15+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -15696,56 +15696,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-10T01:10:41.677233+00:00",
-      "candle_ts": 1796863500000,
-      "symbol": "XAUUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul resistenza a 3.820,22",
-      "direction": "neutro",
-      "score": 58,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 3816.29104,
-      "atr_15m": 15.237003906024219,
-      "ema20_15m": 3817.0347705517215,
-      "candle_range_atr": 0.3501784230619239,
-      "data_age_minutes": 10.7,
-      "reasons": [
-        "Livello costruito su 2 tocchi (max orario)",
-        "Distanza attuale: 3,93, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
-    {
-      "observed_at": "2026-12-10T01:15:46.811580+00:00",
-      "candle_ts": 1796864400000,
-      "symbol": "BTCUSD",
-      "key": "momentum_down_1h",
-      "title": "L'inerzia oraria passa al ribasso",
-      "direction": "short",
-      "score": 48,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 49604.75,
-      "atr_15m": 335.63349868684725,
-      "ema20_15m": 50095.372474868054,
-      "candle_range_atr": 0.7736414899463423,
-      "data_age_minutes": 0.8,
-      "reasons": [
-        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
-        "Trend orario attuale: laterale"
-      ],
-      "plan": {
-        "entry": 49604.75,
-        "sl": 50732.510049606055,
-        "tp1": 48476.989950393945,
-        "tp2": 47349.22990078789,
-        "structural_target": 48762.485,
-        "warning": null
-      }
-    },
     {
       "observed_at": "2026-12-10T01:20:44.655697+00:00",
       "candle_ts": 1796864400000,
@@ -40809,6 +40759,63 @@
         "tp2": 45566.98698155152,
         "structural_target": 47372.51000000001,
         "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.28R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-13T11:15:46.665631+00:00",
+      "candle_ts": 1797159600000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 47647.71,
+      "atr_15m": 167.84252855122097,
+      "ema20_15m": 48078.60578998606,
+      "candle_range_atr": 0.8363792014558724,
+      "data_age_minutes": 0.8,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 76 a 70",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 47647.71,
+        "sl": 48709.502758565366,
+        "tp1": 46585.91724143463,
+        "tp2": 45524.124482869265,
+        "structural_target": 47372.51000000001,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.26R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-13T11:15:46.665656+00:00",
+      "candle_ts": 1797159600000,
+      "symbol": "BTCUSD",
+      "key": "momentum_down_1h",
+      "title": "L'inerzia oraria passa al ribasso",
+      "direction": "short",
+      "score": 48,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 47647.71,
+      "atr_15m": 167.84252855122097,
+      "ema20_15m": 48078.60578998606,
+      "candle_range_atr": 0.8363792014558724,
+      "data_age_minutes": 0.8,
+      "reasons": [
+        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
+        "Trend orario attuale: laterale"
+      ],
+      "plan": {
+        "entry": 47647.71,
+        "sl": 48709.502758565366,
+        "tp1": 46585.91724143463,
+        "tp2": 45524.124482869265,
+        "structural_target": 47372.51000000001,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.26R: meno di mezzo R di spazio utile."
       }
     }
   ],
