@@ -5373,26 +5373,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-14T02:30:57.166984+00:00",
+    "last_cycle_started_at": "2026-12-14T02:35:29.330589+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-14T02:30:58.252388+00:00",
+        "checked_at": "2026-12-14T02:35:31.131987+00:00",
         "last_candle_ts": 1797214500000,
-        "data_age_minutes": 1.0,
+        "data_age_minutes": 5.5,
         "price": 47638.89,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-14T02:30:58.394872+00:00",
+        "checked_at": "2026-12-14T02:35:31.437033+00:00",
         "last_candle_ts": 1797214500000,
-        "data_age_minutes": 1.0,
+        "data_age_minutes": 5.5,
         "price": 3714.63226,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-14T02:30:58.395407+00:00",
+    "last_cycle_completed_at": "2026-12-14T02:35:31.437953+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -5687,10 +5687,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-05T11:10+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-05T11:15+00:00",
         "trigger": "workflow_dispatch"
@@ -15686,6 +15682,10 @@
       {
         "at": "2026-12-14T02:30+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-14T02:35+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -15700,59 +15700,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-10T22:50:44.055763+00:00",
-      "candle_ts": 1796941800000,
-      "symbol": "BTCUSD",
-      "key": "breakout_short",
-      "title": "Rottura al ribasso del range",
-      "direction": "short",
-      "score": 86,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 46972.39,
-      "atr_15m": 234.91333917609182,
-      "ema20_15m": 47398.942794510214,
-      "candle_range_atr": 2.159988026987464,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "Chiusura sotto il minimo delle ultime 40 candele da 15m",
-        "Candela ampia 2.2 volte l'ATR: c'e' partecipazione dietro la rottura",
-        "1h coerente (ribassista)",
-        "4h coerente (ribassista debole)",
-        "La rottura arriva da una fase di compressione: espansioni cosi' tendono a durare di piu'"
-      ],
-      "plan": {
-        "entry": 46972.39,
-        "sl": 47696.56400175283,
-        "tp1": 46248.21599824717,
-        "tp2": 45524.04199649434,
-        "structural_target": 46104.18,
-        "warning": null
-      }
-    },
-    {
-      "observed_at": "2026-12-10T22:50:44.055809+00:00",
-      "candle_ts": 1796941800000,
-      "symbol": "BTCUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul resistenza a 46.997,8",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 46972.39,
-      "atr_15m": 234.91333917609182,
-      "ema20_15m": 47398.942794510214,
-      "candle_range_atr": 2.159988026987464,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "Livello costruito su 8 tocchi (min 24h)",
-        "Distanza attuale: 25,4, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-10T22:55:40.618131+00:00",
       "candle_ts": 1796941800000,
@@ -41248,6 +41195,63 @@
       "ema20_15m": 3727.1069711125465,
       "candle_range_atr": 1.322157693505495,
       "data_age_minutes": 1.0,
+      "reasons": [
+        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
+        "Trend orario attuale: laterale"
+      ],
+      "plan": {
+        "entry": 3714.63226,
+        "sl": 3753.2846394362914,
+        "tp1": 3675.9798805637083,
+        "tp2": 3637.327501127417,
+        "structural_target": 3711.53918,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.08R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-14T02:35:31.139554+00:00",
+      "candle_ts": 1797214500000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bull",
+      "title": "Divergenza rialzista sull'RSI",
+      "direction": "long",
+      "score": 50,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 47638.89,
+      "atr_15m": 221.9138243882989,
+      "ema20_15m": 47630.88250821634,
+      "candle_range_atr": 2.092073359015457,
+      "data_age_minutes": 5.5,
+      "reasons": [
+        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
+        "RSI passato da 38 a 44",
+        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 47638.89,
+        "sl": 47029.62585268351,
+        "tp1": 48248.15414731649,
+        "tp2": 48857.41829463298,
+        "structural_target": 47776.7475,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.23R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-14T02:35:31.437905+00:00",
+      "candle_ts": 1797214500000,
+      "symbol": "XAUUSD",
+      "key": "momentum_down_1h",
+      "title": "L'inerzia oraria passa al ribasso",
+      "direction": "short",
+      "score": 48,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 3714.63226,
+      "atr_15m": 6.878218872582807,
+      "ema20_15m": 3727.1069711125465,
+      "candle_range_atr": 1.322157693505495,
+      "data_age_minutes": 5.5,
       "reasons": [
         "L'istogramma MACD sull'orario e' sceso sotto lo zero",
         "Trend orario attuale: laterale"
