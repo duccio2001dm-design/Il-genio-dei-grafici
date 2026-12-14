@@ -1,7 +1,7 @@
 {
   "last_alerts": {
     "BTCUSD:pullback_long": 1793867314.3126047,
-    "BTCUSD:level_approach": 1797271541.9685693,
+    "BTCUSD:level_approach": 1797277247.6141746,
     "XAUUSD:level_approach": 1797261344.1729734,
     "XAUUSD:breakout_short": 1797244263.5928626,
     "BTCUSD:breakout_long": 1797138951.6597028,
@@ -5662,26 +5662,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-14T19:35:33.894071+00:00",
+    "last_cycle_started_at": "2026-12-14T19:40:45.318994+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-14T19:35:34.974339+00:00",
+        "checked_at": "2026-12-14T19:40:47.061541+00:00",
         "last_candle_ts": 1797275700000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 46679.38,
         "signals_detected": 2
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-14T19:35:35.083619+00:00",
+        "checked_at": "2026-12-14T19:40:47.900808+00:00",
         "last_candle_ts": 1797275700000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 3662.41302,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-14T19:35:35.084383+00:00",
+    "last_cycle_completed_at": "2026-12-14T19:40:47.901528+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -5976,10 +5976,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-06T04:05+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-06T04:10+00:00",
         "trigger": "workflow_dispatch"
@@ -15975,6 +15971,10 @@
       {
         "at": "2026-12-14T19:35+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-14T19:40+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -15989,56 +15989,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-11T08:05:51.577966+00:00",
-      "candle_ts": 1796975100000,
-      "symbol": "XAUUSD",
-      "key": "overextension",
-      "title": "Prezzo molto esteso al rialzo",
-      "direction": "neutro",
-      "score": 45,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 3699.2268,
-      "atr_15m": 9.564216516808992,
-      "ema20_15m": 3666.5711200870005,
-      "candle_range_atr": 1.602741842267953,
-      "data_age_minutes": 5.9,
-      "reasons": [
-        "Il prezzo dista 3.4 ATR dalla EMA20 sui 15m",
-        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
-        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
-      ],
-      "plan": null
-    },
-    {
-      "observed_at": "2026-12-11T08:05:51.577999+00:00",
-      "candle_ts": 1796975100000,
-      "symbol": "XAUUSD",
-      "key": "breakout_long",
-      "title": "Rottura al rialzo del range",
-      "direction": "long",
-      "score": 59,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3699.2268,
-      "atr_15m": 9.564216516808992,
-      "ema20_15m": 3666.5711200870005,
-      "candle_range_atr": 1.602741842267953,
-      "data_age_minutes": 5.9,
-      "reasons": [
-        "Chiusura sopra il massimo delle ultime 40 candele da 15m",
-        "Candela ampia 1.6 volte l'ATR: c'e' partecipazione dietro la rottura"
-      ],
-      "plan": {
-        "entry": 3699.2268,
-        "sl": 3642.1909017415956,
-        "tp1": 3756.2626982584043,
-        "tp2": 3813.2985965168086,
-        "structural_target": 3720.33084,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.37R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-11T08:05:51.578023+00:00",
       "candle_ts": 1796975100000,
@@ -41569,6 +41519,59 @@
       "ema20_15m": 46741.53069094066,
       "candle_range_atr": 0.4021061688907378,
       "data_age_minutes": 5.6,
+      "reasons": [
+        "Livello costruito su 3 tocchi (min orario)",
+        "Distanza attuale: 26,8, meno di mezzo ATR",
+        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-14T19:40:47.066965+00:00",
+      "candle_ts": 1797275700000,
+      "symbol": "BTCUSD",
+      "key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 70,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 46679.38,
+      "atr_15m": 215.4903523092838,
+      "ema20_15m": 46741.53069094066,
+      "candle_range_atr": 0.4021061688907378,
+      "data_age_minutes": 10.8,
+      "reasons": [
+        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
+        "Chiusura nella parte bassa della candela (65% del range)",
+        "RSI a 46: rimbalzo tecnico, non ipercomprato",
+        "1h coerente (ribassista debole)",
+        "4h coerente (ribassista debole)"
+      ],
+      "plan": {
+        "entry": 46679.38,
+        "sl": 47299.94710569279,
+        "tp1": 46058.81289430721,
+        "tp2": 45438.24578861442,
+        "structural_target": 46652.62,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.04R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-14T19:40:47.614185+00:00",
+      "candle_ts": 1797275700000,
+      "symbol": "BTCUSD",
+      "key": "level_approach",
+      "title": "Prezzo sul supporto a 46.652,6",
+      "direction": "neutro",
+      "score": 62,
+      "decision": "sent",
+      "detail": "invio Telegram confermato",
+      "price": 46679.38,
+      "atr_15m": 215.4903523092838,
+      "ema20_15m": 46741.53069094066,
+      "candle_range_atr": 0.4021061688907378,
+      "data_age_minutes": 10.8,
       "reasons": [
         "Livello costruito su 3 tocchi (min orario)",
         "Distanza attuale: 26,8, meno di mezzo ATR",
