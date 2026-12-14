@@ -5630,26 +5630,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-14T18:50:51.964830+00:00",
+    "last_cycle_started_at": "2026-12-14T18:55:30.272239+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-14T18:50:53.731809+00:00",
+        "checked_at": "2026-12-14T18:55:31.770490+00:00",
         "last_candle_ts": 1797273000000,
-        "data_age_minutes": 5.9,
+        "data_age_minutes": 10.5,
         "price": 46733.62,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-14T18:50:54.491293+00:00",
+        "checked_at": "2026-12-14T18:55:32.079926+00:00",
         "last_candle_ts": 1797273000000,
-        "data_age_minutes": 5.9,
+        "data_age_minutes": 10.5,
         "price": 3670.19015,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-14T18:50:54.492073+00:00",
+    "last_cycle_completed_at": "2026-12-14T18:55:32.081844+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -5944,10 +5944,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-06T03:20+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-06T03:25+00:00",
         "trigger": "workflow_dispatch"
@@ -15943,6 +15939,10 @@
       {
         "at": "2026-12-14T18:50+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-14T18:55+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -15957,38 +15957,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-11T07:35:31.836721+00:00",
-      "candle_ts": 1796973300000,
-      "symbol": "BTCUSD",
-      "key": "pullback_short",
-      "title": "Ritracciamento in trend ribassista",
-      "direction": "short",
-      "score": 76,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 46777.56,
-      "atr_15m": 211.27292649306122,
-      "ema20_15m": 46778.23832786434,
-      "candle_range_atr": 0.9535059855698702,
-      "data_age_minutes": 5.5,
-      "reasons": [
-        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
-        "Chiusura nella parte bassa della candela (63% del range)",
-        "RSI a 48: rimbalzo tecnico, non ipercomprato",
-        "1h coerente (ribassista)",
-        "4h coerente (ribassista debole)",
-        "ADX 15m a 38: il movimento ha ancora direzionalita'"
-      ],
-      "plan": {
-        "entry": 46777.56,
-        "sl": 47049.71187794792,
-        "tp1": 46505.408122052075,
-        "tp2": 46233.25624410415,
-        "structural_target": 46772.364,
-        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.02R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-11T07:35:31.836763+00:00",
       "candle_ts": 1796973300000,
@@ -41528,6 +41496,35 @@
       "ema20_15m": 46764.999709695505,
       "candle_range_atr": 0.6662368011039292,
       "data_age_minutes": 5.9,
+      "reasons": [
+        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
+        "RSI passato da 36 a 46",
+        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 46733.62,
+        "sl": 46345.756411005466,
+        "tp1": 47121.48358899454,
+        "tp2": 47509.347177989075,
+        "structural_target": 47038.615,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-14T18:55:31.778199+00:00",
+      "candle_ts": 1797273000000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bull",
+      "title": "Divergenza rialzista sull'RSI",
+      "direction": "long",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 46733.62,
+      "atr_15m": 240.84529664846337,
+      "ema20_15m": 46764.999709695505,
+      "candle_range_atr": 0.6662368011039292,
+      "data_age_minutes": 10.5,
       "reasons": [
         "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
         "RSI passato da 36 a 46",
