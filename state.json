@@ -5438,26 +5438,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-14T07:45:44.418481+00:00",
+    "last_cycle_started_at": "2026-12-14T07:50:46.739918+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-14T07:45:46.452652+00:00",
+        "checked_at": "2026-12-14T07:50:48.531923+00:00",
         "last_candle_ts": 1797233400000,
-        "data_age_minutes": 0.8,
+        "data_age_minutes": 5.8,
         "price": 47310.86,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-14T07:45:47.252131+00:00",
+        "checked_at": "2026-12-14T07:50:48.800831+00:00",
         "last_candle_ts": 1797233400000,
-        "data_age_minutes": 0.8,
+        "data_age_minutes": 5.8,
         "price": 3705.07563,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-14T07:45:47.252768+00:00",
+    "last_cycle_completed_at": "2026-12-14T07:50:48.801493+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -5752,10 +5752,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-05T16:25+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-05T16:31+00:00",
         "trigger": "workflow_dispatch"
@@ -15751,6 +15747,10 @@
       {
         "at": "2026-12-14T07:45+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-14T07:50+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -15765,35 +15765,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-11T00:45:44.331766+00:00",
-      "candle_ts": 1796949000000,
-      "symbol": "BTCUSD",
-      "key": "divergence_bull",
-      "title": "Divergenza rialzista sull'RSI",
-      "direction": "long",
-      "score": 50,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 47072.29,
-      "atr_15m": 257.6191580572547,
-      "ema20_15m": 47173.90194960194,
-      "candle_range_atr": 1.378468909991076,
-      "data_age_minutes": 0.7,
-      "reasons": [
-        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
-        "RSI passato da 36 a 43",
-        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
-      ],
-      "plan": {
-        "entry": 47072.29,
-        "sl": 46573.724252582826,
-        "tp1": 47570.855747417176,
-        "tp2": 48069.42149483435,
-        "structural_target": 47275.19,
-        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.41R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-11T00:50:53.698407+00:00",
       "candle_ts": 1796949000000,
@@ -41377,6 +41348,37 @@
       "ema20_15m": 47417.178907786925,
       "candle_range_atr": 1.5239226386349385,
       "data_age_minutes": 0.8,
+      "reasons": [
+        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
+        "Chiusura nella parte bassa della candela (80% del range)",
+        "RSI a 45: rimbalzo tecnico, non ipercomprato",
+        "1h coerente (ribassista debole)",
+        "4h coerente (ribassista debole)"
+      ],
+      "plan": {
+        "entry": 47310.86,
+        "sl": 47688.624624373246,
+        "tp1": 46933.095375626755,
+        "tp2": 46555.33075125351,
+        "structural_target": 47045.013333333336,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-14T07:50:48.536847+00:00",
+      "candle_ts": 1797233400000,
+      "symbol": "BTCUSD",
+      "key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 70,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 47310.86,
+      "atr_15m": 195.08208124416336,
+      "ema20_15m": 47417.178907786925,
+      "candle_range_atr": 1.5239226386349385,
+      "data_age_minutes": 5.8,
       "reasons": [
         "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
         "Chiusura nella parte bassa della candela (80% del range)",
