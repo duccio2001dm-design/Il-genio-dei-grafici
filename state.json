@@ -5694,26 +5694,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-14T22:05:35.242435+00:00",
+    "last_cycle_started_at": "2026-12-14T22:10:46.036372+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-14T22:05:37.038383+00:00",
+        "checked_at": "2026-12-14T22:10:47.734101+00:00",
         "last_candle_ts": 1797284700000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 46349.44,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-14T22:05:37.317371+00:00",
+        "checked_at": "2026-12-14T22:10:47.981931+00:00",
         "last_candle_ts": 1797284700000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 3666.12256,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-14T22:05:37.318462+00:00",
+    "last_cycle_completed_at": "2026-12-14T22:10:47.982680+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -6008,10 +6008,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-06T06:40+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-06T06:45+00:00",
         "trigger": "workflow_dispatch"
@@ -16007,6 +16003,10 @@
       {
         "at": "2026-12-14T22:05+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-14T22:10+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -16021,34 +16021,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-11T08:15:46.647590+00:00",
-      "candle_ts": 1796976000000,
-      "symbol": "XAUUSD",
-      "key": "breakout_long",
-      "title": "Rottura al rialzo del range",
-      "direction": "long",
-      "score": 62,
-      "decision": "trend_filter",
-      "detail": "1h e 4h non entrambi nella direzione del segnale",
-      "price": 3711.99778,
-      "atr_15m": 10.228599622751217,
-      "ema20_15m": 3670.8974686501433,
-      "candle_range_atr": 1.8443951954124689,
-      "data_age_minutes": 0.8,
-      "reasons": [
-        "Chiusura sopra il massimo delle ultime 40 candele da 15m",
-        "Candela ampia 1.8 volte l'ATR: c'e' partecipazione dietro la rottura"
-      ],
-      "plan": {
-        "entry": 3711.99778,
-        "sl": 3641.8587101886246,
-        "tp1": 3782.1368498113757,
-        "tp2": 3852.275919622751,
-        "structural_target": 3720.33084,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.12R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-11T08:15:46.647623+00:00",
       "candle_ts": 1796976000000,
@@ -41616,6 +41588,35 @@
       "ema20_15m": 3666.579583583517,
       "candle_range_atr": 0.8902376711606231,
       "data_age_minutes": 5.6,
+      "reasons": [
+        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
+        "RSI passato da 39 a 43",
+        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3666.12256,
+        "sl": 3656.132745278208,
+        "tp1": 3676.1123747217916,
+        "tp2": 3686.1021894435835,
+        "structural_target": 3676.47059,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-14T22:10:47.982655+00:00",
+      "candle_ts": 1797284700000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bull",
+      "title": "Divergenza rialzista sull'RSI",
+      "direction": "long",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3666.12256,
+      "atr_15m": 5.967889443583735,
+      "ema20_15m": 3666.579583583517,
+      "candle_range_atr": 0.8902376711606231,
+      "data_age_minutes": 10.8,
       "reasons": [
         "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
         "RSI passato da 39 a 43",
