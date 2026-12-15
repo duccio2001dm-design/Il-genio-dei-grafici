@@ -15,7 +15,7 @@
     "BTCUSD:overextension": 1797313545.1568787,
     "BTCUSD:squeeze": 1797259840.092483
   },
-  "last_summary": 1797310876.3295655,
+  "last_summary": 1797325533.3236628,
   "update_offset": 917340068,
   "trade_journal": [
     {
@@ -5792,26 +5792,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-15T09:01:10.176573+00:00",
+    "last_cycle_started_at": "2026-12-15T09:05:31.090118+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-15T09:01:11.434105+00:00",
+        "checked_at": "2026-12-15T09:05:32.664959+00:00",
         "last_candle_ts": 1797324300000,
-        "data_age_minutes": 1.2,
+        "data_age_minutes": 5.5,
         "price": 44537.39,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-15T09:01:11.562988+00:00",
+        "checked_at": "2026-12-15T09:05:32.892079+00:00",
         "last_candle_ts": 1797324300000,
-        "data_age_minutes": 1.2,
-        "price": 3701.45164,
+        "data_age_minutes": 5.5,
+        "price": 3700.1195,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-15T09:01:11.564865+00:00",
+    "last_cycle_completed_at": "2026-12-15T09:05:33.323712+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -6106,10 +6106,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-06T17:30+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-06T17:35+00:00",
         "trigger": "workflow_dispatch"
@@ -16105,6 +16101,10 @@
       {
         "at": "2026-12-15T09:01+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-15T09:05+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -16119,37 +16119,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-11T13:55:34.750019+00:00",
-      "candle_ts": 1796995800000,
-      "symbol": "BTCUSD",
-      "key": "pullback_short",
-      "title": "Ritracciamento in trend ribassista",
-      "direction": "short",
-      "score": 70,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 46675.44,
-      "atr_15m": 192.25590570495936,
-      "ema20_15m": 46737.81769632532,
-      "candle_range_atr": 0.971413592290936,
-      "data_age_minutes": 10.6,
-      "reasons": [
-        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
-        "Chiusura nella parte bassa della candela (72% del range)",
-        "RSI a 47: rimbalzo tecnico, non ipercomprato",
-        "1h coerente (ribassista)",
-        "4h coerente (ribassista debole)"
-      ],
-      "plan": {
-        "entry": 46675.44,
-        "sl": 47175.606771711486,
-        "tp1": 46175.27322828852,
-        "tp2": 45675.106456577036,
-        "structural_target": 46164.36,
-        "warning": null
-      }
-    },
     {
       "observed_at": "2026-12-11T13:55:34.987779+00:00",
       "candle_ts": 1796995800000,
@@ -41813,6 +41782,35 @@
         "tp2": 3674.4066339952615,
         "structural_target": 3700.46718,
         "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.07R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-15T09:05:32.892930+00:00",
+      "candle_ts": 1797324300000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3700.1195,
+      "atr_15m": 6.263286004738427,
+      "ema20_15m": 3699.283395729969,
+      "candle_range_atr": 0.4629007836790805,
+      "data_age_minutes": 5.5,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 76 a 70",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3700.1195,
+        "sl": 3714.9741430023696,
+        "tp1": 3685.26485699763,
+        "tp2": 3670.41021399526,
+        "structural_target": 3684.86992,
+        "warning": null
       }
     }
   ],
