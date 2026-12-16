@@ -15,7 +15,7 @@
     "BTCUSD:overextension": 1797405346.619925,
     "BTCUSD:squeeze": 1797403545.7945094
   },
-  "last_summary": 1797397272.7441115,
+  "last_summary": 1797411938.5360093,
   "update_offset": 917340068,
   "trade_journal": [
     {
@@ -6146,26 +6146,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-16T09:01:07.770841+00:00",
+    "last_cycle_started_at": "2026-12-16T09:05:35.972164+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-16T09:01:09.628009+00:00",
+        "checked_at": "2026-12-16T09:05:37.792237+00:00",
         "last_candle_ts": 1797410700000,
-        "data_age_minutes": 1.2,
+        "data_age_minutes": 5.6,
         "price": 44186.67,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-16T09:01:09.970339+00:00",
+        "checked_at": "2026-12-16T09:05:38.055700+00:00",
         "last_candle_ts": 1797410700000,
-        "data_age_minutes": 1.2,
-        "price": 3667.80101,
+        "data_age_minutes": 5.6,
+        "price": 3666.24518,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-16T09:01:09.971686+00:00",
+    "last_cycle_completed_at": "2026-12-16T09:05:38.536063+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -6460,10 +6460,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-07T17:20+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-07T17:25+00:00",
         "trigger": "workflow_dispatch"
@@ -16459,6 +16455,10 @@
       {
         "at": "2026-12-16T09:01+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-16T09:05+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -16473,28 +16473,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-13T09:25:32.841189+00:00",
-      "candle_ts": 1797152400000,
-      "symbol": "BTCUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul supporto a 48.185,1",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 48187.36,
-      "atr_15m": 151.467308977491,
-      "ema20_15m": 48325.142844417984,
-      "candle_range_atr": 1.01777737414555,
-      "data_age_minutes": 10.5,
-      "reasons": [
-        "Livello costruito su 5 tocchi (max orario)",
-        "Distanza attuale: 2,3, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-13T09:25:32.841222+00:00",
       "candle_ts": 1797152400000,
@@ -42213,6 +42191,34 @@
       "ema20_15m": 44490.6227677884,
       "candle_range_atr": 0.9336516077260192,
       "data_age_minutes": 1.2,
+      "reasons": [
+        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
+        "Trend orario attuale: ribassista"
+      ],
+      "plan": {
+        "entry": 44186.67,
+        "sl": 45088.45073924993,
+        "tp1": 43284.88926075007,
+        "tp2": 42383.10852150014,
+        "structural_target": 43965.32666666666,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.25R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-16T09:05:37.800462+00:00",
+      "candle_ts": 1797410700000,
+      "symbol": "BTCUSD",
+      "key": "momentum_down_1h",
+      "title": "L'inerzia oraria passa al ribasso",
+      "direction": "short",
+      "score": 48,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 44186.67,
+      "atr_15m": 254.60246416643596,
+      "ema20_15m": 44490.6227677884,
+      "candle_range_atr": 0.9336516077260192,
+      "data_age_minutes": 5.6,
       "reasons": [
         "L'istogramma MACD sull'orario e' sceso sotto lo zero",
         "Trend orario attuale: ribassista"
