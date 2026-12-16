@@ -6403,26 +6403,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-16T19:45:45.884649+00:00",
+    "last_cycle_started_at": "2026-12-16T19:50:35.890600+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-16T19:45:47.219281+00:00",
+        "checked_at": "2026-12-16T19:50:37.341212+00:00",
         "last_candle_ts": 1797449400000,
-        "data_age_minutes": 0.8,
+        "data_age_minutes": 5.6,
         "price": 43584.79,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-16T19:45:47.345771+00:00",
+        "checked_at": "2026-12-16T19:50:37.596310+00:00",
         "last_candle_ts": 1797449400000,
-        "data_age_minutes": 0.8,
+        "data_age_minutes": 5.6,
         "price": 3640.41833,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-16T19:45:47.346218+00:00",
+    "last_cycle_completed_at": "2026-12-16T19:50:37.596705+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -6717,10 +6717,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-08T04:20+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-08T04:25+00:00",
         "trigger": "workflow_dispatch"
@@ -16716,6 +16712,10 @@
       {
         "at": "2026-12-16T19:45+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-16T19:50+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -16730,57 +16730,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-13T16:30:57.042811+00:00",
-      "candle_ts": 1797178500000,
-      "symbol": "BTCUSD",
-      "key": "squeeze",
-      "title": "Compressione di volatilita'",
-      "direction": "neutro",
-      "score": 55,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 47718.27,
-      "atr_15m": 176.33457276533423,
-      "ema20_15m": 47860.04950144574,
-      "candle_range_atr": 0.8859862110415895,
-      "data_age_minutes": 1.0,
-      "reasons": [
-        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
-        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
-        "Contesto orario: laterale"
-      ],
-      "plan": null
-    },
-    {
-      "observed_at": "2026-12-13T16:30:57.042827+00:00",
-      "candle_ts": 1797178500000,
-      "symbol": "BTCUSD",
-      "key": "divergence_bull",
-      "title": "Divergenza rialzista sull'RSI",
-      "direction": "long",
-      "score": 50,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 47718.27,
-      "atr_15m": 176.33457276533423,
-      "ema20_15m": 47860.04950144574,
-      "candle_range_atr": 0.8859862110415895,
-      "data_age_minutes": 1.0,
-      "reasons": [
-        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
-        "RSI passato da 28 a 34",
-        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
-      ],
-      "plan": {
-        "entry": 47718.27,
-        "sl": 47621.2196281704,
-        "tp1": 47815.32037182959,
-        "tp2": 47912.37074365919,
-        "structural_target": 47776.7475,
-        "warning": null
-      }
-    },
     {
       "observed_at": "2026-12-13T16:35:30.333356+00:00",
       "candle_ts": 1797178500000,
@@ -42539,6 +42488,67 @@
       "ema20_15m": 3632.7794997550527,
       "candle_range_atr": 0.4885555465367645,
       "data_age_minutes": 0.8,
+      "reasons": [
+        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
+        "Chiusura nella parte bassa della candela (65% del range)",
+        "RSI a 55: rimbalzo tecnico, non ipercomprato",
+        "1h coerente (ribassista)",
+        "4h coerente (ribassista debole)",
+        "ADX 15m a 28: il movimento ha ancora direzionalita'"
+      ],
+      "plan": {
+        "entry": 3640.41833,
+        "sl": 3650.342889806181,
+        "tp1": 3630.493770193819,
+        "tp2": 3620.5692103876377,
+        "structural_target": 3613.8918,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-16T19:50:37.345824+00:00",
+      "candle_ts": 1797449400000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bull",
+      "title": "Divergenza rialzista sull'RSI",
+      "direction": "long",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 43584.79,
+      "atr_15m": 295.7976801733122,
+      "ema20_15m": 43179.663667730914,
+      "candle_range_atr": 0.7082205643981208,
+      "data_age_minutes": 5.6,
+      "reasons": [
+        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
+        "RSI passato da 24 a 31",
+        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 43584.79,
+        "sl": 42361.260695948,
+        "tp1": 44808.319304052,
+        "tp2": 46031.848608103996,
+        "structural_target": 44016.3,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.35R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-16T19:50:37.596681+00:00",
+      "candle_ts": 1797449400000,
+      "symbol": "XAUUSD",
+      "key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 76,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 3640.41833,
+      "atr_15m": 8.569199612362523,
+      "ema20_15m": 3632.7794997550527,
+      "candle_range_atr": 0.4885555465367645,
+      "data_age_minutes": 5.6,
       "reasons": [
         "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
         "Chiusura nella parte bassa della candela (65% del range)",
