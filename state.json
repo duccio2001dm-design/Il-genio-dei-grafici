@@ -6146,26 +6146,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-16T09:05:35.972164+00:00",
+    "last_cycle_started_at": "2026-12-16T09:10:46.242302+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-16T09:05:37.792237+00:00",
+        "checked_at": "2026-12-16T09:10:47.993227+00:00",
         "last_candle_ts": 1797410700000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 44186.67,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-16T09:05:38.055700+00:00",
+        "checked_at": "2026-12-16T09:10:48.292631+00:00",
         "last_candle_ts": 1797410700000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 3666.24518,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-16T09:05:38.536063+00:00",
+    "last_cycle_completed_at": "2026-12-16T09:10:48.293352+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -6460,10 +6460,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-07T17:25+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-07T17:30+00:00",
         "trigger": "workflow_dispatch"
@@ -16459,6 +16455,10 @@
       {
         "at": "2026-12-16T09:05+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-16T09:10+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -16473,35 +16473,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-13T09:25:32.841222+00:00",
-      "candle_ts": 1797152400000,
-      "symbol": "BTCUSD",
-      "key": "divergence_bear",
-      "title": "Divergenza ribassista sull'RSI",
-      "direction": "short",
-      "score": 50,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 48187.36,
-      "atr_15m": 151.467308977491,
-      "ema20_15m": 48325.142844417984,
-      "candle_range_atr": 1.01777737414555,
-      "data_age_minutes": 10.5,
-      "reasons": [
-        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
-        "RSI passato da 76 a 70",
-        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
-      ],
-      "plan": {
-        "entry": 48187.36,
-        "sl": 48707.44019269325,
-        "tp1": 47667.27980730675,
-        "tp2": 47147.199614613506,
-        "structural_target": 48185.094,
-        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.00R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-13T09:30:57.027981+00:00",
       "candle_ts": 1797153300000,
@@ -42219,6 +42190,34 @@
       "ema20_15m": 44490.6227677884,
       "candle_range_atr": 0.9336516077260192,
       "data_age_minutes": 5.6,
+      "reasons": [
+        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
+        "Trend orario attuale: ribassista"
+      ],
+      "plan": {
+        "entry": 44186.67,
+        "sl": 45088.45073924993,
+        "tp1": 43284.88926075007,
+        "tp2": 42383.10852150014,
+        "structural_target": 43965.32666666666,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.25R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-16T09:10:47.998744+00:00",
+      "candle_ts": 1797410700000,
+      "symbol": "BTCUSD",
+      "key": "momentum_down_1h",
+      "title": "L'inerzia oraria passa al ribasso",
+      "direction": "short",
+      "score": 48,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 44186.67,
+      "atr_15m": 254.60246416643596,
+      "ema20_15m": 44490.6227677884,
+      "candle_range_atr": 0.9336516077260192,
+      "data_age_minutes": 10.8,
       "reasons": [
         "L'istogramma MACD sull'orario e' sceso sotto lo zero",
         "Trend orario attuale: ribassista"
