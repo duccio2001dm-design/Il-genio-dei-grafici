@@ -6408,26 +6408,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-17T00:45:43.256601+00:00",
+    "last_cycle_started_at": "2026-12-17T00:50:49.514500+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-17T00:45:44.702493+00:00",
+        "checked_at": "2026-12-17T00:50:51.165686+00:00",
         "last_candle_ts": 1797467400000,
-        "data_age_minutes": 0.7,
+        "data_age_minutes": 5.9,
         "price": 44391.0,
         "signals_detected": 2
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-17T00:45:44.840819+00:00",
+        "checked_at": "2026-12-17T00:50:51.494287+00:00",
         "last_candle_ts": 1797467400000,
-        "data_age_minutes": 0.7,
+        "data_age_minutes": 5.9,
         "price": 3664.25086,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-17T00:45:44.841037+00:00",
+    "last_cycle_completed_at": "2026-12-17T00:50:51.494467+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -6722,10 +6722,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-08T09:20+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-08T09:25+00:00",
         "trigger": "workflow_dispatch"
@@ -16721,6 +16717,10 @@
       {
         "at": "2026-12-17T00:45+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-17T00:50+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -16735,64 +16735,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-14T02:01:09.322559+00:00",
-      "candle_ts": 1797212700000,
-      "symbol": "BTCUSD",
-      "key": "breakout_short",
-      "title": "Rottura al ribasso del range",
-      "direction": "short",
-      "score": 70,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 47125.94,
-      "atr_15m": 195.60041171660743,
-      "ema20_15m": 47659.21957374904,
-      "candle_range_atr": 2.06221447317002,
-      "data_age_minutes": 1.2,
-      "reasons": [
-        "Chiusura sotto il minimo delle ultime 40 candele da 15m",
-        "Candela ampia 2.1 volte l'ATR: c'e' partecipazione dietro la rottura",
-        "4h coerente (ribassista debole)"
-      ],
-      "plan": {
-        "entry": 47125.94,
-        "sl": 48060.580123514985,
-        "tp1": 46191.29987648502,
-        "tp2": 45256.65975297004,
-        "structural_target": 47014.21142857143,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.12R: meno di mezzo R di spazio utile."
-      }
-    },
-    {
-      "observed_at": "2026-12-14T02:01:09.322573+00:00",
-      "candle_ts": 1797212700000,
-      "symbol": "BTCUSD",
-      "key": "divergence_bull",
-      "title": "Divergenza rialzista sull'RSI",
-      "direction": "long",
-      "score": 50,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 47125.94,
-      "atr_15m": 195.60041171660743,
-      "ema20_15m": 47659.21957374904,
-      "candle_range_atr": 2.06221447317002,
-      "data_age_minutes": 1.2,
-      "reasons": [
-        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
-        "RSI passato da 38 a 44",
-        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
-      ],
-      "plan": {
-        "entry": 47125.94,
-        "sl": 47061.519876485014,
-        "tp1": 47190.36012351499,
-        "tp2": 47254.78024702998,
-        "structural_target": 47387.12142857142,
-        "warning": null
-      }
-    },
     {
       "observed_at": "2026-12-14T02:01:09.579887+00:00",
       "candle_ts": 1797212700000,
@@ -42648,6 +42590,58 @@
       "ema20_15m": 43886.86971168565,
       "candle_range_atr": 1.6616084179439226,
       "data_age_minutes": 0.7,
+      "reasons": [
+        "Chiusura sopra il massimo delle ultime 40 candele da 15m",
+        "Candela ampia 1.7 volte l'ATR: c'e' partecipazione dietro la rottura",
+        "4h in contrasto (ribassista)",
+        "La rottura arriva da una fase di compressione: espansioni cosi' tendono a durare di piu'"
+      ],
+      "plan": {
+        "entry": 44391.0,
+        "sl": 43626.137870382525,
+        "tp1": 45155.862129617475,
+        "tp2": 45920.72425923495,
+        "structural_target": 44503.916666666664,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.15R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-17T00:50:51.170980+00:00",
+      "candle_ts": 1797467400000,
+      "symbol": "BTCUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 44391.0,
+      "atr_15m": 249.2404320582686,
+      "ema20_15m": 43886.86971168565,
+      "candle_range_atr": 1.6616084179439226,
+      "data_age_minutes": 5.9,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-17T00:50:51.171025+00:00",
+      "candle_ts": 1797467400000,
+      "symbol": "BTCUSD",
+      "key": "breakout_long",
+      "title": "Rottura al rialzo del range",
+      "direction": "long",
+      "score": 54,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 44391.0,
+      "atr_15m": 249.2404320582686,
+      "ema20_15m": 43886.86971168565,
+      "candle_range_atr": 1.6616084179439226,
+      "data_age_minutes": 5.9,
       "reasons": [
         "Chiusura sopra il massimo delle ultime 40 candele da 15m",
         "Candela ampia 1.7 volte l'ATR: c'e' partecipazione dietro la rottura",
