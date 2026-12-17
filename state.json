@@ -6537,22 +6537,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-17T21:50:51.771154+00:00",
+    "last_cycle_started_at": "2026-12-17T21:55:39.372197+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-17T21:50:53.636593+00:00",
+        "checked_at": "2026-12-17T21:55:40.797166+00:00",
         "last_candle_ts": 1797543000000,
-        "data_age_minutes": 5.9,
+        "data_age_minutes": 10.7,
         "price": 45867.88,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-17T21:50:53.641463+00:00"
+        "checked_at": "2026-12-17T21:55:40.802089+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-17T21:50:53.641472+00:00",
+    "last_cycle_completed_at": "2026-12-17T21:55:40.802097+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -6847,10 +6847,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-09T06:31+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-09T06:35+00:00",
         "trigger": "workflow_dispatch"
@@ -16846,6 +16842,10 @@
       {
         "at": "2026-12-17T21:50+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-17T21:55+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -16860,35 +16860,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-15T18:05:33.079645+00:00",
-      "candle_ts": 1797356700000,
-      "symbol": "XAUUSD",
-      "key": "breakout_long",
-      "title": "Rottura al rialzo del range",
-      "direction": "long",
-      "score": 38,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3717.34536,
-      "atr_15m": 8.53006016752039,
-      "ema20_15m": 3699.671506658477,
-      "candle_range_atr": 1.1950372916259733,
-      "data_age_minutes": 5.6,
-      "reasons": [
-        "Chiusura sopra il massimo delle ultime 40 candele da 15m",
-        "Candela ampia 1.2 volte l'ATR: c'e' partecipazione dietro la rottura",
-        "4h in contrasto (ribassista debole)"
-      ],
-      "plan": {
-        "entry": 3717.34536,
-        "sl": 3675.7046399162396,
-        "tp1": 3758.98608008376,
-        "tp2": 3800.6268001675203,
-        "structural_target": 3731.7545588888897,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.35R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-15T18:10:42.799772+00:00",
       "candle_ts": 1797356700000,
@@ -42359,6 +42330,35 @@
       "ema20_15m": 45929.083859794206,
       "candle_range_atr": 0.8621327207050672,
       "data_age_minutes": 5.9,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 66 a 62",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 45867.88,
+        "sl": 46511.92612899464,
+        "tp1": 45223.83387100536,
+        "tp2": 44579.78774201072,
+        "structural_target": 45649.10333333333,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.34R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-17T21:55:40.802061+00:00",
+      "candle_ts": 1797543000000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 45867.88,
+      "atr_15m": 224.9537633154528,
+      "ema20_15m": 45929.083859794206,
+      "candle_range_atr": 0.8621327207050672,
+      "data_age_minutes": 10.7,
       "reasons": [
         "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
         "RSI passato da 66 a 62",
