@@ -6440,26 +6440,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-17T13:50:41.251302+00:00",
+    "last_cycle_started_at": "2026-12-17T13:55:38.554788+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-17T13:50:42.467260+00:00",
+        "checked_at": "2026-12-17T13:55:40.571721+00:00",
         "last_candle_ts": 1797514200000,
-        "data_age_minutes": 5.7,
+        "data_age_minutes": 10.7,
         "price": 45436.9,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-17T13:50:42.636362+00:00",
+        "checked_at": "2026-12-17T13:55:40.870949+00:00",
         "last_candle_ts": 1797514200000,
-        "data_age_minutes": 5.7,
+        "data_age_minutes": 10.7,
         "price": 3679.08902,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-17T13:50:42.636493+00:00",
+    "last_cycle_completed_at": "2026-12-17T13:55:40.871062+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -6754,10 +6754,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-08T22:30+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-08T22:35+00:00",
         "trigger": "workflow_dispatch"
@@ -16753,6 +16749,10 @@
       {
         "at": "2026-12-17T13:50+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-17T13:55+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -16767,66 +16767,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-14T22:20:41.657724+00:00",
-      "candle_ts": 1797285600000,
-      "symbol": "XAUUSD",
-      "key": "pullback_short",
-      "title": "Ritracciamento in trend ribassista",
-      "direction": "short",
-      "score": 70,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 3665.81268,
-      "atr_15m": 5.647200911899191,
-      "ema20_15m": 3666.5065451469914,
-      "candle_range_atr": 0.2617668510580707,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
-        "Chiusura nella parte bassa della candela (55% del range)",
-        "RSI a 46: rimbalzo tecnico, non ipercomprato",
-        "1h coerente (ribassista)",
-        "4h coerente (ribassista debole)"
-      ],
-      "plan": {
-        "entry": 3665.81268,
-        "sl": 3675.5040604559495,
-        "tp1": 3656.1212995440505,
-        "tp2": 3646.429919088101,
-        "structural_target": 3654.13173,
-        "warning": null
-      }
-    },
-    {
-      "observed_at": "2026-12-14T22:20:41.657768+00:00",
-      "candle_ts": 1797285600000,
-      "symbol": "XAUUSD",
-      "key": "divergence_bull",
-      "title": "Divergenza rialzista sull'RSI",
-      "direction": "long",
-      "score": 50,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3665.81268,
-      "atr_15m": 5.647200911899191,
-      "ema20_15m": 3666.5065451469914,
-      "candle_range_atr": 0.2617668510580707,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
-        "RSI passato da 39 a 43",
-        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
-      ],
-      "plan": {
-        "entry": 3665.81268,
-        "sl": 3656.2930895440504,
-        "tp1": 3675.3322704559496,
-        "tp2": 3684.851860911899,
-        "structural_target": 3676.47059,
-        "warning": null
-      }
-    },
     {
       "observed_at": "2026-12-14T22:25:40.685717+00:00",
       "candle_ts": 1797285600000,
@@ -42087,6 +42027,64 @@
       "ema20_15m": 3681.5762967528167,
       "candle_range_atr": 1.9242054517620641,
       "data_age_minutes": 5.7,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 60 a 50",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3679.08902,
+        "sl": 3701.6205107148976,
+        "tp1": 3656.557529285102,
+        "tp2": 3634.0260385702045,
+        "structural_target": 3672.86255,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.28R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-17T13:55:40.576495+00:00",
+      "candle_ts": 1797514200000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 45436.9,
+      "atr_15m": 189.59328587428612,
+      "ema20_15m": 45421.86734372117,
+      "candle_range_atr": 0.6545590442600678,
+      "data_age_minutes": 10.7,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 70 a 63",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 45436.9,
+        "sl": 45945.87798576229,
+        "tp1": 44927.922014237716,
+        "tp2": 44418.94402847543,
+        "structural_target": 45162.886,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-17T13:55:40.871042+00:00",
+      "candle_ts": 1797514200000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3679.08902,
+      "atr_15m": 7.885301429795617,
+      "ema20_15m": 3681.5762967528167,
+      "candle_range_atr": 1.9242054517620641,
+      "data_age_minutes": 10.7,
       "reasons": [
         "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
         "RSI passato da 60 a 50",
