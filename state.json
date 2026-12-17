@@ -6537,26 +6537,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-17T18:50:52.676841+00:00",
+    "last_cycle_started_at": "2026-12-17T18:55:35.969582+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-17T18:50:53.832309+00:00",
+        "checked_at": "2026-12-17T18:55:37.772638+00:00",
         "last_candle_ts": 1797532200000,
-        "data_age_minutes": 5.9,
+        "data_age_minutes": 10.6,
         "price": 46044.55,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-17T18:50:53.954259+00:00",
+        "checked_at": "2026-12-17T18:55:38.099406+00:00",
         "last_candle_ts": 1797532200000,
-        "data_age_minutes": 5.9,
+        "data_age_minutes": 10.6,
         "price": 3703.60338,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-17T18:50:53.954404+00:00",
+    "last_cycle_completed_at": "2026-12-17T18:55:38.099527+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -6851,10 +6851,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-09T03:35+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-09T03:40+00:00",
         "trigger": "workflow_dispatch"
@@ -16850,6 +16846,10 @@
       {
         "at": "2026-12-17T18:50+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-17T18:55+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -16864,36 +16864,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-15T14:01:14.156832+00:00",
-      "candle_ts": 1797342300000,
-      "symbol": "XAUUSD",
-      "key": "breakout_short",
-      "title": "Rottura al ribasso del range",
-      "direction": "short",
-      "score": 80,
-      "decision": "sent",
-      "detail": "invio Telegram confermato",
-      "price": 3676.3338,
-      "atr_15m": 7.368522770244548,
-      "ema20_15m": 3698.986130538757,
-      "candle_range_atr": 2.5764295764494953,
-      "data_age_minutes": 1.2,
-      "reasons": [
-        "Chiusura sotto il minimo delle ultime 40 candele da 15m",
-        "Candela ampia 2.6 volte l'ATR: c'e' partecipazione dietro la rottura",
-        "1h coerente (ribassista debole)",
-        "4h coerente (ribassista debole)"
-      ],
-      "plan": {
-        "entry": 3676.3338,
-        "sl": 3715.912341385122,
-        "tp1": 3636.7552586148777,
-        "tp2": 3597.1767172297555,
-        "structural_target": 3654.4114066666666,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato."
-      }
-    },
     {
       "observed_at": "2026-12-15T14:05:39.662739+00:00",
       "candle_ts": 1797342300000,
@@ -42103,6 +42073,35 @@
       "ema20_15m": 3690.3949112847554,
       "candle_range_atr": 1.8673192696148653,
       "data_age_minutes": 5.9,
+      "reasons": [
+        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
+        "RSI passato da 41 a 46",
+        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3703.60338,
+        "sl": 3659.0977266548525,
+        "tp1": 3748.1090333451475,
+        "tp2": 3792.614686690295,
+        "structural_target": 3714.8471633333334,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.25R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-17T18:55:38.099507+00:00",
+      "candle_ts": 1797532200000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bull",
+      "title": "Divergenza rialzista sull'RSI",
+      "direction": "long",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3703.60338,
+      "atr_15m": 9.103306690294238,
+      "ema20_15m": 3690.3949112847554,
+      "candle_range_atr": 1.8673192696148653,
+      "data_age_minutes": 10.6,
       "reasons": [
         "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
         "RSI passato da 41 a 46",
