@@ -6431,7 +6431,7 @@
       "mfe_r": 1.4084522383988358,
       "mae_r": 0.5407029384327442,
       "tp1_ts": 1797518700000,
-      "last_checked_ts": 1797542100000,
+      "last_checked_ts": 1797543000000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -6496,7 +6496,7 @@
       "mfe_r": 0.5375578896736655,
       "mae_r": 0.997521086376711,
       "tp1_ts": null,
-      "last_checked_ts": 1797542100000,
+      "last_checked_ts": 1797543000000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -6537,22 +6537,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-17T21:40:42.058147+00:00",
+    "last_cycle_started_at": "2026-12-17T21:45:48.835342+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-17T21:40:43.485051+00:00",
-        "last_candle_ts": 1797542100000,
-        "data_age_minutes": 10.7,
-        "price": 45952.49,
+        "checked_at": "2026-12-17T21:45:50.789422+00:00",
+        "last_candle_ts": 1797543000000,
+        "data_age_minutes": 0.8,
+        "price": 45867.88,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-17T21:40:43.490863+00:00"
+        "checked_at": "2026-12-17T21:45:50.794381+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-17T21:40:43.490876+00:00",
+    "last_cycle_completed_at": "2026-12-17T21:45:50.794392+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -6847,10 +6847,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-09T06:20+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-09T06:25+00:00",
         "trigger": "workflow_dispatch"
@@ -16846,6 +16842,10 @@
       {
         "at": "2026-12-17T21:40+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-17T21:45+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -16860,28 +16860,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-15T18:05:32.822081+00:00",
-      "candle_ts": 1797356700000,
-      "symbol": "BTCUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul supporto a 44.970,0",
-      "direction": "neutro",
-      "score": 58,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 44974.36,
-      "atr_15m": 294.92878437467374,
-      "ema20_15m": 45038.420437044784,
-      "candle_range_atr": 0.6592438931053909,
-      "data_age_minutes": 5.5,
-      "reasons": [
-        "Livello costruito su 2 tocchi (max orario)",
-        "Distanza attuale: 4,4, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-15T18:05:33.079587+00:00",
       "candle_ts": 1797356700000,
@@ -42357,6 +42335,35 @@
         "tp2": 44832.18633755,
         "structural_target": 45649.10333333333,
         "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-17T21:45:50.794356+00:00",
+      "candle_ts": 1797543000000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 45867.88,
+      "atr_15m": 224.9537633154528,
+      "ema20_15m": 45929.083859794206,
+      "candle_range_atr": 0.8621327207050672,
+      "data_age_minutes": 0.8,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 66 a 62",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 45867.88,
+        "sl": 46511.92612899464,
+        "tp1": 45223.83387100536,
+        "tp2": 44579.78774201072,
+        "structural_target": 45649.10333333333,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.34R: meno di mezzo R di spazio utile."
       }
     }
   ],
