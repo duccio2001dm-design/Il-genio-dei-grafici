@@ -6537,26 +6537,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-17T23:30:53.196934+00:00",
+    "last_cycle_started_at": "2026-12-17T23:35:28.938712+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-17T23:30:54.875007+00:00",
+        "checked_at": "2026-12-17T23:35:30.467220+00:00",
         "last_candle_ts": 1797549300000,
-        "data_age_minutes": 0.9,
+        "data_age_minutes": 5.5,
         "price": 45169.09,
         "signals_detected": 2
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-17T23:30:55.196664+00:00",
+        "checked_at": "2026-12-17T23:35:30.695325+00:00",
         "last_candle_ts": 1797549300000,
-        "data_age_minutes": 0.9,
+        "data_age_minutes": 5.5,
         "price": 3688.56612,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-17T23:30:55.196777+00:00",
+    "last_cycle_completed_at": "2026-12-17T23:35:30.695433+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -6851,10 +6851,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-09T08:15+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-09T08:20+00:00",
         "trigger": "workflow_dispatch"
@@ -16850,6 +16846,10 @@
       {
         "at": "2026-12-17T23:30+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-17T23:35+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -16864,50 +16864,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-15T19:50:43.790867+00:00",
-      "candle_ts": 1797363000000,
-      "symbol": "BTCUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul supporto a 45.494,5",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "sent",
-      "detail": "invio Telegram confermato",
-      "price": 45524.14,
-      "atr_15m": 303.58915155873746,
-      "ema20_15m": 45245.02564067631,
-      "candle_range_atr": 0.6518348860094637,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "Livello costruito su 3 tocchi (max orario)",
-        "Distanza attuale: 29,6, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
-    {
-      "observed_at": "2026-12-15T19:50:44.030882+00:00",
-      "candle_ts": 1797363000000,
-      "symbol": "XAUUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul resistenza a 3.715,70",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 3715.40877,
-      "atr_15m": 7.457631923382138,
-      "ema20_15m": 3708.3382446740675,
-      "candle_range_atr": 0.6106777656484805,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "Livello costruito su 5 tocchi (max orario)",
-        "Distanza attuale: 0,29, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-15T19:55:31.807140+00:00",
       "candle_ts": 1797363000000,
@@ -42481,6 +42437,56 @@
       "ema20_15m": 45743.55103176894,
       "candle_range_atr": 1.1235327097511791,
       "data_age_minutes": 0.9,
+      "reasons": [
+        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
+        "Trend orario attuale: laterale"
+      ],
+      "plan": {
+        "entry": 45169.09,
+        "sl": 46251.917757605916,
+        "tp1": 44086.26224239408,
+        "tp2": 43003.43448478816,
+        "structural_target": 45097.426,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.07R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-17T23:35:30.471298+00:00",
+      "candle_ts": 1797549300000,
+      "symbol": "BTCUSD",
+      "key": "level_approach",
+      "title": "Prezzo sul supporto a 45.097,4",
+      "direction": "neutro",
+      "score": 62,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 45169.09,
+      "atr_15m": 227.69252535304858,
+      "ema20_15m": 45743.55103176894,
+      "candle_range_atr": 1.1235327097511791,
+      "data_age_minutes": 5.5,
+      "reasons": [
+        "Livello costruito su 5 tocchi (max orario)",
+        "Distanza attuale: 71,7, meno di mezzo ATR",
+        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-17T23:35:30.471319+00:00",
+      "candle_ts": 1797549300000,
+      "symbol": "BTCUSD",
+      "key": "momentum_down_1h",
+      "title": "L'inerzia oraria passa al ribasso",
+      "direction": "short",
+      "score": 48,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 45169.09,
+      "atr_15m": 227.69252535304858,
+      "ema20_15m": 45743.55103176894,
+      "candle_range_atr": 1.1235327097511791,
+      "data_age_minutes": 5.5,
       "reasons": [
         "L'istogramma MACD sull'orario e' sceso sotto lo zero",
         "Trend orario attuale: laterale"
