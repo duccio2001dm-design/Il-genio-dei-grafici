@@ -59,16 +59,16 @@ jobs:
             exit 0
           fi
           git commit -q -m "stato $(date -u '+%Y-%m-%d %H:%M UTC')"
-          for attempt in 1 2 3; do
+          for attempt in 1 2 3 4 5; do
             if git pull --rebase -q && git push -q; then
               echo "Stato salvato."
               exit 0
             fi
             echo "Salvataggio fallito (tentativo $attempt), riprovo..."
             git rebase --abort 2>/dev/null || true
-            sleep $((attempt * 5))
+            sleep $((attempt * 15))
           done
-          echo "::error::Impossibile salvare state.json dopo 3 tentativi"
+          echo "::error::Impossibile salvare state.json dopo 5 tentativi"
           exit 1
 
       # Battito per il controllo esterno (healthchecks.io, vedi la guida).

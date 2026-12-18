@@ -94,6 +94,19 @@ def in_quiet_hours(cfg: dict) -> bool:
     return datetime.now(timezone.utc).hour in quiet
 
 
+def stops_today(state: dict, symbol: str) -> int:
+    """Stop loss pieni presi oggi (UTC) dai segnali inviati su questo simbolo."""
+    today = datetime.now(timezone.utc).date()
+    count = 0
+    for t in state.get("trade_journal", []):
+        if t.get("symbol") != symbol or t.get("shadow") or t.get("status") != "sl" or t.get("tp1_hit"):
+            continue
+        ts = t.get("outcome_ts") or t.get("last_checked_ts")
+        if ts and datetime.fromtimestamp(ts / 1000, timezone.utc).date() == today:
+            count += 1
+    return count
+
+
 def should_alert(state: dict, symbol: str, signal: analysis.Signal, cooldown_minutes: int) -> bool:
     key = f"{symbol}:{signal.key}"
     last = state["last_alerts"].get(key, 0)
@@ -344,6 +357,14 @@ def run_cycle(cfg: dict, state: dict, bot: notifier.Telegram, demo: bool = False
                 decision, detail = "no_plan", "segnale direzionale senza piano valido"
             elif kind == "operational" and signal.score < min_score:
                 decision, detail = "below_min_score", f"soglia operativa {min_score}"
+            elif kind == "operational" and symbol_cfg.get("operational_signals") is False:
+                decision, detail = "symbol_paused", "segnali operativi sospesi per questo simbolo (registro negativo)"
+                # Non inviato, ma seguito in silenzio: /report dira' se riattivarlo.
+                if should_alert(state, name, signal, cooldown):
+                    mark_alert(state, name, signal)
+                    journal.register_signal(state, name, signal, candle_ts, shadow=True)
+            elif kind == "operational" and stops_today(state, name) >= cfg.get("max_stops_per_day", 0) > 0:
+                decision, detail = "daily_stop_limit", f"gia' {stops_today(state, name)} stop loss oggi su {name}"
             elif (kind == "operational" and symbol_cfg.get("require_trend_alignment")
                   and not analysis.trend_aligned(snapshot, signal.direction)):
                 decision, detail = "trend_filter", "1h e 4h non entrambi nella direzione del segnale"
