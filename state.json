@@ -6665,26 +6665,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-18T11:20:39.489042+00:00",
+    "last_cycle_started_at": "2026-12-18T11:25:36.093768+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-18T11:20:40.942275+00:00",
+        "checked_at": "2026-12-18T11:25:37.831948+00:00",
         "last_candle_ts": 1797591600000,
-        "data_age_minutes": 5.7,
+        "data_age_minutes": 10.6,
         "price": 44550.1,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-18T11:20:41.074716+00:00",
+        "checked_at": "2026-12-18T11:25:38.114677+00:00",
         "last_candle_ts": 1797591600000,
-        "data_age_minutes": 5.7,
+        "data_age_minutes": 10.6,
         "price": 3650.40112,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-18T11:20:41.074935+00:00",
+    "last_cycle_completed_at": "2026-12-18T11:25:38.114858+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -6979,10 +6979,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-09T20:10+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-09T20:15+00:00",
         "trigger": "workflow_dispatch"
@@ -16978,6 +16974,10 @@
       {
         "at": "2026-12-18T11:20+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-18T11:25+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -16992,34 +16992,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-16T09:20:39.589873+00:00",
-      "candle_ts": 1797411600000,
-      "symbol": "BTCUSD",
-      "key": "momentum_down_1h",
-      "title": "L'inerzia oraria passa al ribasso",
-      "direction": "short",
-      "score": 48,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 44149.09,
-      "atr_15m": 255.97014529740483,
-      "ema20_15m": 44458.09583752284,
-      "candle_range_atr": 1.0694606579292176,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
-        "Trend orario attuale: ribassista"
-      ],
-      "plan": {
-        "entry": 44149.09,
-        "sl": 44978.87104358922,
-        "tp1": 43319.30895641077,
-        "tp2": 42489.52791282155,
-        "structural_target": 43965.32666666666,
-        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.22R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-16T09:25:39.274754+00:00",
       "candle_ts": 1797411600000,
@@ -42491,6 +42463,37 @@
       "ema20_15m": 44569.94788048137,
       "candle_range_atr": 0.6917660992728193,
       "data_age_minutes": 5.7,
+      "reasons": [
+        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
+        "Chiusura nella parte bassa della candela (80% del range)",
+        "RSI a 47: rimbalzo tecnico, non ipercomprato",
+        "1h coerente (ribassista)",
+        "4h coerente (ribassista debole)"
+      ],
+      "plan": {
+        "entry": 44550.1,
+        "sl": 44926.31417198105,
+        "tp1": 44173.885828018945,
+        "tp2": 43797.67165603789,
+        "structural_target": 44213.46,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-18T11:25:37.837043+00:00",
+      "candle_ts": 1797591600000,
+      "symbol": "BTCUSD",
+      "key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 70,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 44550.1,
+      "atr_15m": 188.21390660350355,
+      "ema20_15m": 44569.94788048137,
+      "candle_range_atr": 0.6917660992728193,
+      "data_age_minutes": 10.6,
       "reasons": [
         "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
         "Chiusura nella parte bassa della candela (80% del range)",
