@@ -6560,7 +6560,7 @@
       "mfe_r": 0.657614529640485,
       "mae_r": 0.7493101048743016,
       "tp1_ts": null,
-      "last_checked_ts": 1797615900000,
+      "last_checked_ts": 1797616800000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -6588,16 +6588,17 @@
       "tp2_hit": false,
       "risk_per_unit": 23.639402521098873,
       "mfe_units": 28.390150000000176,
-      "mae_units": 3.285559999999805,
+      "mae_units": 6.31394999999975,
       "mfe_r": 1.200967324561656,
-      "mae_r": 0.13898659228241256,
+      "mae_r": 0.26709431401087064,
       "tp1_ts": 1797600600000,
-      "last_checked_ts": 1797615900000,
+      "last_checked_ts": 1797616800000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": true,
-      "be_hit": false,
-      "managed_r": null
+      "be_hit": true,
+      "managed_r": 0.5,
+      "be_ts": 1797616800000
     },
     {
       "id": "BTCUSD|breakout_short|1797588000000|44236.32000000",
@@ -6780,11 +6781,11 @@
       "tp2_hit": false,
       "risk_per_unit": 22.111073413330814,
       "mfe_units": 13.0311200000001,
-      "mae_units": 15.292939999999817,
+      "mae_units": 21.672979999999825,
       "mfe_r": 0.58934814047262,
-      "mae_r": 0.6916416817095669,
+      "mae_r": 0.9801866962701656,
       "tp1_ts": null,
-      "last_checked_ts": 1797615900000,
+      "last_checked_ts": 1797616800000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -6816,7 +6817,7 @@
       "mfe_r": 0.13880983347828146,
       "mae_r": 0.2293522618204154,
       "tp1_ts": null,
-      "last_checked_ts": 1797615900000,
+      "last_checked_ts": 1797616800000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -6839,44 +6840,44 @@
       "money_at_risk": 10.0,
       "entry_ts": 1797611400000,
       "created_at": 1797612346.7813714,
-      "status": "open",
+      "status": "sl",
       "tp1_hit": false,
       "tp2_hit": false,
       "risk_per_unit": 14.808291731877034,
       "mfe_units": 2.25696999999991,
-      "mae_units": 10.235549999999876,
+      "mae_units": 16.615589999999884,
       "mfe_r": 0.15241258349478956,
-      "mae_r": 0.6912039677045492,
+      "mae_r": 1.1220463711038575,
       "tp1_ts": null,
       "last_checked_ts": 1797615900000,
-      "outcome_ts": null,
-      "outcome_note": null,
+      "outcome_ts": 1797616800000,
+      "outcome_note": "Stop raggiunto sulla candela 15m.",
       "shadow": false,
       "be_hit": false,
-      "managed_r": null
+      "managed_r": -1.0
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-18T18:10:40.031180+00:00",
+    "last_cycle_started_at": "2026-12-18T18:15:40.006805+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-18T18:10:41.636452+00:00",
-        "last_candle_ts": 1797615900000,
-        "data_age_minutes": 10.7,
-        "price": 45615.53,
+        "checked_at": "2026-12-18T18:15:41.380520+00:00",
+        "last_candle_ts": 1797616800000,
+        "data_age_minutes": 0.7,
+        "price": 45715.59,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-18T18:10:42.242291+00:00",
-        "last_candle_ts": 1797615900000,
-        "data_age_minutes": 10.7,
-        "price": 3655.06057,
+        "checked_at": "2026-12-18T18:15:41.517102+00:00",
+        "last_candle_ts": 1797616800000,
+        "data_age_minutes": 0.7,
+        "price": 3658.50512,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-18T18:10:42.242971+00:00",
+    "last_cycle_completed_at": "2026-12-18T18:15:41.854260+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -7171,10 +7172,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-10T03:05+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-10T03:10+00:00",
         "trigger": "workflow_dispatch"
@@ -17170,6 +17167,10 @@
       {
         "at": "2026-12-18T18:10+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-18T18:15+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -17184,58 +17185,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-16T15:50:49.195757+00:00",
-      "candle_ts": 1797435000000,
-      "symbol": "BTCUSD",
-      "key": "breakout_short",
-      "title": "Rottura al ribasso del range",
-      "direction": "short",
-      "score": 76,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 42799.76,
-      "atr_15m": 304.6213970777691,
-      "ema20_15m": 43594.203002944225,
-      "candle_range_atr": 1.5622343163192371,
-      "data_age_minutes": 5.8,
-      "reasons": [
-        "Chiusura sotto il minimo delle ultime 40 candele da 15m",
-        "Candela ampia 1.6 volte l'ATR: c'e' partecipazione dietro la rottura",
-        "1h coerente (ribassista)",
-        "4h coerente (ribassista)"
-      ],
-      "plan": {
-        "entry": 42799.76,
-        "sl": 44485.59641912333,
-        "tp1": 41113.923580876675,
-        "tp2": 39428.08716175335,
-        "structural_target": 42462.49,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.20R: meno di mezzo R di spazio utile."
-      }
-    },
-    {
-      "observed_at": "2026-12-16T15:55:41.581818+00:00",
-      "candle_ts": 1797435000000,
-      "symbol": "BTCUSD",
-      "key": "overextension",
-      "title": "Prezzo molto esteso al ribasso",
-      "direction": "neutro",
-      "score": 45,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 42799.76,
-      "atr_15m": 304.6213970777691,
-      "ema20_15m": 43594.203002944225,
-      "candle_range_atr": 1.5622343163192371,
-      "data_age_minutes": 10.7,
-      "reasons": [
-        "Il prezzo dista 2.6 ATR dalla EMA20 sui 15m",
-        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
-        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-16T15:55:41.581851+00:00",
       "candle_ts": 1797435000000,
@@ -42619,6 +42568,50 @@
       "reasons": [
         "Livello costruito su 3 tocchi (min orario)",
         "Distanza attuale: 1,95, meno di mezzo ATR",
+        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-18T18:15:41.388257+00:00",
+      "candle_ts": 1797616800000,
+      "symbol": "BTCUSD",
+      "key": "level_approach",
+      "title": "Prezzo sul supporto a 45.649,1",
+      "direction": "neutro",
+      "score": 62,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 45715.59,
+      "atr_15m": 336.8169473872837,
+      "ema20_15m": 45148.075898218245,
+      "candle_range_atr": 0.6488687748502947,
+      "data_age_minutes": 0.7,
+      "reasons": [
+        "Livello costruito su 3 tocchi (min orario)",
+        "Distanza attuale: 66,5, meno di mezzo ATR",
+        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-18T18:15:41.854189+00:00",
+      "candle_ts": 1797616800000,
+      "symbol": "XAUUSD",
+      "key": "level_approach",
+      "title": "Prezzo sul supporto a 3.657,01",
+      "direction": "neutro",
+      "score": 62,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 3658.50512,
+      "atr_15m": 7.227385875598641,
+      "ema20_15m": 3648.2583983360464,
+      "candle_range_atr": 1.1743485329399292,
+      "data_age_minutes": 0.7,
+      "reasons": [
+        "Livello costruito su 3 tocchi (min orario)",
+        "Distanza attuale: 1,49, meno di mezzo ATR",
         "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
       ],
       "plan": null
