@@ -6793,26 +6793,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-18T16:15:47.491599+00:00",
+    "last_cycle_started_at": "2026-12-18T16:20:40.454361+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-18T16:15:49.154631+00:00",
+        "checked_at": "2026-12-18T16:20:42.352706+00:00",
         "last_candle_ts": 1797609600000,
-        "data_age_minutes": 0.8,
+        "data_age_minutes": 5.7,
         "price": 45124.03,
         "signals_detected": 2
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-18T16:15:49.292647+00:00",
+        "checked_at": "2026-12-18T16:20:42.681804+00:00",
         "last_candle_ts": 1797609600000,
-        "data_age_minutes": 0.8,
+        "data_age_minutes": 5.7,
         "price": 3641.75598,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-18T16:15:49.292920+00:00",
+    "last_cycle_completed_at": "2026-12-18T16:20:42.682089+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -7107,10 +7107,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-10T01:10+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-10T01:15+00:00",
         "trigger": "workflow_dispatch"
@@ -17106,6 +17102,10 @@
       {
         "at": "2026-12-18T16:15+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-18T16:20+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -17120,70 +17120,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-16T13:01:22.389893+00:00",
-      "candle_ts": 1797425100000,
-      "symbol": "XAUUSD",
-      "key": "pullback_short",
-      "title": "Ritracciamento in trend ribassista",
-      "direction": "short",
-      "score": 76,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 3659.34914,
-      "atr_15m": 7.137667881067161,
-      "ema20_15m": 3662.0796438656575,
-      "candle_range_atr": 0.7561783610465809,
-      "data_age_minutes": 1.4,
-      "reasons": [
-        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
-        "Chiusura nella parte bassa della candela (75% del range)",
-        "RSI a 44: rimbalzo tecnico, non ipercomprato",
-        "1h coerente (ribassista)",
-        "4h coerente (ribassista debole)",
-        "ADX 15m a 23: il movimento ha ancora direzionalita'"
-      ],
-      "plan": {
-        "entry": 3659.34914,
-        "sl": 3674.213863940534,
-        "tp1": 3644.4844160594657,
-        "tp2": 3629.6196921189317,
-        "structural_target": 3649.127532,
-        "warning": null
-      }
-    },
-    {
-      "observed_at": "2026-12-16T13:05:44.537908+00:00",
-      "candle_ts": 1797425100000,
-      "symbol": "BTCUSD",
-      "key": "pullback_short",
-      "title": "Ritracciamento in trend ribassista",
-      "direction": "short",
-      "score": 76,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 44029.69,
-      "atr_15m": 266.85338371061187,
-      "ema20_15m": 44048.40089926306,
-      "candle_range_atr": 0.7549463949030215,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
-        "Chiusura nella parte bassa della candela (98% del range)",
-        "RSI a 47: rimbalzo tecnico, non ipercomprato",
-        "1h coerente (ribassista)",
-        "4h coerente (ribassista)",
-        "ADX 15m a 24: il movimento ha ancora direzionalita'"
-      ],
-      "plan": {
-        "entry": 44029.69,
-        "sl": 44474.266015113186,
-        "tp1": 43585.11398488682,
-        "tp2": 43140.537969773635,
-        "structural_target": 44016.3,
-        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.03R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-16T13:05:44.537934+00:00",
       "candle_ts": 1797425100000,
@@ -42553,6 +42489,56 @@
       "ema20_15m": 44655.99772352358,
       "candle_range_atr": 1.0640741329342027,
       "data_age_minutes": 0.8,
+      "reasons": [
+        "L'istogramma MACD sull'orario ha superato lo zero",
+        "Trend orario attuale: laterale"
+      ],
+      "plan": {
+        "entry": 45124.03,
+        "sl": 43673.42228539213,
+        "tp1": 46574.63771460787,
+        "tp2": 48025.245429215734,
+        "structural_target": 45649.10333333333,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.36R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-18T16:20:42.356669+00:00",
+      "candle_ts": 1797609600000,
+      "symbol": "BTCUSD",
+      "key": "level_approach",
+      "title": "Prezzo sul supporto a 45.118,7",
+      "direction": "neutro",
+      "score": 62,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 45124.03,
+      "atr_15m": 334.15904869288505,
+      "ema20_15m": 44655.99772352358,
+      "candle_range_atr": 1.0640741329342027,
+      "data_age_minutes": 5.7,
+      "reasons": [
+        "Livello costruito su 5 tocchi (min orario)",
+        "Distanza attuale: 5,3, meno di mezzo ATR",
+        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-18T16:20:42.356688+00:00",
+      "candle_ts": 1797609600000,
+      "symbol": "BTCUSD",
+      "key": "momentum_up_1h",
+      "title": "L'inerzia oraria passa al rialzo",
+      "direction": "long",
+      "score": 48,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 45124.03,
+      "atr_15m": 334.15904869288505,
+      "ema20_15m": 44655.99772352358,
+      "candle_range_atr": 1.0640741329342027,
+      "data_age_minutes": 5.7,
       "reasons": [
         "L'istogramma MACD sull'orario ha superato lo zero",
         "Trend orario attuale: laterale"
