@@ -6817,7 +6817,7 @@
       "mfe_r": 0.8335670048991154,
       "mae_r": 0.2293522618204154,
       "tp1_ts": null,
-      "last_checked_ts": 1797660000000,
+      "last_checked_ts": 1797660900000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -6913,7 +6913,7 @@
       "mfe_r": 1.9281565970880052,
       "mae_r": 0.7162670912186083,
       "tp1_ts": 1797642900000,
-      "last_checked_ts": 1797660000000,
+      "last_checked_ts": 1797660900000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -6922,22 +6922,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-19T06:25:35.330766+00:00",
+    "last_cycle_started_at": "2026-12-19T06:31:01.866109+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-19T06:25:36.478573+00:00",
-        "last_candle_ts": 1797660000000,
-        "data_age_minutes": 10.6,
-        "price": 46940.75,
+        "checked_at": "2026-12-19T06:31:03.082240+00:00",
+        "last_candle_ts": 1797660900000,
+        "data_age_minutes": 1.1,
+        "price": 46922.55,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-19T06:25:36.483772+00:00"
+        "checked_at": "2026-12-19T06:31:03.087338+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-19T06:25:36.483781+00:00",
+    "last_cycle_completed_at": "2026-12-19T06:31:03.087347+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -7232,10 +7232,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-10T15:30+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-10T15:35+00:00",
         "trigger": "workflow_dispatch"
@@ -17231,6 +17227,10 @@
       {
         "at": "2026-12-19T06:25+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-19T06:31+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -17245,28 +17245,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-17T03:45:44.018614+00:00",
-      "candle_ts": 1797478200000,
-      "symbol": "XAUUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul supporto a 3.673,59",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 3675.08065,
-      "atr_15m": 8.177415541757515,
-      "ema20_15m": 3670.027592677991,
-      "candle_range_atr": 0.9395755860473701,
-      "data_age_minutes": 0.7,
-      "reasons": [
-        "Livello costruito su 3 tocchi (min orario)",
-        "Distanza attuale: 1,49, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-17T03:50:41.220361+00:00",
       "candle_ts": 1797478200000,
@@ -42524,6 +42502,28 @@
       "ema20_15m": 46766.803038945516,
       "candle_range_atr": 1.1115597588246537,
       "data_age_minutes": 10.6,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-19T06:31:03.087305+00:00",
+      "candle_ts": 1797660900000,
+      "symbol": "BTCUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 46922.55,
+      "atr_15m": 206.63778270455757,
+      "ema20_15m": 46781.63608285547,
+      "candle_range_atr": 0.636088900488881,
+      "data_age_minutes": 1.1,
       "reasons": [
         "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
         "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
