@@ -13,7 +13,7 @@
     "XAUUSD:overextension": 1797586256.202388,
     "XAUUSD:squeeze": 1797584476.4437256,
     "BTCUSD:overextension": 1797605143.9393697,
-    "BTCUSD:squeeze": 1797678951.2748916
+    "BTCUSD:squeeze": 1797693341.7031178
   },
   "last_summary": 1797685532.8572137,
   "update_offset": 917340068,
@@ -6817,7 +6817,7 @@
       "mfe_r": 0.9348218420342201,
       "mae_r": 0.2293522618204154,
       "tp1_ts": null,
-      "last_checked_ts": 1797691500000,
+      "last_checked_ts": 1797692400000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -6922,22 +6922,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-19T15:10:40.979850+00:00",
+    "last_cycle_started_at": "2026-12-19T15:15:39.922755+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-19T15:10:42.405195+00:00",
-        "last_candle_ts": 1797691500000,
-        "data_age_minutes": 10.7,
-        "price": 47258.1,
-        "signals_detected": 0
+        "checked_at": "2026-12-19T15:15:41.354370+00:00",
+        "last_candle_ts": 1797692400000,
+        "data_age_minutes": 0.7,
+        "price": 47286.99,
+        "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-19T15:10:42.412577+00:00"
+        "checked_at": "2026-12-19T15:15:41.703213+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-19T15:10:42.412607+00:00",
+    "last_cycle_completed_at": "2026-12-19T15:15:41.703230+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -7232,10 +7232,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-11T00:25+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-11T00:31+00:00",
         "trigger": "workflow_dispatch"
@@ -17231,6 +17227,10 @@
       {
         "at": "2026-12-19T15:10+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-19T15:15+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -17245,28 +17245,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-17T07:55:43.445441+00:00",
-      "candle_ts": 1797492600000,
-      "symbol": "XAUUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul supporto a 3.685,70",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 3685.8219,
-      "atr_15m": 6.507993155547301,
-      "ema20_15m": 3678.908922120275,
-      "candle_range_atr": 0.6303156598288315,
-      "data_age_minutes": 10.7,
-      "reasons": [
-        "Livello costruito su 3 tocchi (max 24h)",
-        "Distanza attuale: 0,13, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-17T07:55:43.445475+00:00",
       "candle_ts": 1797492600000,
@@ -42528,6 +42506,28 @@
         "Livello costruito su 11 tocchi (min orario)",
         "Distanza attuale: 47,0, meno di mezzo ATR",
         "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-19T15:15:41.703130+00:00",
+      "candle_ts": 1797692400000,
+      "symbol": "BTCUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "sent",
+      "detail": "invio Telegram confermato",
+      "price": 47286.99,
+      "atr_15m": 144.0496999918104,
+      "ema20_15m": 47188.22779856683,
+      "candle_range_atr": 0.9627927028510295,
+      "data_age_minutes": 0.7,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
       ],
       "plan": null
     }
