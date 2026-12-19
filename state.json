@@ -13,7 +13,7 @@
     "XAUUSD:overextension": 1797586256.202388,
     "XAUUSD:squeeze": 1797584476.4437256,
     "BTCUSD:overextension": 1797605143.9393697,
-    "BTCUSD:squeeze": 1797633056.811449
+    "BTCUSD:squeeze": 1797660950.2507737
   },
   "last_summary": 1797656468.0337875,
   "update_offset": 917340068,
@@ -6817,7 +6817,7 @@
       "mfe_r": 0.8335670048991154,
       "mae_r": 0.2293522618204154,
       "tp1_ts": null,
-      "last_checked_ts": 1797659100000,
+      "last_checked_ts": 1797660000000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -6913,7 +6913,7 @@
       "mfe_r": 1.9281565970880052,
       "mae_r": 0.7162670912186083,
       "tp1_ts": 1797642900000,
-      "last_checked_ts": 1797659100000,
+      "last_checked_ts": 1797660000000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -6922,22 +6922,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-19T06:10:45.599420+00:00",
+    "last_cycle_started_at": "2026-12-19T06:15:48.479361+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-19T06:10:46.691098+00:00",
-        "last_candle_ts": 1797659100000,
-        "data_age_minutes": 10.8,
-        "price": 47011.66,
-        "signals_detected": 0
+        "checked_at": "2026-12-19T06:15:49.721435+00:00",
+        "last_candle_ts": 1797660000000,
+        "data_age_minutes": 0.8,
+        "price": 46940.75,
+        "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-19T06:10:46.696018+00:00"
+        "checked_at": "2026-12-19T06:15:50.250842+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-19T06:10:46.696039+00:00",
+    "last_cycle_completed_at": "2026-12-19T06:15:50.250853+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -7232,10 +7232,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-10T15:15+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-10T15:20+00:00",
         "trigger": "workflow_dispatch"
@@ -17231,6 +17227,10 @@
       {
         "at": "2026-12-19T06:10+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-19T06:15+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -17245,28 +17245,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-17T03:01:10.697338+00:00",
-      "candle_ts": 1797475500000,
-      "symbol": "XAUUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul supporto a 3.673,59",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 3675.82311,
-      "atr_15m": 8.65120637987379,
-      "ema20_15m": 3667.3841129393313,
-      "candle_range_atr": 1.2664118180659751,
-      "data_age_minutes": 1.2,
-      "reasons": [
-        "Livello costruito su 3 tocchi (min orario)",
-        "Distanza attuale: 2,23, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-17T03:05:39.667218+00:00",
       "candle_ts": 1797475500000,
@@ -42530,6 +42508,28 @@
         "structural_target": 46262.705,
         "warning": null
       }
+    },
+    {
+      "observed_at": "2026-12-19T06:15:50.250782+00:00",
+      "candle_ts": 1797660000000,
+      "symbol": "BTCUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "sent",
+      "detail": "invio Telegram confermato",
+      "price": 46940.75,
+      "atr_15m": 212.4222275279849,
+      "ema20_15m": 46766.803038945516,
+      "candle_range_atr": 1.1115597588246537,
+      "data_age_minutes": 0.8,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
+      ],
+      "plan": null
     }
   ],
   "oracle": {
