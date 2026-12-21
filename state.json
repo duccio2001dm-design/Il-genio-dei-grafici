@@ -7019,26 +7019,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-21T00:20:41.097941+00:00",
+    "last_cycle_started_at": "2026-12-21T00:25:31.795780+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-21T00:20:43.101568+00:00",
+        "checked_at": "2026-12-21T00:25:33.238520+00:00",
         "last_candle_ts": 1797811200000,
-        "data_age_minutes": 5.7,
+        "data_age_minutes": 10.6,
         "price": 46213.95,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-21T00:20:43.428386+00:00",
+        "checked_at": "2026-12-21T00:25:33.490579+00:00",
         "last_candle_ts": 1797811200000,
-        "data_age_minutes": 5.7,
+        "data_age_minutes": 10.6,
         "price": 3673.28963,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-21T00:20:43.428827+00:00",
+    "last_cycle_completed_at": "2026-12-21T00:25:33.490946+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -7333,10 +7333,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-12T10:15+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-12T10:20+00:00",
         "trigger": "workflow_dispatch"
@@ -17332,6 +17328,10 @@
       {
         "at": "2026-12-21T00:20+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-21T00:25+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -17346,57 +17346,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-17T17:50:55.820767+00:00",
-      "candle_ts": 1797528600000,
-      "symbol": "XAUUSD",
-      "key": "breakout_long",
-      "title": "Rottura al rialzo del range",
-      "direction": "long",
-      "score": 48,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3700.7346,
-      "atr_15m": 8.517262196503664,
-      "ema20_15m": 3680.6961607462376,
-      "candle_range_atr": 1.679894274697005,
-      "data_age_minutes": 5.9,
-      "reasons": [
-        "Chiusura sopra il massimo delle ultime 40 candele da 15m",
-        "Candela ampia 1.7 volte l'ATR: c'e' partecipazione dietro la rottura",
-        "4h in contrasto (ribassista debole)"
-      ],
-      "plan": {
-        "entry": 3700.7346,
-        "sl": 3657.671938901748,
-        "tp1": 3743.7972610982515,
-        "tp2": 3786.8599221965032,
-        "structural_target": 3715.7033239999996,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.35R: meno di mezzo R di spazio utile."
-      }
-    },
-    {
-      "observed_at": "2026-12-17T17:55:36.810985+00:00",
-      "candle_ts": 1797528600000,
-      "symbol": "BTCUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul resistenza a 46.238,4",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 46144.6,
-      "atr_15m": 297.1082666897655,
-      "ema20_15m": 45669.84586853992,
-      "candle_range_atr": 0.5172525211506908,
-      "data_age_minutes": 10.6,
-      "reasons": [
-        "Livello costruito su 8 tocchi (max 24h)",
-        "Distanza attuale: 93,8, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-17T17:55:36.811015+00:00",
       "candle_ts": 1797528600000,
@@ -42430,6 +42379,50 @@
       "ema20_15m": 3661.0475487539115,
       "candle_range_atr": 2.970407361183682,
       "data_age_minutes": 5.7,
+      "reasons": [
+        "Il prezzo dista 4.4 ATR dalla EMA20 sui 15m",
+        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
+        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-21T00:25:33.245462+00:00",
+      "candle_ts": 1797811200000,
+      "symbol": "BTCUSD",
+      "key": "level_approach",
+      "title": "Prezzo sul resistenza a 46.234,6",
+      "direction": "neutro",
+      "score": 62,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 46213.95,
+      "atr_15m": 214.42738880989666,
+      "ema20_15m": 46402.5678870825,
+      "candle_range_atr": 1.073929973582603,
+      "data_age_minutes": 10.6,
+      "reasons": [
+        "Livello costruito su 8 tocchi (min orario)",
+        "Distanza attuale: 20,6, meno di mezzo ATR",
+        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-21T00:25:33.490913+00:00",
+      "candle_ts": 1797811200000,
+      "symbol": "XAUUSD",
+      "key": "overextension",
+      "title": "Prezzo molto esteso al rialzo",
+      "direction": "neutro",
+      "score": 45,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 3673.28963,
+      "atr_15m": 2.784166948975094,
+      "ema20_15m": 3661.0475487539115,
+      "candle_range_atr": 2.970407361183682,
+      "data_age_minutes": 10.6,
       "reasons": [
         "Il prezzo dista 4.4 ATR dalla EMA20 sui 15m",
         "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
