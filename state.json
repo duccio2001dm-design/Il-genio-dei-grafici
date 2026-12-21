@@ -6817,7 +6817,7 @@
       "mfe_r": 0.9348218420342201,
       "mae_r": 0.6109972164619941,
       "tp1_ts": null,
-      "last_checked_ts": 1797886800000,
+      "last_checked_ts": 1797887700000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -7138,7 +7138,7 @@
       "mfe_r": 0.9863638883693727,
       "mae_r": 0.20957308764309732,
       "tp1_ts": null,
-      "last_checked_ts": 1797886800000,
+      "last_checked_ts": 1797887700000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -7275,22 +7275,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-21T21:25:39.008574+00:00",
+    "last_cycle_started_at": "2026-12-21T21:31:02.317211+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-21T21:25:40.616283+00:00",
-        "last_candle_ts": 1797886800000,
-        "data_age_minutes": 10.7,
-        "price": 44845.99,
-        "signals_detected": 0
+        "checked_at": "2026-12-21T21:31:03.842294+00:00",
+        "last_candle_ts": 1797887700000,
+        "data_age_minutes": 1.1,
+        "price": 44768.88,
+        "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-21T21:25:40.621266+00:00"
+        "checked_at": "2026-12-21T21:31:03.849485+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-21T21:25:40.621284+00:00",
+    "last_cycle_completed_at": "2026-12-21T21:31:03.849504+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -7585,10 +7585,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-13T07:30+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-13T07:35+00:00",
         "trigger": "workflow_dispatch"
@@ -17584,6 +17580,10 @@
       {
         "at": "2026-12-21T21:25+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-21T21:31+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -17598,28 +17598,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-18T09:35:31.801749+00:00",
-      "candle_ts": 1797585300000,
-      "symbol": "XAUUSD",
-      "key": "overextension",
-      "title": "Prezzo molto esteso al ribasso",
-      "direction": "neutro",
-      "score": 45,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 3653.62667,
-      "atr_15m": 6.243811110612178,
-      "ema20_15m": 3670.0966529032326,
-      "candle_range_atr": 1.4529859791210802,
-      "data_age_minutes": 5.5,
-      "reasons": [
-        "Il prezzo dista 2.6 ATR dalla EMA20 sui 15m",
-        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
-        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-18T09:35:31.801790+00:00",
       "candle_ts": 1797585300000,
@@ -42354,6 +42332,38 @@
         "tp2": 3635.3433781110543,
         "structural_target": 3628.53579,
         "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-21T21:31:03.849441+00:00",
+      "candle_ts": 1797887700000,
+      "symbol": "BTCUSD",
+      "key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 76,
+      "decision": "daily_stop_limit",
+      "detail": "gia' 2 stop loss oggi su BTCUSD",
+      "price": 44768.88,
+      "atr_15m": 185.37910439224677,
+      "ema20_15m": 44804.12904273872,
+      "candle_range_atr": 0.7350342987507762,
+      "data_age_minutes": 1.1,
+      "reasons": [
+        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
+        "Chiusura nella parte bassa della candela (98% del range)",
+        "RSI a 46: rimbalzo tecnico, non ipercomprato",
+        "1h coerente (ribassista)",
+        "4h coerente (ribassista debole)",
+        "ADX 15m a 20: il movimento ha ancora direzionalita'"
+      ],
+      "plan": {
+        "entry": 44768.88,
+        "sl": 44958.473731317674,
+        "tp1": 44579.28626868232,
+        "tp2": 44389.692537364645,
+        "structural_target": 44753.37,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.08R: meno di mezzo R di spazio utile."
       }
     }
   ],
