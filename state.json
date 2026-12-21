@@ -8,7 +8,7 @@
     "XAUUSD:breakout_long": 1796976946.6475513,
     "XAUUSD:pullback_short": 1797622260.087739,
     "BTCUSD:breakout_short": 1797704146.5468102,
-    "BTCUSD:pullback_short": 1797598244.545464,
+    "BTCUSD:pullback_short": 1797835551.734675,
     "XAUUSD:pullback_long": 1796878873.6133463,
     "XAUUSD:overextension": 1797807670.9576461,
     "XAUUSD:squeeze": 1797584476.4437256,
@@ -6817,7 +6817,7 @@
       "mfe_r": 0.9348218420342201,
       "mae_r": 0.2293522618204154,
       "tp1_ts": null,
-      "last_checked_ts": 1797833700000,
+      "last_checked_ts": 1797834600000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -6945,7 +6945,7 @@
       "mfe_r": 1.8559334212381542,
       "mae_r": 0.8865089970042779,
       "tp1_ts": 1797775200000,
-      "last_checked_ts": 1797833700000,
+      "last_checked_ts": 1797834600000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -7016,29 +7016,61 @@
       "shadow": false,
       "be_hit": false,
       "managed_r": -1.0
+    },
+    {
+      "id": "BTCUSD|pullback_short|1797834600000|45845.22000000",
+      "symbol": "BTCUSD",
+      "signal_key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 76,
+      "entry": 45845.22,
+      "sl": 46073.74620964213,
+      "tp1": 45616.69379035787,
+      "tp2": 45388.167580715744,
+      "structural_target": 45750.8025,
+      "size_units": 0.04375865689830493,
+      "money_at_risk": 10.0,
+      "entry_ts": 1797834600000,
+      "created_at": 1797835551.7347515,
+      "status": "open",
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "risk_per_unit": 228.52620964212838,
+      "mfe_units": 0.0,
+      "mae_units": 0.0,
+      "mfe_r": 0.0,
+      "mae_r": 0.0,
+      "tp1_ts": null,
+      "last_checked_ts": 1797834600000,
+      "outcome_ts": null,
+      "outcome_note": null,
+      "shadow": false,
+      "be_hit": false,
+      "managed_r": null
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-21T06:40:41.908883+00:00",
+    "last_cycle_started_at": "2026-12-21T06:45:49.117850+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-21T06:40:43.517074+00:00",
-        "last_candle_ts": 1797833700000,
-        "data_age_minutes": 10.7,
-        "price": 45880.42,
-        "signals_detected": 0
+        "checked_at": "2026-12-21T06:45:51.184257+00:00",
+        "last_candle_ts": 1797834600000,
+        "data_age_minutes": 0.9,
+        "price": 45845.22,
+        "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-21T06:40:43.869777+00:00",
-        "last_candle_ts": 1797833700000,
-        "data_age_minutes": 10.7,
-        "price": 3657.58112,
+        "checked_at": "2026-12-21T06:45:51.985698+00:00",
+        "last_candle_ts": 1797834600000,
+        "data_age_minutes": 0.9,
+        "price": 3656.50823,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-21T06:40:43.869916+00:00",
+    "last_cycle_completed_at": "2026-12-21T06:45:51.985788+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -7333,10 +7365,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-12T16:40+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-12T16:45+00:00",
         "trigger": "workflow_dispatch"
@@ -17332,6 +17360,10 @@
       {
         "at": "2026-12-21T06:40+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-21T06:45+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -17346,35 +17378,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-17T20:35:43.295040+00:00",
-      "candle_ts": 1797538500000,
-      "symbol": "BTCUSD",
-      "key": "divergence_bear",
-      "title": "Divergenza ribassista sull'RSI",
-      "direction": "short",
-      "score": 50,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 46013.77,
-      "atr_15m": 248.84251769187702,
-      "ema20_15m": 45899.98133337536,
-      "candle_range_atr": 1.223705670656547,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
-        "RSI passato da 66 a 62",
-        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
-      ],
-      "plan": {
-        "entry": 46013.77,
-        "sl": 46519.09275530757,
-        "tp1": 45508.44724469243,
-        "tp2": 45003.124489384856,
-        "structural_target": 45649.10333333333,
-        "warning": null
-      }
-    },
     {
       "observed_at": "2026-12-17T20:35:43.596708+00:00",
       "candle_ts": 1797538500000,
@@ -42175,6 +42178,38 @@
         "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
       ],
       "plan": null
+    },
+    {
+      "observed_at": "2026-12-21T06:45:51.734801+00:00",
+      "candle_ts": 1797834600000,
+      "symbol": "BTCUSD",
+      "key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 76,
+      "decision": "sent",
+      "detail": "invio Telegram confermato",
+      "price": 45845.22,
+      "atr_15m": 186.02069880708385,
+      "ema20_15m": 45766.275146328204,
+      "candle_range_atr": 0.9649463804356189,
+      "data_age_minutes": 0.9,
+      "reasons": [
+        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
+        "Chiusura nella parte bassa della candela (96% del range)",
+        "RSI a 51: rimbalzo tecnico, non ipercomprato",
+        "1h coerente (ribassista)",
+        "4h coerente (ribassista debole)",
+        "ADX 15m a 35: il movimento ha ancora direzionalita'"
+      ],
+      "plan": {
+        "entry": 45845.22,
+        "sl": 46073.74620964213,
+        "tp1": 45616.69379035787,
+        "tp2": 45388.167580715744,
+        "structural_target": 45750.8025,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.41R: meno di mezzo R di spazio utile."
+      }
     }
   ],
   "oracle": {
