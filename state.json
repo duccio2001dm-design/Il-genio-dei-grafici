@@ -7307,26 +7307,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-22T01:20:40.961546+00:00",
+    "last_cycle_started_at": "2026-12-22T01:25:31.786088+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-22T01:20:42.770740+00:00",
+        "checked_at": "2026-12-22T01:25:33.845093+00:00",
         "last_candle_ts": 1797901200000,
-        "data_age_minutes": 5.7,
+        "data_age_minutes": 10.6,
         "price": 44842.98,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-22T01:20:42.918249+00:00",
+        "checked_at": "2026-12-22T01:25:34.176483+00:00",
         "last_candle_ts": 1797901200000,
-        "data_age_minutes": 5.7,
+        "data_age_minutes": 10.6,
         "price": 3608.52446,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-22T01:20:42.918891+00:00",
+    "last_cycle_completed_at": "2026-12-22T01:25:34.176968+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -7621,10 +7621,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-13T11:30+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-13T11:35+00:00",
         "trigger": "workflow_dispatch"
@@ -17620,6 +17616,10 @@
       {
         "at": "2026-12-22T01:20+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-22T01:25+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -17634,59 +17634,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-18T12:50:44.666426+00:00",
-      "candle_ts": 1797597000000,
-      "symbol": "XAUUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul supporto a 3.657,01",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 3657.97082,
-      "atr_15m": 5.7331029986010575,
-      "ema20_15m": 3657.34128999813,
-      "candle_range_atr": 1.2144453015581491,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "Livello costruito su 3 tocchi (min orario)",
-        "Distanza attuale: 0,96, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
-    {
-      "observed_at": "2026-12-18T12:55:31.944135+00:00",
-      "candle_ts": 1797597000000,
-      "symbol": "BTCUSD",
-      "key": "pullback_short",
-      "title": "Ritracciamento in trend ribassista",
-      "direction": "short",
-      "score": 70,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 44431.7,
-      "atr_15m": 165.92268023938627,
-      "ema20_15m": 44524.001635998306,
-      "candle_range_atr": 0.9887738057467418,
-      "data_age_minutes": 10.5,
-      "reasons": [
-        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
-        "Chiusura nella parte bassa della candela (50% del range)",
-        "RSI a 43: rimbalzo tecnico, non ipercomprato",
-        "1h coerente (ribassista)",
-        "4h coerente (ribassista debole)"
-      ],
-      "plan": {
-        "entry": 44431.7,
-        "sl": 44759.416804071814,
-        "tp1": 44103.98319592818,
-        "tp2": 43776.26639185636,
-        "structural_target": 44213.46,
-        "warning": null
-      }
-    },
     {
       "observed_at": "2026-12-18T12:55:31.944163+00:00",
       "candle_ts": 1797597000000,
@@ -42283,6 +42230,67 @@
       "ema20_15m": 3619.2628486665153,
       "candle_range_atr": 2.042397231066602,
       "data_age_minutes": 5.7,
+      "reasons": [
+        "Chiusura sotto il minimo delle ultime 40 candele da 15m",
+        "Candela ampia 2.0 volte l'ATR: c'e' partecipazione dietro la rottura",
+        "1h coerente (ribassista)",
+        "4h coerente (ribassista debole)"
+      ],
+      "plan": {
+        "entry": 3608.52446,
+        "sl": 3632.6971245631435,
+        "tp1": 3584.3517954368567,
+        "tp2": 3560.1791308737133,
+        "structural_target": null,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato."
+      }
+    },
+    {
+      "observed_at": "2026-12-22T01:25:33.852304+00:00",
+      "candle_ts": 1797901200000,
+      "symbol": "BTCUSD",
+      "key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 70,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 44842.98,
+      "atr_15m": 158.8075672864946,
+      "ema20_15m": 44918.32838934861,
+      "candle_range_atr": 1.283125253297254,
+      "data_age_minutes": 10.6,
+      "reasons": [
+        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
+        "Chiusura nella parte bassa della candela (64% del range)",
+        "RSI a 46: rimbalzo tecnico, non ipercomprato",
+        "1h coerente (ribassista)",
+        "4h coerente (ribassista debole)"
+      ],
+      "plan": {
+        "entry": 44842.98,
+        "sl": 45199.64227018595,
+        "tp1": 44486.31772981406,
+        "tp2": 44129.65545962811,
+        "structural_target": 44753.37,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.25R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-22T01:25:34.176928+00:00",
+      "candle_ts": 1797901200000,
+      "symbol": "XAUUSD",
+      "key": "breakout_short",
+      "title": "Rottura al ribasso del range",
+      "direction": "short",
+      "score": 80,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 3608.52446,
+      "atr_15m": 5.339069126286191,
+      "ema20_15m": 3619.2628486665153,
+      "candle_range_atr": 2.042397231066602,
+      "data_age_minutes": 10.6,
       "reasons": [
         "Chiusura sotto il minimo delle ultime 40 candele da 15m",
         "Candela ampia 2.0 volte l'ATR: c'e' partecipazione dietro la rottura",
