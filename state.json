@@ -7371,26 +7371,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-22T09:20:51.298550+00:00",
+    "last_cycle_started_at": "2026-12-22T09:25:36.343542+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-22T09:20:54.202034+00:00",
+        "checked_at": "2026-12-22T09:25:38.066617+00:00",
         "last_candle_ts": 1797930000000,
-        "data_age_minutes": 5.9,
+        "data_age_minutes": 10.6,
         "price": 45498.58,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-22T09:20:54.532471+00:00",
+        "checked_at": "2026-12-22T09:25:38.324990+00:00",
         "last_candle_ts": 1797930000000,
-        "data_age_minutes": 5.9,
+        "data_age_minutes": 10.6,
         "price": 3595.4385,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-22T09:20:54.532987+00:00",
+    "last_cycle_completed_at": "2026-12-22T09:25:38.325872+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -7685,10 +7685,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-13T19:30+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-13T19:35+00:00",
         "trigger": "workflow_dispatch"
@@ -17684,6 +17680,10 @@
       {
         "at": "2026-12-22T09:20+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-22T09:25+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -17698,28 +17698,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-18T18:10:42.060276+00:00",
-      "candle_ts": 1797615900000,
-      "symbol": "BTCUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul resistenza a 45.649,1",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "sent",
-      "detail": "invio Telegram confermato",
-      "price": 45615.53,
-      "atr_15m": 345.91440487861297,
-      "ema20_15m": 45088.3375717149,
-      "candle_range_atr": 0.4307713061336223,
-      "data_age_minutes": 10.7,
-      "reasons": [
-        "Livello costruito su 3 tocchi (min orario)",
-        "Distanza attuale: 33,6, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-18T18:10:42.242922+00:00",
       "candle_ts": 1797615900000,
@@ -42401,6 +42379,38 @@
       "ema20_15m": 3600.0094271032026,
       "candle_range_atr": 1.1550516078221977,
       "data_age_minutes": 5.9,
+      "reasons": [
+        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
+        "Chiusura nella parte bassa della candela (99% del range)",
+        "RSI a 43: rimbalzo tecnico, non ipercomprato",
+        "1h coerente (ribassista)",
+        "4h coerente (ribassista debole)",
+        "ADX 15m a 24: il movimento ha ancora direzionalita'"
+      ],
+      "plan": {
+        "entry": 3595.4385,
+        "sl": 3614.9314130852813,
+        "tp1": 3575.945586914719,
+        "tp2": 3556.452673829438,
+        "structural_target": 3589.37545,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.31R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-22T09:25:38.325823+00:00",
+      "candle_ts": 1797930000000,
+      "symbol": "XAUUSD",
+      "key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 76,
+      "decision": "symbol_paused",
+      "detail": "segnali operativi sospesi per questo simbolo (registro negativo)",
+      "price": 3595.4385,
+      "atr_15m": 7.560346170562034,
+      "ema20_15m": 3600.0094271032026,
+      "candle_range_atr": 1.1550516078221977,
+      "data_age_minutes": 10.6,
       "reasons": [
         "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
         "Chiusura nella parte bassa della candela (99% del range)",
