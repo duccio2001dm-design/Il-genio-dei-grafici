@@ -7403,26 +7403,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-22T11:45:50.388556+00:00",
+    "last_cycle_started_at": "2026-12-22T11:46:32.716513+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-22T11:45:52.540551+00:00",
+        "checked_at": "2026-12-22T11:46:34.487833+00:00",
         "last_candle_ts": 1797939000000,
-        "data_age_minutes": 0.9,
+        "data_age_minutes": 1.6,
         "price": 45392.42,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-22T11:45:52.844887+00:00",
+        "checked_at": "2026-12-22T11:46:34.806405+00:00",
         "last_candle_ts": 1797939000000,
-        "data_age_minutes": 0.9,
+        "data_age_minutes": 1.6,
         "price": 3585.52148,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-22T11:45:52.845517+00:00",
+    "last_cycle_completed_at": "2026-12-22T11:46:34.807049+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -7717,10 +7717,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-13T21:55+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-13T22:01+00:00",
         "trigger": "workflow_dispatch"
@@ -17716,6 +17712,10 @@
       {
         "at": "2026-12-22T11:45+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-22T11:46+00:00",
+        "trigger": "schedule"
       }
     ],
     "data_streaks": {
@@ -17730,28 +17730,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-18T18:25:48.430884+00:00",
-      "candle_ts": 1797616800000,
-      "symbol": "BTCUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul supporto a 45.649,1",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 45715.59,
-      "atr_15m": 336.8169473872837,
-      "ema20_15m": 45148.075898218245,
-      "candle_range_atr": 0.6488687748502947,
-      "data_age_minutes": 10.8,
-      "reasons": [
-        "Livello costruito su 3 tocchi (min orario)",
-        "Distanza attuale: 66,5, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-18T18:25:48.713408+00:00",
       "candle_ts": 1797616800000,
@@ -42504,6 +42482,35 @@
       "ema20_15m": 45343.608804351614,
       "candle_range_atr": 0.638644928318858,
       "data_age_minutes": 0.9,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 64 a 61",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 45392.42,
+        "sl": 45749.13017988719,
+        "tp1": 45035.70982011281,
+        "tp2": 44678.99964022562,
+        "structural_target": 45159.712857142855,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-22T11:46:34.492428+00:00",
+      "candle_ts": 1797939000000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 45392.42,
+      "atr_15m": 185.2672662906136,
+      "ema20_15m": 45343.608804351614,
+      "candle_range_atr": 0.638644928318858,
+      "data_age_minutes": 1.6,
       "reasons": [
         "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
         "RSI passato da 64 a 61",
