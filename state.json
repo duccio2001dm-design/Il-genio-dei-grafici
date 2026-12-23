@@ -7759,26 +7759,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-23T18:15:45.443286+00:00",
+    "last_cycle_started_at": "2026-12-23T18:20:52.720002+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-23T18:15:47.020609+00:00",
+        "checked_at": "2026-12-23T18:20:54.845253+00:00",
         "last_candle_ts": 1798048800000,
-        "data_age_minutes": 0.8,
+        "data_age_minutes": 5.9,
         "price": 46816.15,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-23T18:15:47.176606+00:00",
+        "checked_at": "2026-12-23T18:20:55.134255+00:00",
         "last_candle_ts": 1798048800000,
-        "data_age_minutes": 0.8,
+        "data_age_minutes": 5.9,
         "price": 3603.6024,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-23T18:15:47.177430+00:00",
+    "last_cycle_completed_at": "2026-12-23T18:20:55.134753+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8073,10 +8073,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-15T04:45+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-15T04:50+00:00",
         "trigger": "workflow_dispatch"
@@ -18072,6 +18068,10 @@
       {
         "at": "2026-12-23T18:15+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-23T18:20+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18086,35 +18086,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-21T00:05:33.683251+00:00",
-      "candle_ts": 1797810300000,
-      "symbol": "XAUUSD",
-      "key": "breakout_long",
-      "title": "Rottura al rialzo del range",
-      "direction": "long",
-      "score": 62,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 3672.89193,
-      "atr_15m": 2.362171329665491,
-      "ema20_15m": 3659.7589086227445,
-      "candle_range_atr": 3.69252216825235,
-      "data_age_minutes": 5.6,
-      "reasons": [
-        "Chiusura sopra il massimo delle ultime 40 candele da 15m",
-        "Candela ampia 3.7 volte l'ATR: c'e' partecipazione dietro la rottura",
-        "\u26a0\ufe0f BREAKOUT ESTESO: range candela 3.69 ATR. Rischio di inseguire il movimento; attendere conferma e non aumentare la size."
-      ],
-      "plan": {
-        "entry": 3672.89193,
-        "sl": 3651.7869543351676,
-        "tp1": 3693.996905664832,
-        "tp2": 3715.101881329664,
-        "structural_target": 3676.2115400000002,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.16R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-21T00:10:44.648568+00:00",
       "candle_ts": 1797810300000,
@@ -43201,6 +43172,34 @@
       "ema20_15m": 3595.184016883956,
       "candle_range_atr": 1.0762864586220204,
       "data_age_minutes": 0.8,
+      "reasons": [
+        "L'istogramma MACD sull'orario ha superato lo zero",
+        "Trend orario attuale: laterale"
+      ],
+      "plan": {
+        "entry": 3603.6024,
+        "sl": 3564.9460158177035,
+        "tp1": 3642.258784182297,
+        "tp2": 3680.9151683645937,
+        "structural_target": 3614.1835785714284,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.27R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-23T18:20:55.134729+00:00",
+      "candle_ts": 1798048800000,
+      "symbol": "XAUUSD",
+      "key": "momentum_up_1h",
+      "title": "L'inerzia oraria passa al rialzo",
+      "direction": "long",
+      "score": 48,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3603.6024,
+      "atr_15m": 7.611988364593264,
+      "ema20_15m": 3595.184016883956,
+      "candle_range_atr": 1.0762864586220204,
+      "data_age_minutes": 5.9,
       "reasons": [
         "L'istogramma MACD sull'orario ha superato lo zero",
         "Trend orario attuale: laterale"
