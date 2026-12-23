@@ -7534,26 +7534,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-23T04:50:43.394202+00:00",
+    "last_cycle_started_at": "2026-12-23T04:55:33.430023+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-23T04:50:45.325984+00:00",
+        "checked_at": "2026-12-23T04:55:35.086921+00:00",
         "last_candle_ts": 1798000200000,
-        "data_age_minutes": 5.8,
+        "data_age_minutes": 10.6,
         "price": 47253.45,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-23T04:50:45.637714+00:00",
+        "checked_at": "2026-12-23T04:55:35.231682+00:00",
         "last_candle_ts": 1798000200000,
-        "data_age_minutes": 5.8,
+        "data_age_minutes": 10.6,
         "price": 3587.61487,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-23T04:50:45.638366+00:00",
+    "last_cycle_completed_at": "2026-12-23T04:55:35.232261+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -7848,10 +7848,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-14T15:15+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-14T15:20+00:00",
         "trigger": "workflow_dispatch"
@@ -17847,6 +17843,10 @@
       {
         "at": "2026-12-23T04:50+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-23T04:55+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -17861,28 +17861,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-19T11:15:51.274905+00:00",
-      "candle_ts": 1797678000000,
-      "symbol": "BTCUSD",
-      "key": "squeeze",
-      "title": "Compressione di volatilita'",
-      "direction": "neutro",
-      "score": 55,
-      "decision": "sent",
-      "detail": "invio Telegram confermato",
-      "price": 47125.84,
-      "atr_15m": 173.82799938006974,
-      "ema20_15m": 47005.731813021455,
-      "candle_range_atr": 0.8973813226656182,
-      "data_age_minutes": 0.8,
-      "reasons": [
-        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
-        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
-        "Contesto orario: laterale"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-19T11:20:41.337422+00:00",
       "candle_ts": 1797678000000,
@@ -42751,6 +42729,28 @@
       "ema20_15m": 47168.77077414202,
       "candle_range_atr": 0.6577614550571933,
       "data_age_minutes": 5.8,
+      "reasons": [
+        "Livello costruito su 15 tocchi (max orario)",
+        "Distanza attuale: 45,8, meno di mezzo ATR",
+        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-23T04:55:35.092472+00:00",
+      "candle_ts": 1798000200000,
+      "symbol": "BTCUSD",
+      "key": "level_approach",
+      "title": "Prezzo sul resistenza a 47.299,2",
+      "direction": "neutro",
+      "score": 62,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 47253.45,
+      "atr_15m": 323.09585544430826,
+      "ema20_15m": 47168.77077414202,
+      "candle_range_atr": 0.6577614550571933,
+      "data_age_minutes": 10.6,
       "reasons": [
         "Livello costruito su 15 tocchi (max orario)",
         "Distanza attuale: 45,8, meno di mezzo ATR",
