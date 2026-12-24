@@ -7846,7 +7846,7 @@
       "mfe_r": 0.19651682049318653,
       "mae_r": 0.8722304032424403,
       "tp1_ts": null,
-      "last_checked_ts": 1798131600000,
+      "last_checked_ts": 1798132500000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": true,
@@ -7878,7 +7878,7 @@
       "mfe_r": 0.9441402578745347,
       "mae_r": 0.02895145499084564,
       "tp1_ts": null,
-      "last_checked_ts": 1798131600000,
+      "last_checked_ts": 1798132500000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -7887,26 +7887,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-24T17:25:33.697631+00:00",
+    "last_cycle_started_at": "2026-12-24T17:31:02.034455+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-24T17:25:35.569152+00:00",
-        "last_candle_ts": 1798131600000,
-        "data_age_minutes": 10.6,
-        "price": 49731.92,
+        "checked_at": "2026-12-24T17:31:04.392056+00:00",
+        "last_candle_ts": 1798132500000,
+        "data_age_minutes": 1.1,
+        "price": 49671.91,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-24T17:25:35.739998+00:00",
-        "last_candle_ts": 1798131600000,
-        "data_age_minutes": 10.6,
-        "price": 3632.67163,
+        "checked_at": "2026-12-24T17:31:04.905093+00:00",
+        "last_candle_ts": 1798132500000,
+        "data_age_minutes": 1.1,
+        "price": 3633.43189,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-24T17:25:35.740266+00:00",
+    "last_cycle_completed_at": "2026-12-24T17:31:04.905382+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8201,10 +8201,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-16T04:15+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-16T04:20+00:00",
         "trigger": "workflow_dispatch"
@@ -18200,6 +18196,10 @@
       {
         "at": "2026-12-24T17:25+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-24T17:31+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18214,28 +18214,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-22T02:10:46.621558+00:00",
-      "candle_ts": 1797903900000,
-      "symbol": "BTCUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul resistenza a 45.082,6",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 45032.83,
-      "atr_15m": 166.21494363280905,
-      "ema20_15m": 44913.12696064595,
-      "candle_range_atr": 2.1258016414010217,
-      "data_age_minutes": 10.8,
-      "reasons": [
-        "Livello costruito su 5 tocchi (min orario)",
-        "Distanza attuale: 49,8, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-22T02:10:46.621576+00:00",
       "candle_ts": 1797903900000,
@@ -43874,6 +43852,35 @@
         "tp2": 49150.49899253542,
         "structural_target": 49500.0,
         "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-24T17:31:04.397697+00:00",
+      "candle_ts": 1798132500000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 49671.91,
+      "atr_15m": 312.76536869518543,
+      "ema20_15m": 49180.71635894998,
+      "candle_range_atr": 0.6521182343521359,
+      "data_age_minutes": 1.1,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 86 a 70",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 49671.91,
+        "sl": 50020.119610608555,
+        "tp1": 49323.70038939145,
+        "tp2": 48975.4907787829,
+        "structural_target": 49500.0,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.49R: meno di mezzo R di spazio utile."
       }
     }
   ],
