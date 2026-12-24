@@ -7846,7 +7846,7 @@
       "mfe_r": 0.19651682049318653,
       "mae_r": 0.8722304032424403,
       "tp1_ts": null,
-      "last_checked_ts": 1798130700000,
+      "last_checked_ts": 1798131600000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": true,
@@ -7878,7 +7878,7 @@
       "mfe_r": 0.9441402578745347,
       "mae_r": 0.02895145499084564,
       "tp1_ts": null,
-      "last_checked_ts": 1798130700000,
+      "last_checked_ts": 1798131600000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -7887,26 +7887,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-24T17:10:45.215165+00:00",
+    "last_cycle_started_at": "2026-12-24T17:15:49.123783+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-24T17:10:46.972061+00:00",
-        "last_candle_ts": 1798130700000,
-        "data_age_minutes": 10.8,
-        "price": 49762.67,
-        "signals_detected": 0
+        "checked_at": "2026-12-24T17:15:51.379891+00:00",
+        "last_candle_ts": 1798131600000,
+        "data_age_minutes": 0.9,
+        "price": 49731.92,
+        "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-24T17:10:47.138731+00:00",
-        "last_candle_ts": 1798130700000,
-        "data_age_minutes": 10.8,
-        "price": 3632.32397,
+        "checked_at": "2026-12-24T17:15:51.673418+00:00",
+        "last_candle_ts": 1798131600000,
+        "data_age_minutes": 0.9,
+        "price": 3632.67163,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-24T17:10:47.138957+00:00",
+    "last_cycle_completed_at": "2026-12-24T17:15:51.673627+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8201,10 +8201,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-16T04:01+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-16T04:05+00:00",
         "trigger": "workflow_dispatch"
@@ -18200,6 +18196,10 @@
       {
         "at": "2026-12-24T17:10+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-24T17:15+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18214,28 +18214,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-22T02:05:37.081345+00:00",
-      "candle_ts": 1797903900000,
-      "symbol": "BTCUSD",
-      "key": "squeeze",
-      "title": "Compressione di volatilita'",
-      "direction": "neutro",
-      "score": 55,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 45032.83,
-      "atr_15m": 166.21494363280905,
-      "ema20_15m": 44913.12696064595,
-      "candle_range_atr": 2.1258016414010217,
-      "data_age_minutes": 5.6,
-      "reasons": [
-        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
-        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
-        "Contesto orario: ribassista"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-22T02:05:37.404967+00:00",
       "candle_ts": 1797903900000,
@@ -43864,6 +43842,35 @@
         "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
       ],
       "plan": null
+    },
+    {
+      "observed_at": "2026-12-24T17:15:51.384886+00:00",
+      "candle_ts": 1798131600000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 49731.92,
+      "atr_15m": 321.135012440969,
+      "ema20_15m": 49129.01176515524,
+      "candle_range_atr": 0.8849860307656074,
+      "data_age_minutes": 0.9,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 86 a 70",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 49731.92,
+        "sl": 50022.63050373229,
+        "tp1": 49441.20949626771,
+        "tp2": 49150.49899253542,
+        "structural_target": 49500.0,
+        "warning": null
+      }
     }
   ],
   "oracle": {
