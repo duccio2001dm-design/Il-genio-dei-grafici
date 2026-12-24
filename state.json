@@ -7823,26 +7823,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-24T14:20:42.628045+00:00",
+    "last_cycle_started_at": "2026-12-24T14:25:33.372766+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-24T14:20:44.426610+00:00",
+        "checked_at": "2026-12-24T14:25:35.142071+00:00",
         "last_candle_ts": 1798120800000,
-        "data_age_minutes": 5.7,
+        "data_age_minutes": 10.6,
         "price": 48527.15,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-24T14:20:44.639048+00:00",
+        "checked_at": "2026-12-24T14:25:35.324850+00:00",
         "last_candle_ts": 1798120800000,
-        "data_age_minutes": 5.7,
+        "data_age_minutes": 10.6,
         "price": 3638.0311,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-24T14:20:44.639183+00:00",
+    "last_cycle_completed_at": "2026-12-24T14:25:35.325013+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8137,10 +8137,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-16T01:05+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-16T01:10+00:00",
         "trigger": "workflow_dispatch"
@@ -18136,6 +18132,10 @@
       {
         "at": "2026-12-24T14:20+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-24T14:25+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18150,36 +18150,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-22T01:16:13.097941+00:00",
-      "candle_ts": 1797901200000,
-      "symbol": "XAUUSD",
-      "key": "breakout_short",
-      "title": "Rottura al ribasso del range",
-      "direction": "short",
-      "score": 80,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 3608.52446,
-      "atr_15m": 5.339069126286191,
-      "ema20_15m": 3619.2628486665153,
-      "candle_range_atr": 2.042397231066602,
-      "data_age_minutes": 1.2,
-      "reasons": [
-        "Chiusura sotto il minimo delle ultime 40 candele da 15m",
-        "Candela ampia 2.0 volte l'ATR: c'e' partecipazione dietro la rottura",
-        "1h coerente (ribassista)",
-        "4h coerente (ribassista debole)"
-      ],
-      "plan": {
-        "entry": 3608.52446,
-        "sl": 3632.6971245631435,
-        "tp1": 3584.3517954368567,
-        "tp2": 3560.1791308737133,
-        "structural_target": null,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato."
-      }
-    },
     {
       "observed_at": "2026-12-22T01:20:42.776494+00:00",
       "candle_ts": 1797901200000,
@@ -43784,6 +43754,35 @@
       "ema20_15m": 3644.380618215741,
       "candle_range_atr": 1.4518006830961803,
       "data_age_minutes": 5.7,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 78 a 69",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3638.0311,
+        "sl": 3652.223518702873,
+        "tp1": 3623.838681297127,
+        "tp2": 3609.646262594254,
+        "structural_target": 3629.28169,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-24T14:25:35.324990+00:00",
+      "candle_ts": 1798120800000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3638.0311,
+      "atr_15m": 5.443357405746861,
+      "ema20_15m": 3644.380618215741,
+      "candle_range_atr": 1.4518006830961803,
+      "data_age_minutes": 10.6,
       "reasons": [
         "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
         "RSI passato da 78 a 69",
