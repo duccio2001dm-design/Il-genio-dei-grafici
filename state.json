@@ -7759,26 +7759,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-24T04:35:33.860902+00:00",
+    "last_cycle_started_at": "2026-12-24T04:40:45.837285+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-24T04:35:35.492576+00:00",
+        "checked_at": "2026-12-24T04:40:48.038191+00:00",
         "last_candle_ts": 1798085700000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 47196.82,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-24T04:35:35.662421+00:00",
+        "checked_at": "2026-12-24T04:40:48.417671+00:00",
         "last_candle_ts": 1798085700000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 3639.25307,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-24T04:35:35.662524+00:00",
+    "last_cycle_completed_at": "2026-12-24T04:40:48.417794+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8073,10 +8073,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-15T15:20+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-15T15:25+00:00",
         "trigger": "workflow_dispatch"
@@ -18072,6 +18068,10 @@
       {
         "at": "2026-12-24T04:35+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-24T04:40+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18086,34 +18086,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-21T07:25:34.411019+00:00",
-      "candle_ts": 1797836400000,
-      "symbol": "XAUUSD",
-      "key": "momentum_down_1h",
-      "title": "L'inerzia oraria passa al ribasso",
-      "direction": "short",
-      "score": 48,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3650.77191,
-      "atr_15m": 5.852517638353476,
-      "ema20_15m": 3658.4074768804608,
-      "candle_range_atr": 1.0715183426195132,
-      "data_age_minutes": 10.6,
-      "reasons": [
-        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
-        "Trend orario attuale: laterale"
-      ],
-      "plan": {
-        "entry": 3650.77191,
-        "sl": 3673.058848819177,
-        "tp1": 3628.484971180823,
-        "tp2": 3606.198032361646,
-        "structural_target": 3644.62391,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.28R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-21T07:31:02.992763+00:00",
       "candle_ts": 1797837300000,
@@ -43354,6 +43326,35 @@
       "ema20_15m": 47077.26838974259,
       "candle_range_atr": 0.5003049881609887,
       "data_age_minutes": 5.6,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 58 a 54",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 47196.82,
+        "sl": 47265.741928435695,
+        "tp1": 47127.898071564305,
+        "tp2": 47058.97614312861,
+        "structural_target": 46648.98,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-24T04:40:48.043864+00:00",
+      "candle_ts": 1798085700000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 47196.82,
+      "atr_15m": 142.47309478565958,
+      "ema20_15m": 47077.26838974259,
+      "candle_range_atr": 0.5003049881609887,
+      "data_age_minutes": 10.8,
       "reasons": [
         "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
         "RSI passato da 58 a 54",
