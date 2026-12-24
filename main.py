@@ -107,6 +107,13 @@ def stops_today(state: dict, symbol: str) -> int:
     return count
 
 
+def open_risks(state: dict, symbol: str) -> int:
+    """Segnali inviati ancora aperti che possono finire in stop pieno (TP1 non toccato)."""
+    return sum(1 for t in state.get("trade_journal", [])
+               if t.get("symbol") == symbol and not t.get("shadow")
+               and t.get("status") == "open" and not t.get("tp1_hit"))
+
+
 def should_alert(state: dict, symbol: str, signal: analysis.Signal, cooldown_minutes: int) -> bool:
     key = f"{symbol}:{signal.key}"
     last = state["last_alerts"].get(key, 0)
@@ -363,8 +370,14 @@ def run_cycle(cfg: dict, state: dict, bot: notifier.Telegram, demo: bool = False
                 if should_alert(state, name, signal, cooldown):
                     mark_alert(state, name, signal)
                     journal.register_signal(state, name, signal, candle_ts, shadow=True)
-            elif kind == "operational" and stops_today(state, name) >= cfg.get("max_stops_per_day", 0) > 0:
-                decision, detail = "daily_stop_limit", f"gia' {stops_today(state, name)} stop loss oggi su {name}"
+            elif (kind == "operational"
+                  and stops_today(state, name) + open_risks(state, name) >= cfg.get("max_stops_per_day", 0) > 0):
+                # Conta anche le operazioni aperte: potrebbero finire tutte in stop insieme.
+                decision = "daily_stop_limit"
+                detail = f"{stops_today(state, name)} stop oggi e {open_risks(state, name)} operazioni ancora a rischio su {name}"
+                if should_alert(state, name, signal, cooldown):
+                    mark_alert(state, name, signal)
+                    journal.register_signal(state, name, signal, candle_ts, shadow=True)
             elif (kind == "operational" and symbol_cfg.get("require_trend_alignment")
                   and not analysis.trend_aligned(snapshot, signal.direction)):
                 decision, detail = "trend_filter", "1h e 4h non entrambi nella direzione del segnale"
