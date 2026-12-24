@@ -7887,26 +7887,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-24T20:01:11.869097+00:00",
+    "last_cycle_started_at": "2026-12-24T20:05:34.247812+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-24T20:01:13.433118+00:00",
+        "checked_at": "2026-12-24T20:05:35.817799+00:00",
         "last_candle_ts": 1798141500000,
-        "data_age_minutes": 1.2,
+        "data_age_minutes": 5.6,
         "price": 48332.69,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-24T20:01:13.587884+00:00",
+        "checked_at": "2026-12-24T20:05:36.010958+00:00",
         "last_candle_ts": 1798141500000,
-        "data_age_minutes": 1.2,
+        "data_age_minutes": 5.6,
         "price": 3636.86115,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-24T20:01:13.588214+00:00",
+    "last_cycle_completed_at": "2026-12-24T20:05:36.011356+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8201,10 +8201,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-16T06:50+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-16T06:55+00:00",
         "trigger": "workflow_dispatch"
@@ -18200,6 +18196,10 @@
       {
         "at": "2026-12-24T20:01+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-24T20:05+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18214,59 +18214,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-22T06:25:36.182847+00:00",
-      "candle_ts": 1797919200000,
-      "symbol": "XAUUSD",
-      "key": "pullback_short",
-      "title": "Ritracciamento in trend ribassista",
-      "direction": "short",
-      "score": 70,
-      "decision": "symbol_paused",
-      "detail": "segnali operativi sospesi per questo simbolo (registro negativo)",
-      "price": 3604.22215,
-      "atr_15m": 7.069193265095396,
-      "ema20_15m": 3608.2646875983482,
-      "candle_range_atr": 0.9941898228616477,
-      "data_age_minutes": 10.6,
-      "reasons": [
-        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
-        "Chiusura nella parte bassa della candela (99% del range)",
-        "RSI a 44: rimbalzo tecnico, non ipercomprato",
-        "1h coerente (ribassista)",
-        "4h coerente (ribassista debole)"
-      ],
-      "plan": {
-        "entry": 3604.22215,
-        "sl": 3631.173126632548,
-        "tp1": 3577.2711733674523,
-        "tp2": 3550.3201967349046,
-        "structural_target": 3594.81441,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.35R: meno di mezzo R di spazio utile."
-      }
-    },
-    {
-      "observed_at": "2026-12-22T06:45:43.640998+00:00",
-      "candle_ts": 1797921000000,
-      "symbol": "BTCUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul supporto a 44.673,2",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "sent",
-      "detail": "invio Telegram confermato",
-      "price": 44717.89,
-      "atr_15m": 224.54243518184106,
-      "ema20_15m": 45147.54724282377,
-      "candle_range_atr": 1.359965655278913,
-      "data_age_minutes": 0.7,
-      "reasons": [
-        "Livello costruito su 4 tocchi (min orario)",
-        "Distanza attuale: 44,7, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-22T06:50:52.151620+00:00",
       "candle_ts": 1797921000000,
@@ -43957,6 +43904,57 @@
       "ema20_15m": 3636.3221513282115,
       "candle_range_atr": 0.07317779083876147,
       "data_age_minutes": 1.2,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-24T20:05:35.825579+00:00",
+      "candle_ts": 1798141500000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 48332.69,
+      "atr_15m": 304.3074153264135,
+      "ema20_15m": 48870.60478353759,
+      "candle_range_atr": 0.40146902062492745,
+      "data_age_minutes": 5.6,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 86 a 70",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 48332.69,
+        "sl": 50007.022224597924,
+        "tp1": 46658.35777540208,
+        "tp2": 44984.02555080416,
+        "structural_target": 48079.840000000004,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.15R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-24T20:05:36.011308+00:00",
+      "candle_ts": 1798141500000,
+      "symbol": "XAUUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 3636.86115,
+      "atr_15m": 4.163558321561189,
+      "ema20_15m": 3636.3221513282115,
+      "candle_range_atr": 0.07317779083876147,
+      "data_age_minutes": 5.6,
       "reasons": [
         "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
         "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
