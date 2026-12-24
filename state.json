@@ -7919,26 +7919,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-24T22:30:59.805870+00:00",
+    "last_cycle_started_at": "2026-12-24T22:35:32.069381+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-24T22:31:01.820176+00:00",
+        "checked_at": "2026-12-24T22:35:33.855362+00:00",
         "last_candle_ts": 1798150500000,
-        "data_age_minutes": 1.0,
+        "data_age_minutes": 5.6,
         "price": 49367.51,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-24T22:31:02.188476+00:00",
+        "checked_at": "2026-12-24T22:35:34.047185+00:00",
         "last_candle_ts": 1798150500000,
-        "data_age_minutes": 1.0,
+        "data_age_minutes": 5.6,
         "price": 3636.96027,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-24T22:31:02.188725+00:00",
+    "last_cycle_completed_at": "2026-12-24T22:35:34.047584+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8233,10 +8233,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-16T09:20+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-16T09:25+00:00",
         "trigger": "workflow_dispatch"
@@ -18232,6 +18228,10 @@
       {
         "at": "2026-12-24T22:30+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-24T22:35+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18246,36 +18246,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-22T13:10:48.394236+00:00",
-      "candle_ts": 1797943500000,
-      "symbol": "XAUUSD",
-      "key": "breakout_short",
-      "title": "Rottura al ribasso del range",
-      "direction": "short",
-      "score": 80,
-      "decision": "symbol_paused",
-      "detail": "segnali operativi sospesi per questo simbolo (registro negativo)",
-      "price": 3574.94392,
-      "atr_15m": 6.495509320090176,
-      "ema20_15m": 3589.8315611321996,
-      "candle_range_atr": 1.8132665845880551,
-      "data_age_minutes": 10.8,
-      "reasons": [
-        "Chiusura sotto il minimo delle ultime 40 candele da 15m",
-        "Candela ampia 1.8 volte l'ATR: c'e' partecipazione dietro la rottura",
-        "1h coerente (ribassista)",
-        "4h coerente (ribassista)"
-      ],
-      "plan": {
-        "entry": 3574.94392,
-        "sl": 3598.4302146600453,
-        "tp1": 3551.457625339955,
-        "tp2": 3527.97133067991,
-        "structural_target": 3574.10915,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.04R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-22T13:15:51.454112+00:00",
       "candle_ts": 1797944400000,
@@ -43888,6 +43858,28 @@
       "ema20_15m": 3636.6518111567843,
       "candle_range_atr": 0.09255168720779491,
       "data_age_minutes": 1.0,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-24T22:35:34.047540+00:00",
+      "candle_ts": 1798150500000,
+      "symbol": "XAUUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 3636.96027,
+      "atr_15m": 2.457005451339454,
+      "ema20_15m": 3636.6518111567843,
+      "candle_range_atr": 0.09255168720779491,
+      "data_age_minutes": 5.6,
       "reasons": [
         "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
         "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
