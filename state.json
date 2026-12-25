@@ -15,7 +15,7 @@
     "BTCUSD:overextension": 1798125352.8613558,
     "BTCUSD:squeeze": 1798174875.4214218
   },
-  "last_summary": 1798189535.9252307,
+  "last_summary": 1798204246.0495536,
   "update_offset": 917340068,
   "trade_journal": [
     {
@@ -8015,26 +8015,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-25T13:05:33.386463+00:00",
+    "last_cycle_started_at": "2026-12-25T13:10:43.399715+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-25T13:05:34.792523+00:00",
+        "checked_at": "2026-12-25T13:10:45.345430+00:00",
         "last_candle_ts": 1798202700000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 50244.23,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-25T13:05:34.974218+00:00",
+        "checked_at": "2026-12-25T13:10:45.592593+00:00",
         "last_candle_ts": 1798202700000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 3640.2829,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-25T13:05:34.974592+00:00",
+    "last_cycle_completed_at": "2026-12-25T13:10:46.049603+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8329,10 +8329,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-17T00:01+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-17T00:05+00:00",
         "trigger": "workflow_dispatch"
@@ -18328,6 +18324,10 @@
       {
         "at": "2026-12-25T13:05+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-25T13:10+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18342,28 +18342,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-23T03:10:52.099415+00:00",
-      "candle_ts": 1797993900000,
-      "symbol": "BTCUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul supporto a 47.288,8",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 47400.23,
-      "atr_15m": 391.53746035913554,
-      "ema20_15m": 47263.785391119716,
-      "candle_range_atr": 1.2818186018258655,
-      "data_age_minutes": 10.9,
-      "reasons": [
-        "Livello costruito su 16 tocchi (max orario)",
-        "Distanza attuale: 111,4, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-23T03:10:52.219534+00:00",
       "candle_ts": 1797993900000,
@@ -44075,6 +44053,38 @@
       "ema20_15m": 50157.94051358896,
       "candle_range_atr": 0.5860007601236248,
       "data_age_minutes": 5.6,
+      "reasons": [
+        "Il prezzo e' rientrato sulla zona EMA20/50 dentro un trend orario rialzista",
+        "Chiusura nella parte alta della candela (52% del range)",
+        "RSI a 57: ritracciamento, non ipervenduto",
+        "1h coerente (rialzista)",
+        "4h coerente (rialzista)",
+        "ADX 15m a 36: il movimento ha ancora direzionalita'"
+      ],
+      "plan": {
+        "entry": 50244.23,
+        "sl": 49948.39792972284,
+        "tp1": 50540.06207027716,
+        "tp2": 50835.89414055432,
+        "structural_target": 50681.33,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-25T13:10:45.349798+00:00",
+      "candle_ts": 1798202700000,
+      "symbol": "BTCUSD",
+      "key": "pullback_long",
+      "title": "Ritracciamento in trend rialzista",
+      "direction": "long",
+      "score": 76,
+      "decision": "daily_stop_limit",
+      "detail": "0 stop oggi e 2 operazioni ancora a rischio su BTCUSD",
+      "price": 50244.23,
+      "atr_15m": 205.3069009238429,
+      "ema20_15m": 50157.94051358896,
+      "candle_range_atr": 0.5860007601236248,
+      "data_age_minutes": 10.8,
       "reasons": [
         "Il prezzo e' rientrato sulla zona EMA20/50 dentro un trend orario rialzista",
         "Chiusura nella parte alta della candela (52% del range)",
