@@ -7919,26 +7919,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-25T02:15:42.561474+00:00",
+    "last_cycle_started_at": "2026-12-25T02:20:43.460726+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-25T02:15:44.455682+00:00",
+        "checked_at": "2026-12-25T02:20:45.892141+00:00",
         "last_candle_ts": 1798164000000,
-        "data_age_minutes": 0.7,
+        "data_age_minutes": 5.8,
         "price": 49443.01,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-25T02:15:44.701157+00:00",
+        "checked_at": "2026-12-25T02:20:46.246064+00:00",
         "last_candle_ts": 1798164000000,
-        "data_age_minutes": 0.7,
+        "data_age_minutes": 5.8,
         "price": 3639.80323,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-25T02:15:44.701424+00:00",
+    "last_cycle_completed_at": "2026-12-25T02:20:46.246374+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8233,10 +8233,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-16T13:10+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-16T13:15+00:00",
         "trigger": "workflow_dispatch"
@@ -18232,6 +18228,10 @@
       {
         "at": "2026-12-25T02:15+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-25T02:20+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18246,38 +18246,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-22T16:55:39.220157+00:00",
-      "candle_ts": 1797957000000,
-      "symbol": "XAUUSD",
-      "key": "pullback_short",
-      "title": "Ritracciamento in trend ribassista",
-      "direction": "short",
-      "score": 76,
-      "decision": "symbol_paused",
-      "detail": "segnali operativi sospesi per questo simbolo (registro negativo)",
-      "price": 3595.39339,
-      "atr_15m": 8.328442724733604,
-      "ema20_15m": 3596.690055642309,
-      "candle_range_atr": 0.6111502676104972,
-      "data_age_minutes": 10.7,
-      "reasons": [
-        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
-        "Chiusura nella parte bassa della candela (67% del range)",
-        "RSI a 49: rimbalzo tecnico, non ipercomprato",
-        "1h coerente (ribassista)",
-        "4h coerente (ribassista)",
-        "ADX 15m a 25: il movimento ha ancora direzionalita'"
-      ],
-      "plan": {
-        "entry": 3595.39339,
-        "sl": 3624.860121362367,
-        "tp1": 3565.9266586376334,
-        "tp2": 3536.4599272752666,
-        "structural_target": 3567.60532,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato."
-      }
-    },
     {
       "observed_at": "2026-12-22T17:15:44.786723+00:00",
       "candle_ts": 1797958800000,
@@ -43761,6 +43729,34 @@
       "ema20_15m": 49177.7606947123,
       "candle_range_atr": 0.8985910986850345,
       "data_age_minutes": 0.7,
+      "reasons": [
+        "L'istogramma MACD sull'orario ha superato lo zero",
+        "Trend orario attuale: rialzista"
+      ],
+      "plan": {
+        "entry": 49443.01,
+        "sl": 48744.42294162659,
+        "tp1": 50141.597058373416,
+        "tp2": 50840.18411674683,
+        "structural_target": 49500.0,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.08R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-25T02:20:45.899735+00:00",
+      "candle_ts": 1798164000000,
+      "symbol": "BTCUSD",
+      "key": "momentum_up_1h",
+      "title": "L'inerzia oraria passa al rialzo",
+      "direction": "long",
+      "score": 48,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 49443.01,
+      "atr_15m": 242.15686124471267,
+      "ema20_15m": 49177.7606947123,
+      "candle_range_atr": 0.8985910986850345,
+      "data_age_minutes": 5.8,
       "reasons": [
         "L'istogramma MACD sull'orario ha superato lo zero",
         "Trend orario attuale: rialzista"
