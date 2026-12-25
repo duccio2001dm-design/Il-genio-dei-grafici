@@ -7846,7 +7846,7 @@
       "mfe_r": 0.2521447444422035,
       "mae_r": 0.8722304032424403,
       "tp1_ts": null,
-      "last_checked_ts": 1798226100000,
+      "last_checked_ts": 1798227000000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": true,
@@ -7878,7 +7878,7 @@
       "mfe_r": 1.7204011448166887,
       "mae_r": 0.8569054938129669,
       "tp1_ts": 1798184700000,
-      "last_checked_ts": 1798226100000,
+      "last_checked_ts": 1798227000000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -8015,26 +8015,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-25T19:40:42.155903+00:00",
+    "last_cycle_started_at": "2026-12-25T19:45:44.421468+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-25T19:40:43.800186+00:00",
-        "last_candle_ts": 1798226100000,
-        "data_age_minutes": 10.7,
-        "price": 49376.1,
+        "checked_at": "2026-12-25T19:45:46.576595+00:00",
+        "last_candle_ts": 1798227000000,
+        "data_age_minutes": 0.8,
+        "price": 49424.05,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-25T19:40:43.932134+00:00",
-        "last_candle_ts": 1798226100000,
-        "data_age_minutes": 10.7,
-        "price": 3639.58355,
+        "checked_at": "2026-12-25T19:45:46.872784+00:00",
+        "last_candle_ts": 1798227000000,
+        "data_age_minutes": 0.8,
+        "price": 3639.68574,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-25T19:40:43.932497+00:00",
+    "last_cycle_completed_at": "2026-12-25T19:45:46.873082+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8329,10 +8329,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-17T06:31+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-17T06:35+00:00",
         "trigger": "workflow_dispatch"
@@ -18328,6 +18324,10 @@
       {
         "at": "2026-12-25T19:40+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-25T19:45+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18342,36 +18342,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-23T08:01:24.582508+00:00",
-      "candle_ts": 1798011900000,
-      "symbol": "BTCUSD",
-      "key": "pullback_long",
-      "title": "Ritracciamento in trend rialzista",
-      "direction": "long",
-      "score": 62,
-      "decision": "sent",
-      "detail": "invio Telegram confermato",
-      "price": 47379.96,
-      "atr_15m": 221.64978998945384,
-      "ema20_15m": 47208.298753382056,
-      "candle_range_atr": 0.6760665101786402,
-      "data_age_minutes": 1.4,
-      "reasons": [
-        "Il prezzo e' rientrato sulla zona EMA20/50 dentro un trend orario rialzista",
-        "Chiusura nella parte alta della candela (78% del range)",
-        "RSI a 58: ritracciamento, non ipervenduto",
-        "1h coerente (rialzista)"
-      ],
-      "plan": {
-        "entry": 47379.96,
-        "sl": 46864.09506300316,
-        "tp1": 47895.82493699684,
-        "tp2": 48411.68987399368,
-        "structural_target": 47946.524000000005,
-        "warning": null
-      }
-    },
     {
       "observed_at": "2026-12-23T08:01:24.582539+00:00",
       "candle_ts": 1798011900000,
@@ -43986,6 +43956,28 @@
       "ema20_15m": 49469.06857660816,
       "candle_range_atr": 0.45691809617510165,
       "data_age_minutes": 10.7,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-25T19:45:46.583614+00:00",
+      "candle_ts": 1798227000000,
+      "symbol": "BTCUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 49424.05,
+      "atr_15m": 165.0272012578367,
+      "ema20_15m": 49464.781093121666,
+      "candle_range_atr": 0.8179257660021266,
+      "data_age_minutes": 0.8,
       "reasons": [
         "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
         "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
