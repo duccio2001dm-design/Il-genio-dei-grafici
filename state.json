@@ -15,7 +15,7 @@
     "BTCUSD:overextension": 1798125352.8613558,
     "BTCUSD:squeeze": 1798305644.5659113
   },
-  "last_summary": 1798304742.3810682,
+  "last_summary": 1798319445.8081481,
   "update_offset": 917340068,
   "trade_journal": [
     {
@@ -8113,22 +8113,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-26T21:05:33.611095+00:00",
+    "last_cycle_started_at": "2026-12-26T21:10:43.116623+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-26T21:05:35.086390+00:00",
+        "checked_at": "2026-12-26T21:10:45.325867+00:00",
         "last_candle_ts": 1798317900000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 49408.14,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-26T21:05:35.095180+00:00"
+        "checked_at": "2026-12-26T21:10:45.330497+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-26T21:05:35.095204+00:00",
+    "last_cycle_completed_at": "2026-12-26T21:10:45.808196+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8423,10 +8423,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-18T07:55+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-18T08:01+00:00",
         "trigger": "workflow_dispatch"
@@ -18422,6 +18418,10 @@
       {
         "at": "2026-12-26T21:05+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-26T21:10+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18436,36 +18436,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-23T14:10:53.389936+00:00",
-      "candle_ts": 1798033500000,
-      "symbol": "XAUUSD",
-      "key": "breakout_short",
-      "title": "Rottura al ribasso del range",
-      "direction": "short",
-      "score": 80,
-      "decision": "symbol_paused",
-      "detail": "segnali operativi sospesi per questo simbolo (registro negativo)",
-      "price": 3576.12045,
-      "atr_15m": 6.625603651432976,
-      "ema20_15m": 3598.9534813348178,
-      "candle_range_atr": 2.0955630204346543,
-      "data_age_minutes": 10.9,
-      "reasons": [
-        "Chiusura sotto il minimo delle ultime 40 candele da 15m",
-        "Candela ampia 2.1 volte l'ATR: c'e' partecipazione dietro la rottura",
-        "1h coerente (ribassista debole)",
-        "4h coerente (ribassista debole)"
-      ],
-      "plan": {
-        "entry": 3576.12045,
-        "sl": 3613.5514418257167,
-        "tp1": 3538.689458174283,
-        "tp2": 3501.2584663485663,
-        "structural_target": 3575.25921,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.02R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-23T14:10:53.389948+00:00",
       "candle_ts": 1798033500000,
@@ -44270,6 +44240,37 @@
       "ema20_15m": 49406.33872860093,
       "candle_range_atr": 0.43824697096366205,
       "data_age_minutes": 5.6,
+      "reasons": [
+        "Il prezzo e' rientrato sulla zona EMA20/50 dentro un trend orario rialzista",
+        "Chiusura nella parte alta della candela (64% del range)",
+        "RSI a 52: ritracciamento, non ipervenduto",
+        "1h coerente (rialzista debole)",
+        "4h coerente (rialzista)"
+      ],
+      "plan": {
+        "entry": 49408.14,
+        "sl": 49246.29875138969,
+        "tp1": 49569.98124861031,
+        "tp2": 49731.82249722062,
+        "structural_target": 49510.085,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-26T21:10:45.330473+00:00",
+      "candle_ts": 1798317900000,
+      "symbol": "BTCUSD",
+      "key": "pullback_long",
+      "title": "Ritracciamento in trend rialzista",
+      "direction": "long",
+      "score": 70,
+      "decision": "daily_stop_limit",
+      "detail": "0 stop oggi e 2 operazioni ancora a rischio su BTCUSD",
+      "price": 49408.14,
+      "atr_15m": 112.47082870103358,
+      "ema20_15m": 49406.33872860093,
+      "candle_range_atr": 0.43824697096366205,
+      "data_age_minutes": 10.8,
       "reasons": [
         "Il prezzo e' rientrato sulla zona EMA20/50 dentro un trend orario rialzista",
         "Chiusura nella parte alta della candela (64% del range)",
