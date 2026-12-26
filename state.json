@@ -15,7 +15,7 @@
     "BTCUSD:overextension": 1798125352.8613558,
     "BTCUSD:squeeze": 1798230939.2162087
   },
-  "last_summary": 1798275678.1470928,
+  "last_summary": 1798290336.2335777,
   "update_offset": 917340068,
   "trade_journal": [
     {
@@ -8016,22 +8016,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-26T13:01:16.611387+00:00",
+    "last_cycle_started_at": "2026-12-26T13:05:34.213083+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-26T13:01:18.051034+00:00",
+        "checked_at": "2026-12-26T13:05:35.591854+00:00",
         "last_candle_ts": 1798289100000,
-        "data_age_minutes": 1.3,
+        "data_age_minutes": 5.6,
         "price": 49213.06,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-26T13:01:18.055988+00:00"
+        "checked_at": "2026-12-26T13:05:35.599505+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-26T13:01:18.056000+00:00",
+    "last_cycle_completed_at": "2026-12-26T13:05:36.233661+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8326,10 +8326,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-17T23:50+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-17T23:55+00:00",
         "trigger": "workflow_dispatch"
@@ -18325,6 +18321,10 @@
       {
         "at": "2026-12-26T13:01+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-26T13:05+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18339,37 +18339,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-23T12:15:51.690680+00:00",
-      "candle_ts": 1798027200000,
-      "symbol": "BTCUSD",
-      "key": "pullback_long",
-      "title": "Ritracciamento in trend rialzista",
-      "direction": "long",
-      "score": 70,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 47292.92,
-      "atr_15m": 166.90764999232695,
-      "ema20_15m": 47192.089638851685,
-      "candle_range_atr": 0.9938430024484989,
-      "data_age_minutes": 0.9,
-      "reasons": [
-        "Il prezzo e' rientrato sulla zona EMA20/50 dentro un trend orario rialzista",
-        "Chiusura nella parte alta della candela (95% del range)",
-        "RSI a 55: ritracciamento, non ipervenduto",
-        "1h coerente (rialzista)",
-        "4h coerente (rialzista debole)"
-      ],
-      "plan": {
-        "entry": 47292.92,
-        "sl": 46914.0777050023,
-        "tp1": 47671.762294997694,
-        "tp2": 48050.60458999539,
-        "structural_target": 47296.259374999994,
-        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.01R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-23T12:15:52.033098+00:00",
       "candle_ts": 1798027200000,
@@ -44075,6 +44044,35 @@
       "ema20_15m": 49149.37552775592,
       "candle_range_atr": 0.36540546298226445,
       "data_age_minutes": 1.3,
+      "reasons": [
+        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
+        "RSI passato da 35 a 39",
+        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 49213.06,
+        "sl": 48577.38462204436,
+        "tp1": 49848.735377955636,
+        "tp2": 50484.410755911274,
+        "structural_target": 49500.0,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.45R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-26T13:05:35.599453+00:00",
+      "candle_ts": 1798289100000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bull",
+      "title": "Divergenza rialzista sull'RSI",
+      "direction": "long",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 49213.06,
+      "atr_15m": 140.88459318546606,
+      "ema20_15m": 49149.37552775592,
+      "candle_range_atr": 0.36540546298226445,
+      "data_age_minutes": 5.6,
       "reasons": [
         "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
         "RSI passato da 35 a 39",
