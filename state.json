@@ -13,7 +13,7 @@
     "XAUUSD:overextension": 1798090259.444503,
     "XAUUSD:squeeze": 1798180537.1322749,
     "BTCUSD:overextension": 1798125352.8613558,
-    "BTCUSD:squeeze": 1798230939.2162087
+    "BTCUSD:squeeze": 1798299948.7605104
   },
   "last_summary": 1798290336.2335777,
   "update_offset": 917340068,
@@ -7878,7 +7878,7 @@
       "mfe_r": 1.7204011448166887,
       "mae_r": 0.8569054938129669,
       "tp1_ts": 1798184700000,
-      "last_checked_ts": 1798298100000,
+      "last_checked_ts": 1798299000000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -8016,22 +8016,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-26T15:40:42.145075+00:00",
+    "last_cycle_started_at": "2026-12-26T15:45:46.178833+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-26T15:40:43.824416+00:00",
-        "last_candle_ts": 1798298100000,
-        "data_age_minutes": 10.7,
-        "price": 49388.66,
-        "signals_detected": 0
+        "checked_at": "2026-12-26T15:45:48.201230+00:00",
+        "last_candle_ts": 1798299000000,
+        "data_age_minutes": 0.8,
+        "price": 49317.62,
+        "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-26T15:40:43.829756+00:00"
+        "checked_at": "2026-12-26T15:45:48.760589+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-26T15:40:43.829793+00:00",
+    "last_cycle_completed_at": "2026-12-26T15:45:48.760602+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8326,10 +8326,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-18T02:30+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-18T02:35+00:00",
         "trigger": "workflow_dispatch"
@@ -18325,6 +18321,10 @@
       {
         "at": "2026-12-26T15:40+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-26T15:45+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18339,28 +18339,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-23T12:15:52.033168+00:00",
-      "candle_ts": 1798027200000,
-      "symbol": "BTCUSD",
-      "key": "squeeze",
-      "title": "Compressione di volatilita'",
-      "direction": "neutro",
-      "score": 55,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 47292.92,
-      "atr_15m": 166.90764999232695,
-      "ema20_15m": 47192.089638851685,
-      "candle_range_atr": 0.9938430024484989,
-      "data_age_minutes": 0.9,
-      "reasons": [
-        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
-        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
-        "Contesto orario: rialzista"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-23T12:15:52.215407+00:00",
       "candle_ts": 1798027200000,
@@ -44093,6 +44071,28 @@
         "structural_target": 49500.0,
         "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.45R: meno di mezzo R di spazio utile."
       }
+    },
+    {
+      "observed_at": "2026-12-26T15:45:48.760520+00:00",
+      "candle_ts": 1798299000000,
+      "symbol": "BTCUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "sent",
+      "detail": "invio Telegram confermato",
+      "price": 49317.62,
+      "atr_15m": 135.65390078334278,
+      "ema20_15m": 49274.987762120625,
+      "candle_range_atr": 1.0084487007748,
+      "data_age_minutes": 0.8,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
+      ],
+      "plan": null
     }
   ],
   "oracle": {
