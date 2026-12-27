@@ -8210,22 +8210,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-27T14:01:10.250529+00:00",
+    "last_cycle_started_at": "2026-12-27T14:05:34.338836+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-27T14:01:12.031400+00:00",
+        "checked_at": "2026-12-27T14:05:36.365788+00:00",
         "last_candle_ts": 1798379100000,
-        "data_age_minutes": 1.2,
+        "data_age_minutes": 5.6,
         "price": 49568.83,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-27T14:01:12.036886+00:00"
+        "checked_at": "2026-12-27T14:05:36.369902+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-27T14:01:12.036896+00:00",
+    "last_cycle_completed_at": "2026-12-27T14:05:36.369913+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8520,10 +8520,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-19T00:55+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-19T01:01+00:00",
         "trigger": "workflow_dispatch"
@@ -18519,6 +18515,10 @@
       {
         "at": "2026-12-27T14:01+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-27T14:05+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18533,37 +18533,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-24T04:01:19.513130+00:00",
-      "candle_ts": 1798083900000,
-      "symbol": "BTCUSD",
-      "key": "pullback_long",
-      "title": "Ritracciamento in trend rialzista",
-      "direction": "long",
-      "score": 70,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 47108.5,
-      "atr_15m": 151.65098566857614,
-      "ema20_15m": 47054.60758968555,
-      "candle_range_atr": 1.0671872608444175,
-      "data_age_minutes": 1.3,
-      "reasons": [
-        "Il prezzo e' rientrato sulla zona EMA20/50 dentro un trend orario rialzista",
-        "Chiusura nella parte alta della candela (74% del range)",
-        "RSI a 54: ritracciamento, non ipervenduto",
-        "1h coerente (rialzista debole)",
-        "4h coerente (rialzista)"
-      ],
-      "plan": {
-        "entry": 47108.5,
-        "sl": 46804.50470429943,
-        "tp1": 47412.49529570057,
-        "tp2": 47716.49059140115,
-        "structural_target": 47309.18624999999,
-        "warning": null
-      }
-    },
     {
       "observed_at": "2026-12-24T04:01:19.513167+00:00",
       "candle_ts": 1798083900000,
@@ -44284,6 +44253,35 @@
       "ema20_15m": 49693.92371117652,
       "candle_range_atr": 1.2142845566835776,
       "data_age_minutes": 1.2,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 74 a 72",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 49568.83,
+        "sl": 50238.99969853779,
+        "tp1": 48898.660301462216,
+        "tp2": 48228.49060292443,
+        "structural_target": 49423.582500000004,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.22R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-27T14:05:36.369866+00:00",
+      "candle_ts": 1798379100000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 49568.83,
+      "atr_15m": 179.99899512594675,
+      "ema20_15m": 49693.92371117652,
+      "candle_range_atr": 1.2142845566835776,
+      "data_age_minutes": 5.6,
       "reasons": [
         "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
         "RSI passato da 74 a 72",
