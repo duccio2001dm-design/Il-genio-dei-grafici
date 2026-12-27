@@ -8145,22 +8145,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-27T07:45:41.954640+00:00",
+    "last_cycle_started_at": "2026-12-27T07:50:40.579028+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-27T07:45:43.587998+00:00",
+        "checked_at": "2026-12-27T07:50:42.373967+00:00",
         "last_candle_ts": 1798356600000,
-        "data_age_minutes": 0.7,
+        "data_age_minutes": 5.7,
         "price": 49605.95,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-27T07:45:43.592717+00:00"
+        "checked_at": "2026-12-27T07:50:42.378155+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-27T07:45:43.592727+00:00",
+    "last_cycle_completed_at": "2026-12-27T07:50:42.378166+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8455,10 +8455,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-18T18:35+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-18T18:40+00:00",
         "trigger": "workflow_dispatch"
@@ -18454,6 +18450,10 @@
       {
         "at": "2026-12-27T07:45+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-27T07:50+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18468,35 +18468,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-23T23:20:45.745760+00:00",
-      "candle_ts": 1798066800000,
-      "symbol": "XAUUSD",
-      "key": "breakout_long",
-      "title": "Rottura al rialzo del range",
-      "direction": "long",
-      "score": 44,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3626.77943,
-      "atr_15m": 5.0308716321475355,
-      "ema20_15m": 3616.283672098398,
-      "candle_range_atr": 1.462897592729613,
-      "data_age_minutes": 5.8,
-      "reasons": [
-        "Chiusura sopra il massimo delle ultime 40 candele da 15m",
-        "Candela ampia 1.5 volte l'ATR: c'e' partecipazione dietro la rottura",
-        "4h in contrasto (ribassista)"
-      ],
-      "plan": {
-        "entry": 3626.77943,
-        "sl": 3604.261784183926,
-        "tp1": 3649.297075816074,
-        "tp2": 3671.814721632148,
-        "structural_target": 3652.4161207142856,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato."
-      }
-    },
     {
       "observed_at": "2026-12-23T23:25:41.689847+00:00",
       "candle_ts": 1798066800000,
@@ -44065,6 +44036,36 @@
       "ema20_15m": 49315.63265260145,
       "candle_range_atr": 1.9318022185984138,
       "data_age_minutes": 0.7,
+      "reasons": [
+        "Chiusura sopra il massimo delle ultime 40 candele da 15m",
+        "Candela ampia 1.9 volte l'ATR: c'e' partecipazione dietro la rottura",
+        "1h coerente (rialzista debole)",
+        "4h coerente (rialzista)"
+      ],
+      "plan": {
+        "entry": 49605.95,
+        "sl": 49097.7229339245,
+        "tp1": 50114.17706607549,
+        "tp2": 50622.40413215099,
+        "structural_target": 49701.39,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.19R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-27T07:50:42.378125+00:00",
+      "candle_ts": 1798356600000,
+      "symbol": "BTCUSD",
+      "key": "breakout_long",
+      "title": "Rottura al rialzo del range",
+      "direction": "long",
+      "score": 80,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 49605.95,
+      "atr_15m": 116.82355358497236,
+      "ema20_15m": 49315.63265260145,
+      "candle_range_atr": 1.9318022185984138,
+      "data_age_minutes": 5.7,
       "reasons": [
         "Chiusura sopra il massimo delle ultime 40 candele da 15m",
         "Candela ampia 1.9 volte l'ATR: c'e' partecipazione dietro la rottura",
