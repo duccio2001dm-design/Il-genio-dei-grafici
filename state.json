@@ -8145,22 +8145,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-27T08:50:43.242489+00:00",
+    "last_cycle_started_at": "2026-12-27T08:55:31.334289+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-27T08:50:45.459667+00:00",
+        "checked_at": "2026-12-27T08:55:33.042265+00:00",
         "last_candle_ts": 1798360200000,
-        "data_age_minutes": 5.8,
+        "data_age_minutes": 10.6,
         "price": 49771.9,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2026-12-27T08:50:45.463701+00:00"
+        "checked_at": "2026-12-27T08:55:33.047969+00:00"
       }
     },
-    "last_cycle_completed_at": "2026-12-27T08:50:45.463709+00:00",
+    "last_cycle_completed_at": "2026-12-27T08:55:33.047981+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8455,10 +8455,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-18T19:45+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-18T19:50+00:00",
         "trigger": "workflow_dispatch"
@@ -18454,6 +18450,10 @@
       {
         "at": "2026-12-27T08:50+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-27T08:55+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18468,37 +18468,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-24T01:55:35.654800+00:00",
-      "candle_ts": 1798075800000,
-      "symbol": "BTCUSD",
-      "key": "pullback_long",
-      "title": "Ritracciamento in trend rialzista",
-      "direction": "long",
-      "score": 70,
-      "decision": "quiet_hours",
-      "detail": "orario di silenzio UTC",
-      "price": 47079.42,
-      "atr_15m": 175.15832417047528,
-      "ema20_15m": 47012.234728579555,
-      "candle_range_atr": 0.703363660182607,
-      "data_age_minutes": 10.6,
-      "reasons": [
-        "Il prezzo e' rientrato sulla zona EMA20/50 dentro un trend orario rialzista",
-        "Chiusura nella parte alta della candela (79% del range)",
-        "RSI a 54: ritracciamento, non ipervenduto",
-        "1h coerente (rialzista debole)",
-        "4h coerente (rialzista)"
-      ],
-      "plan": {
-        "entry": 47079.42,
-        "sl": 46797.452502748856,
-        "tp1": 47361.38749725114,
-        "tp2": 47643.35499450228,
-        "structural_target": 47315.46562499999,
-        "warning": null
-      }
-    },
     {
       "observed_at": "2026-12-24T02:01:17.427525+00:00",
       "candle_ts": 1798076700000,
@@ -44093,6 +44062,34 @@
       "ema20_15m": 49436.75212642712,
       "candle_range_atr": 1.252206260246005,
       "data_age_minutes": 5.8,
+      "reasons": [
+        "L'istogramma MACD sull'orario ha superato lo zero",
+        "Trend orario attuale: rialzista debole"
+      ],
+      "plan": {
+        "entry": 49771.9,
+        "sl": 49110.51614248797,
+        "tp1": 50433.28385751203,
+        "tp2": 51094.667715024065,
+        "structural_target": 49926.29,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.23R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-27T08:55:33.047934+00:00",
+      "candle_ts": 1798360200000,
+      "symbol": "BTCUSD",
+      "key": "momentum_up_1h",
+      "title": "L'inerzia oraria passa al rialzo",
+      "direction": "long",
+      "score": 48,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 49771.9,
+      "atr_15m": 133.97952504009777,
+      "ema20_15m": 49436.75212642712,
+      "candle_range_atr": 1.252206260246005,
+      "data_age_minutes": 10.6,
       "reasons": [
         "L'istogramma MACD sull'orario ha superato lo zero",
         "Trend orario attuale: rialzista debole"
