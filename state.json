@@ -15,7 +15,7 @@
     "BTCUSD:overextension": 1798443948.1239054,
     "BTCUSD:squeeze": 1798462877.2362149
   },
-  "last_summary": 1798448740.53474,
+  "last_summary": 1798463450.4834101,
   "update_offset": 917340068,
   "trade_journal": [
     {
@@ -8466,26 +8466,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-28T13:05:35.347706+00:00",
+    "last_cycle_started_at": "2026-12-28T13:10:47.485153+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-28T13:05:36.678879+00:00",
+        "checked_at": "2026-12-28T13:10:49.672650+00:00",
         "last_candle_ts": 1798461900000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 48277.62,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-28T13:05:36.841983+00:00",
+        "checked_at": "2026-12-28T13:10:49.965212+00:00",
         "last_candle_ts": 1798461900000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 3597.74984,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-28T13:05:36.842565+00:00",
+    "last_cycle_completed_at": "2026-12-28T13:10:50.483458+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8780,10 +8780,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-19T23:50+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-19T23:55+00:00",
         "trigger": "workflow_dispatch"
@@ -18779,6 +18775,10 @@
       {
         "at": "2026-12-28T13:05+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-28T13:10+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18793,35 +18793,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-24T18:10:50.175465+00:00",
-      "candle_ts": 1798134300000,
-      "symbol": "XAUUSD",
-      "key": "divergence_bull",
-      "title": "Divergenza rialzista sull'RSI",
-      "direction": "long",
-      "score": 50,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3629.97843,
-      "atr_15m": 5.487939320505924,
-      "ema20_15m": 3636.4195374847454,
-      "candle_range_atr": 0.9213440063206927,
-      "data_age_minutes": 10.8,
-      "reasons": [
-        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
-        "RSI passato da 37 a 41",
-        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
-      ],
-      "plan": {
-        "entry": 3629.97843,
-        "sl": 3625.0448903397473,
-        "tp1": 3634.911969660253,
-        "tp2": 3639.8455093205057,
-        "structural_target": 3645.61033,
-        "warning": null
-      }
-    },
     {
       "observed_at": "2026-12-24T18:15:49.957587+00:00",
       "candle_ts": 1798135200000,
@@ -44670,6 +44641,28 @@
       "ema20_15m": 48219.12305389605,
       "candle_range_atr": 0.4340569677706041,
       "data_age_minutes": 5.6,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-28T13:10:49.680001+00:00",
+      "candle_ts": 1798461900000,
+      "symbol": "BTCUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 48277.62,
+      "atr_15m": 158.50453997633602,
+      "ema20_15m": 48219.12305389605,
+      "candle_range_atr": 0.4340569677706041,
+      "data_age_minutes": 10.8,
       "reasons": [
         "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
         "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
