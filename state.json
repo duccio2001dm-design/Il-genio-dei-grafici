@@ -7878,7 +7878,7 @@
       "mfe_r": 1.7204011448166887,
       "mae_r": 0.8569054938129669,
       "tp1_ts": 1798184700000,
-      "last_checked_ts": 1798426800000,
+      "last_checked_ts": 1798427700000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -8306,26 +8306,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-28T03:25:31.444418+00:00",
+    "last_cycle_started_at": "2026-12-28T03:31:00.633525+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-28T03:25:33.061268+00:00",
-        "last_candle_ts": 1798426800000,
-        "data_age_minutes": 10.6,
-        "price": 48470.76,
+        "checked_at": "2026-12-28T03:31:02.641109+00:00",
+        "last_candle_ts": 1798427700000,
+        "data_age_minutes": 1.0,
+        "price": 48497.38,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-28T03:25:33.217926+00:00",
-        "last_candle_ts": 1798426800000,
-        "data_age_minutes": 10.6,
-        "price": 3593.30042,
+        "checked_at": "2026-12-28T03:31:02.893547+00:00",
+        "last_candle_ts": 1798427700000,
+        "data_age_minutes": 1.0,
+        "price": 3593.47822,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-28T03:25:33.218111+00:00",
+    "last_cycle_completed_at": "2026-12-28T03:31:02.893685+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -8620,10 +8620,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-19T14:20+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-19T14:25+00:00",
         "trigger": "workflow_dispatch"
@@ -18619,6 +18615,10 @@
       {
         "at": "2026-12-28T03:25+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-28T03:31+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -18633,35 +18633,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-24T11:35:35.321230+00:00",
-      "candle_ts": 1798110900000,
-      "symbol": "XAUUSD",
-      "key": "divergence_bear",
-      "title": "Divergenza ribassista sull'RSI",
-      "direction": "short",
-      "score": 50,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3645.98624,
-      "atr_15m": 5.223658778618942,
-      "ema20_15m": 3649.7190141312485,
-      "candle_range_atr": 0.8606840895509165,
-      "data_age_minutes": 5.6,
-      "reasons": [
-        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
-        "RSI passato da 78 a 69",
-        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
-      ],
-      "plan": {
-        "entry": 3645.98624,
-        "sl": 3665.8326093893097,
-        "tp1": 3626.1398706106907,
-        "tp2": 3606.293501221381,
-        "structural_target": 3629.28169,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato."
-      }
-    },
     {
       "observed_at": "2026-12-24T11:40:45.334303+00:00",
       "candle_ts": 1798110900000,
@@ -44442,6 +44413,28 @@
       "data_age_minutes": 10.6,
       "reasons": [
         "Il prezzo dista 3.5 ATR dalla EMA20 sui 15m",
+        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
+        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-28T03:31:02.893662+00:00",
+      "candle_ts": 1798427700000,
+      "symbol": "XAUUSD",
+      "key": "overextension",
+      "title": "Prezzo molto esteso al ribasso",
+      "direction": "neutro",
+      "score": 45,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 3593.47822,
+      "atr_15m": 6.956799862772367,
+      "ema20_15m": 3615.661495492223,
+      "candle_range_atr": 0.7760292241393226,
+      "data_age_minutes": 1.0,
+      "reasons": [
+        "Il prezzo dista 3.2 ATR dalla EMA20 sui 15m",
         "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
         "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
       ],
