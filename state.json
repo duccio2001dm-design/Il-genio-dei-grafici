@@ -8757,26 +8757,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-29T16:50:45.714390+00:00",
+    "last_cycle_started_at": "2026-12-29T16:55:35.305172+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-29T16:50:47.084762+00:00",
+        "checked_at": "2026-12-29T16:55:36.989560+00:00",
         "last_candle_ts": 1798561800000,
-        "data_age_minutes": 5.8,
+        "data_age_minutes": 10.6,
         "price": 48081.48,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-29T16:50:47.205241+00:00",
+        "checked_at": "2026-12-29T16:55:37.184060+00:00",
         "last_candle_ts": 1798561800000,
-        "data_age_minutes": 5.8,
+        "data_age_minutes": 10.6,
         "price": 3557.12342,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-29T16:50:47.205740+00:00",
+    "last_cycle_completed_at": "2026-12-29T16:55:37.184674+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9071,10 +9071,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-21T03:25+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-21T03:30+00:00",
         "trigger": "workflow_dispatch"
@@ -19070,6 +19066,10 @@
       {
         "at": "2026-12-29T16:50+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-29T16:55+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -19084,64 +19084,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-26T12:31:00.259456+00:00",
-      "candle_ts": 1798287300000,
-      "symbol": "BTCUSD",
-      "key": "divergence_bull",
-      "title": "Divergenza rialzista sull'RSI",
-      "direction": "long",
-      "score": 50,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 49214.8,
-      "atr_15m": 153.85047493698988,
-      "ema20_15m": 49135.76788847745,
-      "candle_range_atr": 0.6079279250733834,
-      "data_age_minutes": 1.0,
-      "reasons": [
-        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
-        "RSI passato da 35 a 39",
-        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
-      ],
-      "plan": {
-        "entry": 49214.8,
-        "sl": 48573.494857518905,
-        "tp1": 49856.1051424811,
-        "tp2": 50497.4102849622,
-        "structural_target": 49500.0,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.44R: meno di mezzo R di spazio utile."
-      }
-    },
-    {
-      "observed_at": "2026-12-26T12:35:35.092629+00:00",
-      "candle_ts": 1798287300000,
-      "symbol": "BTCUSD",
-      "key": "divergence_bull",
-      "title": "Divergenza rialzista sull'RSI",
-      "direction": "long",
-      "score": 50,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 49214.8,
-      "atr_15m": 153.85047493698988,
-      "ema20_15m": 49135.76788847745,
-      "candle_range_atr": 0.6079279250733834,
-      "data_age_minutes": 5.6,
-      "reasons": [
-        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
-        "RSI passato da 35 a 39",
-        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
-      ],
-      "plan": {
-        "entry": 49214.8,
-        "sl": 48573.494857518905,
-        "tp1": 49856.1051424811,
-        "tp2": 50497.4102849622,
-        "structural_target": 49500.0,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.44R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-26T12:40:51.407105+00:00",
       "candle_ts": 1798287300000,
@@ -44851,6 +44793,57 @@
       "ema20_15m": 3576.6895911822626,
       "candle_range_atr": 1.1100018905595395,
       "data_age_minutes": 5.8,
+      "reasons": [
+        "Il prezzo dista 2.8 ATR dalla EMA20 sui 15m",
+        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
+        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-29T16:55:36.994121+00:00",
+      "candle_ts": 1798561800000,
+      "symbol": "BTCUSD",
+      "key": "divergence_bull",
+      "title": "Divergenza rialzista sull'RSI",
+      "direction": "long",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 48081.48,
+      "atr_15m": 221.9521266229878,
+      "ema20_15m": 48220.625921692714,
+      "candle_range_atr": 0.7564694357950427,
+      "data_age_minutes": 10.6,
+      "reasons": [
+        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
+        "RSI passato da 35 a 42",
+        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 48081.48,
+        "sl": 47789.81436201311,
+        "tp1": 48373.1456379869,
+        "tp2": 48664.81127597379,
+        "structural_target": 48172.26,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.31R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-29T16:55:37.184636+00:00",
+      "candle_ts": 1798561800000,
+      "symbol": "XAUUSD",
+      "key": "overextension",
+      "title": "Prezzo molto esteso al ribasso",
+      "direction": "neutro",
+      "score": 45,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 3557.12342,
+      "atr_15m": 6.977798926176368,
+      "ema20_15m": 3576.6895911822626,
+      "candle_range_atr": 1.1100018905595395,
+      "data_age_minutes": 10.6,
       "reasons": [
         "Il prezzo dista 2.8 ATR dalla EMA20 sui 15m",
         "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
