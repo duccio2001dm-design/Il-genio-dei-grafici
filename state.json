@@ -8693,26 +8693,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-29T07:35:33.941403+00:00",
+    "last_cycle_started_at": "2026-12-29T07:40:44.014974+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-29T07:35:35.457402+00:00",
+        "checked_at": "2026-12-29T07:40:46.004125+00:00",
         "last_candle_ts": 1798528500000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 48808.05,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-29T07:35:35.632209+00:00",
+        "checked_at": "2026-12-29T07:40:46.314257+00:00",
         "last_candle_ts": 1798528500000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 3619.65219,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-29T07:35:35.632829+00:00",
+    "last_cycle_completed_at": "2026-12-29T07:40:46.314773+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9007,10 +9007,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-20T18:25+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-20T18:30+00:00",
         "trigger": "workflow_dispatch"
@@ -19006,6 +19002,10 @@
       {
         "at": "2026-12-29T07:35+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-29T07:40+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -19020,34 +19020,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-25T14:40:45.536903+00:00",
-      "candle_ts": 1798208100000,
-      "symbol": "BTCUSD",
-      "key": "momentum_down_1h",
-      "title": "L'inerzia oraria passa al ribasso",
-      "direction": "short",
-      "score": 48,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 49613.68,
-      "atr_15m": 239.37750624225941,
-      "ema20_15m": 49935.1365464569,
-      "candle_range_atr": 1.288550477620236,
-      "data_age_minutes": 10.8,
-      "reasons": [
-        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
-        "Trend orario attuale: rialzista"
-      ],
-      "plan": {
-        "entry": 49613.68,
-        "sl": 50492.693251872675,
-        "tp1": 48734.666748127325,
-        "tp2": 47855.65349625465,
-        "structural_target": 49500.0,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.13R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-25T14:45:45.894042+00:00",
       "candle_ts": 1798209000000,
@@ -44735,6 +44707,35 @@
       "ema20_15m": 3611.5526963603074,
       "candle_range_atr": 0.8849667543205527,
       "data_age_minutes": 5.6,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 74 a 58",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3619.65219,
+        "sl": 3624.0158836145993,
+        "tp1": 3615.2884963854003,
+        "tp2": 3610.924802770801,
+        "structural_target": 3616.1016585714283,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-29T07:40:46.314732+00:00",
+      "candle_ts": 1798528500000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3619.65219,
+      "atr_15m": 5.853327229198416,
+      "ema20_15m": 3611.5526963603074,
+      "candle_range_atr": 0.8849667543205527,
+      "data_age_minutes": 10.8,
       "reasons": [
         "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
         "RSI passato da 74 a 58",
