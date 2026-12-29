@@ -8693,26 +8693,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-29T10:20:43.975324+00:00",
+    "last_cycle_started_at": "2026-12-29T10:25:35.313849+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-29T10:20:45.385623+00:00",
+        "checked_at": "2026-12-29T10:25:37.611842+00:00",
         "last_candle_ts": 1798538400000,
-        "data_age_minutes": 5.8,
+        "data_age_minutes": 10.6,
         "price": 48547.82,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-29T10:20:45.521542+00:00",
+        "checked_at": "2026-12-29T10:25:37.844843+00:00",
         "last_candle_ts": 1798538400000,
-        "data_age_minutes": 5.8,
+        "data_age_minutes": 10.6,
         "price": 3607.60985,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-29T10:20:45.522087+00:00",
+    "last_cycle_completed_at": "2026-12-29T10:25:37.845154+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9007,10 +9007,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-20T21:05+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-20T21:10+00:00",
         "trigger": "workflow_dispatch"
@@ -19006,6 +19002,10 @@
       {
         "at": "2026-12-29T10:20+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-29T10:25+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -19020,28 +19020,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-25T19:01:12.420430+00:00",
-      "candle_ts": 1798224300000,
-      "symbol": "BTCUSD",
-      "key": "squeeze",
-      "title": "Compressione di volatilita'",
-      "direction": "neutro",
-      "score": 55,
-      "decision": "sent",
-      "detail": "invio Telegram confermato",
-      "price": 49459.85,
-      "atr_15m": 177.44527093832662,
-      "ema20_15m": 49489.83839967922,
-      "candle_range_atr": 0.34219001542794103,
-      "data_age_minutes": 1.2,
-      "reasons": [
-        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
-        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
-        "Contesto orario: laterale"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-25T19:05:36.173451+00:00",
       "candle_ts": 1798224300000,
@@ -44770,6 +44748,34 @@
       "ema20_15m": 48728.12979772358,
       "candle_range_atr": 0.6982722405122338,
       "data_age_minutes": 5.8,
+      "reasons": [
+        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
+        "Trend orario attuale: laterale"
+      ],
+      "plan": {
+        "entry": 48547.82,
+        "sl": 49002.68032992222,
+        "tp1": 48092.95967007778,
+        "tp2": 47638.09934015555,
+        "structural_target": 48130.973333333335,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-29T10:25:37.616096+00:00",
+      "candle_ts": 1798538400000,
+      "symbol": "BTCUSD",
+      "key": "momentum_down_1h",
+      "title": "L'inerzia oraria passa al ribasso",
+      "direction": "short",
+      "score": 48,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 48547.82,
+      "atr_15m": 164.43443307408415,
+      "ema20_15m": 48728.12979772358,
+      "candle_range_atr": 0.6982722405122338,
+      "data_age_minutes": 10.6,
       "reasons": [
         "L'istogramma MACD sull'orario e' sceso sotto lo zero",
         "Trend orario attuale: laterale"
