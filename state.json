@@ -8757,26 +8757,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-29T20:35:35.570918+00:00",
+    "last_cycle_started_at": "2026-12-29T20:40:46.099736+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-29T20:35:37.916204+00:00",
+        "checked_at": "2026-12-29T20:40:48.428347+00:00",
         "last_candle_ts": 1798575300000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 47881.23,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-29T20:35:38.212473+00:00",
+        "checked_at": "2026-12-29T20:40:48.723069+00:00",
         "last_candle_ts": 1798575300000,
-        "data_age_minutes": 5.6,
+        "data_age_minutes": 10.8,
         "price": 3543.00728,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-29T20:35:38.213022+00:00",
+    "last_cycle_completed_at": "2026-12-29T20:40:48.723564+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9071,10 +9071,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-21T07:10+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-21T07:15+00:00",
         "trigger": "workflow_dispatch"
@@ -19070,6 +19066,10 @@
       {
         "at": "2026-12-29T20:35+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-29T20:40+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -19084,37 +19084,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-26T21:05:35.095125+00:00",
-      "candle_ts": 1798317900000,
-      "symbol": "BTCUSD",
-      "key": "pullback_long",
-      "title": "Ritracciamento in trend rialzista",
-      "direction": "long",
-      "score": 70,
-      "decision": "daily_stop_limit",
-      "detail": "0 stop oggi e 2 operazioni ancora a rischio su BTCUSD",
-      "price": 49408.14,
-      "atr_15m": 112.47082870103358,
-      "ema20_15m": 49406.33872860093,
-      "candle_range_atr": 0.43824697096366205,
-      "data_age_minutes": 5.6,
-      "reasons": [
-        "Il prezzo e' rientrato sulla zona EMA20/50 dentro un trend orario rialzista",
-        "Chiusura nella parte alta della candela (64% del range)",
-        "RSI a 52: ritracciamento, non ipervenduto",
-        "1h coerente (rialzista debole)",
-        "4h coerente (rialzista)"
-      ],
-      "plan": {
-        "entry": 49408.14,
-        "sl": 49246.29875138969,
-        "tp1": 49569.98124861031,
-        "tp2": 49731.82249722062,
-        "structural_target": 49510.085,
-        "warning": null
-      }
-    },
     {
       "observed_at": "2026-12-26T21:10:45.330473+00:00",
       "candle_ts": 1798317900000,
@@ -44802,6 +44771,35 @@
       "ema20_15m": 3552.850565762965,
       "candle_range_atr": 0.47328296677906295,
       "data_age_minutes": 5.6,
+      "reasons": [
+        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
+        "RSI passato da 18 a 21",
+        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3543.00728,
+        "sl": 3534.9134510275208,
+        "tp1": 3551.101108972479,
+        "tp2": 3559.194937944958,
+        "structural_target": 3568.1786650000004,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-29T20:40:48.723533+00:00",
+      "candle_ts": 1798575300000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bull",
+      "title": "Divergenza rialzista sull'RSI",
+      "direction": "long",
+      "score": 50,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 3543.00728,
+      "atr_15m": 5.060777944958445,
+      "ema20_15m": 3552.850565762965,
+      "candle_range_atr": 0.47328296677906295,
+      "data_age_minutes": 10.8,
       "reasons": [
         "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
         "RSI passato da 18 a 21",
