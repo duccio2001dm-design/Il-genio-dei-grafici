@@ -8757,26 +8757,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-30T02:31:31.554991+00:00",
+    "last_cycle_started_at": "2026-12-30T02:35:33.754851+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-30T02:31:33.201186+00:00",
+        "checked_at": "2026-12-30T02:35:35.270216+00:00",
         "last_candle_ts": 1798596900000,
-        "data_age_minutes": 1.6,
+        "data_age_minutes": 5.6,
         "price": 48380.6,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-30T02:31:33.455971+00:00",
+        "checked_at": "2026-12-30T02:35:35.396696+00:00",
         "last_candle_ts": 1798596900000,
-        "data_age_minutes": 1.6,
+        "data_age_minutes": 5.6,
         "price": 3553.29979,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2026-12-30T02:31:33.456278+00:00",
+    "last_cycle_completed_at": "2026-12-30T02:35:35.397030+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9071,10 +9071,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-21T13:10+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-21T13:15+00:00",
         "trigger": "workflow_dispatch"
@@ -19070,6 +19066,10 @@
       {
         "at": "2026-12-30T02:31+00:00",
         "trigger": "schedule"
+      },
+      {
+        "at": "2026-12-30T02:35+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -19084,35 +19084,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-27T14:01:12.036854+00:00",
-      "candle_ts": 1798379100000,
-      "symbol": "BTCUSD",
-      "key": "divergence_bear",
-      "title": "Divergenza ribassista sull'RSI",
-      "direction": "short",
-      "score": 50,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 49568.83,
-      "atr_15m": 179.99899512594675,
-      "ema20_15m": 49693.92371117652,
-      "candle_range_atr": 1.2142845566835776,
-      "data_age_minutes": 1.2,
-      "reasons": [
-        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
-        "RSI passato da 74 a 72",
-        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
-      ],
-      "plan": {
-        "entry": 49568.83,
-        "sl": 50238.99969853779,
-        "tp1": 48898.660301462216,
-        "tp2": 48228.49060292443,
-        "structural_target": 49423.582500000004,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.22R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-27T14:05:36.369866+00:00",
       "candle_ts": 1798379100000,
@@ -44769,6 +44740,35 @@
       "ema20_15m": 48114.34527011579,
       "candle_range_atr": 1.6017864776347168,
       "data_age_minutes": 1.6,
+      "reasons": [
+        "Chiusura sopra il massimo delle ultime 40 candele da 15m",
+        "Candela ampia 1.6 volte l'ATR: c'e' partecipazione dietro la rottura",
+        "La rottura arriva da una fase di compressione: espansioni cosi' tendono a durare di piu'"
+      ],
+      "plan": {
+        "entry": 48380.6,
+        "sl": 47885.49955318945,
+        "tp1": 48875.700446810544,
+        "tp2": 49370.80089362109,
+        "structural_target": 48637.579999999994,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2026-12-30T02:35:35.274667+00:00",
+      "candle_ts": 1798596900000,
+      "symbol": "BTCUSD",
+      "key": "breakout_long",
+      "title": "Rottura al rialzo del range",
+      "direction": "long",
+      "score": 65,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 48380.6,
+      "atr_15m": 149.80148936850017,
+      "ema20_15m": 48114.34527011579,
+      "candle_range_atr": 1.6017864776347168,
+      "data_age_minutes": 5.6,
       "reasons": [
         "Chiusura sopra il massimo delle ultime 40 candele da 15m",
         "Candela ampia 1.6 volte l'ATR: c'e' partecipazione dietro la rottura",
