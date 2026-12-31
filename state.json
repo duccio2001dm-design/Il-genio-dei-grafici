@@ -9045,26 +9045,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-31T00:20:44.440087+00:00",
+    "last_cycle_started_at": "2026-12-31T00:25:35.446357+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-31T00:20:45.858371+00:00",
+        "checked_at": "2026-12-31T00:25:37.679649+00:00",
         "last_candle_ts": 1798675200000,
-        "data_age_minutes": 5.8,
+        "data_age_minutes": 10.6,
         "price": 49923.77,
         "signals_detected": 0
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-31T00:20:46.028937+00:00",
+        "checked_at": "2026-12-31T00:25:37.900114+00:00",
         "last_candle_ts": 1798675200000,
-        "data_age_minutes": 5.8,
+        "data_age_minutes": 10.6,
         "price": 3519.58701,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-31T00:20:46.029603+00:00",
+    "last_cycle_completed_at": "2026-12-31T00:25:37.900988+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9359,10 +9359,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-22T11:01+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-22T11:05+00:00",
         "trigger": "workflow_dispatch"
@@ -19358,6 +19354,10 @@
       {
         "at": "2026-12-31T00:20+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-31T00:25+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -19372,37 +19372,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-28T18:55:35.781996+00:00",
-      "candle_ts": 1798482600000,
-      "symbol": "XAUUSD",
-      "key": "pullback_short",
-      "title": "Ritracciamento in trend ribassista",
-      "direction": "short",
-      "score": 70,
-      "decision": "symbol_paused",
-      "detail": "segnali operativi sospesi per questo simbolo (registro negativo)",
-      "price": 3586.33821,
-      "atr_15m": 6.036706163577818,
-      "ema20_15m": 3590.6669360996975,
-      "candle_range_atr": 1.0623193884592232,
-      "data_age_minutes": 10.6,
-      "reasons": [
-        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
-        "Chiusura nella parte bassa della candela (89% del range)",
-        "RSI a 42: rimbalzo tecnico, non ipercomprato",
-        "1h coerente (ribassista)",
-        "4h coerente (ribassista)"
-      ],
-      "plan": {
-        "entry": 3586.33821,
-        "sl": 3601.435053081789,
-        "tp1": 3571.2413669182106,
-        "tp2": 3556.1445238364213,
-        "structural_target": 3583.36333,
-        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.20R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-28T19:01:16.375256+00:00",
       "candle_ts": 1798483500000,
@@ -44586,6 +44555,35 @@
       "ema20_15m": 3526.497845834392,
       "candle_range_atr": 0.7835856584909432,
       "data_age_minutes": 5.8,
+      "reasons": [
+        "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
+        "RSI passato da 59 a 45",
+        "La spinta in acquisto sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
+      ],
+      "plan": {
+        "entry": 3519.58701,
+        "sl": 3549.114223054323,
+        "tp1": 3490.0597969456776,
+        "tp2": 3460.532583891355,
+        "structural_target": 3516.346336666667,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.11R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2026-12-31T00:25:37.900947+00:00",
+      "candle_ts": 1798675200000,
+      "symbol": "XAUUSD",
+      "key": "divergence_bear",
+      "title": "Divergenza ribassista sull'RSI",
+      "direction": "short",
+      "score": 50,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 3519.58701,
+      "atr_15m": 6.22826610864582,
+      "ema20_15m": 3526.497845834392,
+      "candle_range_atr": 0.7835856584909432,
+      "data_age_minutes": 10.6,
       "reasons": [
         "Il prezzo ha fatto un massimo piu' alto, l'RSI un massimo piu' basso",
         "RSI passato da 59 a 45",
