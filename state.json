@@ -9037,7 +9037,7 @@
       "mfe_r": 1.1870143455930424,
       "mae_r": 0.544659494427534,
       "tp1_ts": 1798678800000,
-      "last_checked_ts": 1798757100000,
+      "last_checked_ts": 1798758000000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -9207,26 +9207,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2026-12-31T23:10:45.953096+00:00",
+    "last_cycle_started_at": "2026-12-31T23:15:46.154738+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2026-12-31T23:10:48.078830+00:00",
-        "last_candle_ts": 1798757100000,
-        "data_age_minutes": 10.8,
-        "price": 49524.99,
+        "checked_at": "2026-12-31T23:15:47.976822+00:00",
+        "last_candle_ts": 1798758000000,
+        "data_age_minutes": 0.8,
+        "price": 49255.84,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2026-12-31T23:10:48.402585+00:00",
-        "last_candle_ts": 1798757100000,
-        "data_age_minutes": 10.8,
-        "price": 3575.86141,
+        "checked_at": "2026-12-31T23:15:48.242220+00:00",
+        "last_candle_ts": 1798758000000,
+        "data_age_minutes": 0.8,
+        "price": 3575.94181,
         "signals_detected": 1
       }
     },
-    "last_cycle_completed_at": "2026-12-31T23:10:48.402722+00:00",
+    "last_cycle_completed_at": "2026-12-31T23:15:48.242381+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9521,10 +9521,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-23T09:40+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-23T09:45+00:00",
         "trigger": "workflow_dispatch"
@@ -19520,6 +19516,10 @@
       {
         "at": "2026-12-31T23:10+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2026-12-31T23:15+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -19534,64 +19534,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-29T20:35:38.212973+00:00",
-      "candle_ts": 1798575300000,
-      "symbol": "XAUUSD",
-      "key": "divergence_bull",
-      "title": "Divergenza rialzista sull'RSI",
-      "direction": "long",
-      "score": 50,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3543.00728,
-      "atr_15m": 5.060777944958445,
-      "ema20_15m": 3552.850565762965,
-      "candle_range_atr": 0.47328296677906295,
-      "data_age_minutes": 5.6,
-      "reasons": [
-        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
-        "RSI passato da 18 a 21",
-        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
-      ],
-      "plan": {
-        "entry": 3543.00728,
-        "sl": 3534.9134510275208,
-        "tp1": 3551.101108972479,
-        "tp2": 3559.194937944958,
-        "structural_target": 3568.1786650000004,
-        "warning": null
-      }
-    },
-    {
-      "observed_at": "2026-12-29T20:40:48.723533+00:00",
-      "candle_ts": 1798575300000,
-      "symbol": "XAUUSD",
-      "key": "divergence_bull",
-      "title": "Divergenza rialzista sull'RSI",
-      "direction": "long",
-      "score": 50,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3543.00728,
-      "atr_15m": 5.060777944958445,
-      "ema20_15m": 3552.850565762965,
-      "candle_range_atr": 0.47328296677906295,
-      "data_age_minutes": 10.8,
-      "reasons": [
-        "Il prezzo ha fatto un minimo piu' basso, l'RSI un minimo piu' alto",
-        "RSI passato da 18 a 21",
-        "La pressione in vendita sta calando, ma serve conferma dal prezzo prima di parlare di inversione"
-      ],
-      "plan": {
-        "entry": 3543.00728,
-        "sl": 3534.9134510275208,
-        "tp1": 3551.101108972479,
-        "tp2": 3559.194937944958,
-        "structural_target": 3568.1786650000004,
-        "warning": null
-      }
-    },
     {
       "observed_at": "2026-12-29T20:45:52.039915+00:00",
       "candle_ts": 1798576200000,
@@ -44549,6 +44491,50 @@
       "ema20_15m": 3575.8629038454646,
       "candle_range_atr": 0.04745730387566979,
       "data_age_minutes": 10.8,
+      "reasons": [
+        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
+        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
+        "Contesto orario: laterale"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-31T23:15:47.983168+00:00",
+      "candle_ts": 1798758000000,
+      "symbol": "BTCUSD",
+      "key": "level_approach",
+      "title": "Prezzo sul supporto a 49.210,4",
+      "direction": "neutro",
+      "score": 62,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 49255.84,
+      "atr_15m": 189.01909263706565,
+      "ema20_15m": 49398.3718257699,
+      "candle_range_atr": 1.8146844068213435,
+      "data_age_minutes": 0.8,
+      "reasons": [
+        "Livello costruito su 8 tocchi (min orario)",
+        "Distanza attuale: 45,5, meno di mezzo ATR",
+        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2026-12-31T23:15:48.242355+00:00",
+      "candle_ts": 1798758000000,
+      "symbol": "XAUUSD",
+      "key": "squeeze",
+      "title": "Compressione di volatilita'",
+      "direction": "neutro",
+      "score": 55,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 3575.94181,
+      "atr_15m": 4.078556092066328,
+      "ema20_15m": 3575.8704187173253,
+      "candle_range_atr": 0.053482162578088924,
+      "data_age_minutes": 0.8,
       "reasons": [
         "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
         "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
