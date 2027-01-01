@@ -9037,7 +9037,7 @@
       "mfe_r": 1.1870143455930424,
       "mae_r": 0.6481561949479845,
       "tp1_ts": 1798678800000,
-      "last_checked_ts": 1798819200000,
+      "last_checked_ts": 1798820100000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -9207,26 +9207,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2027-01-01T16:25:34.658431+00:00",
+    "last_cycle_started_at": "2027-01-01T16:31:05.225299+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2027-01-01T16:25:36.340115+00:00",
-        "last_candle_ts": 1798819200000,
-        "data_age_minutes": 10.6,
-        "price": 49101.54,
+        "checked_at": "2027-01-01T16:31:06.762020+00:00",
+        "last_candle_ts": 1798820100000,
+        "data_age_minutes": 1.1,
+        "price": 49117.89,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2027-01-01T16:25:36.616215+00:00",
-        "last_candle_ts": 1798819200000,
-        "data_age_minutes": 10.6,
-        "price": 3575.97468,
+        "checked_at": "2027-01-01T16:31:06.970982+00:00",
+        "last_candle_ts": 1798820100000,
+        "data_age_minutes": 1.1,
+        "price": 3575.91786,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2027-01-01T16:25:36.616370+00:00",
+    "last_cycle_completed_at": "2027-01-01T16:31:06.971048+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9521,10 +9521,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-24T02:50+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-24T02:55+00:00",
         "trigger": "workflow_dispatch"
@@ -19520,6 +19516,10 @@
       {
         "at": "2027-01-01T16:25+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2027-01-01T16:31+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -19534,28 +19534,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-30T10:45:49.387015+00:00",
-      "candle_ts": 1798626600000,
-      "symbol": "BTCUSD",
-      "key": "squeeze",
-      "title": "Compressione di volatilita'",
-      "direction": "neutro",
-      "score": 55,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 48692.69,
-      "atr_15m": 162.67942550260958,
-      "ema20_15m": 48578.41043282485,
-      "candle_range_atr": 1.3857929440277374,
-      "data_age_minutes": 0.8,
-      "reasons": [
-        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
-        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
-        "Contesto orario: laterale"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-30T10:45:49.387036+00:00",
       "candle_ts": 1798626600000,
@@ -43894,6 +43872,34 @@
         "tp2": 48123.06091771625,
         "structural_target": 49039.56999999999,
         "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.13R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2027-01-01T16:31:06.765790+00:00",
+      "candle_ts": 1798820100000,
+      "symbol": "BTCUSD",
+      "key": "momentum_down_1h",
+      "title": "L'inerzia oraria passa al ribasso",
+      "direction": "short",
+      "score": 48,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 49117.89,
+      "atr_15m": 157.66477020103898,
+      "ema20_15m": 49170.47068394035,
+      "candle_range_atr": 1.10715919464707,
+      "data_age_minutes": 1.1,
+      "reasons": [
+        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
+        "Trend orario attuale: laterale"
+      ],
+      "plan": {
+        "entry": 49117.89,
+        "sl": 49591.16943106031,
+        "tp1": 48644.610568939686,
+        "tp2": 48171.33113787937,
+        "structural_target": 49039.56999999999,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.17R: meno di mezzo R di spazio utile."
       }
     }
   ],
