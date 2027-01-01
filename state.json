@@ -9239,22 +9239,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2027-01-01T23:45:48.629287+00:00",
+    "last_cycle_started_at": "2027-01-01T23:50:43.588012+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2027-01-01T23:45:49.969202+00:00",
+        "checked_at": "2027-01-01T23:50:45.136776+00:00",
         "last_candle_ts": 1798846200000,
-        "data_age_minutes": 0.8,
+        "data_age_minutes": 5.8,
         "price": 47277.31,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2027-01-01T23:45:49.976654+00:00"
+        "checked_at": "2027-01-01T23:50:45.140811+00:00"
       }
     },
-    "last_cycle_completed_at": "2027-01-01T23:45:49.976668+00:00",
+    "last_cycle_completed_at": "2027-01-01T23:50:45.140823+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9549,10 +9549,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-24T10:10+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-24T10:15+00:00",
         "trigger": "workflow_dispatch"
@@ -19548,6 +19544,10 @@
       {
         "at": "2027-01-01T23:45+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2027-01-01T23:50+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -19562,34 +19562,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-30T13:40:54.078339+00:00",
-      "candle_ts": 1798636500000,
-      "symbol": "XAUUSD",
-      "key": "momentum_down_1h",
-      "title": "L'inerzia oraria passa al ribasso",
-      "direction": "short",
-      "score": 48,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3523.76988,
-      "atr_15m": 5.033681499230182,
-      "ema20_15m": 3539.2637124644234,
-      "candle_range_atr": 1.7937845295496904,
-      "data_age_minutes": 10.9,
-      "reasons": [
-        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
-        "Trend orario attuale: ribassista"
-      ],
-      "plan": {
-        "entry": 3523.76988,
-        "sl": 3553.646310749615,
-        "tp1": 3493.8934492503845,
-        "tp2": 3464.017018500769,
-        "structural_target": null,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato."
-      }
-    },
     {
       "observed_at": "2026-12-30T13:45:53.458245+00:00",
       "candle_ts": 1798637400000,
@@ -43774,6 +43746,28 @@
       "ema20_15m": 48015.652368741066,
       "candle_range_atr": 0.9536248191422387,
       "data_age_minutes": 0.8,
+      "reasons": [
+        "Livello costruito su 3 tocchi (min 24h)",
+        "Distanza attuale: 10,4, meno di mezzo ATR",
+        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2027-01-01T23:50:45.140786+00:00",
+      "candle_ts": 1798846200000,
+      "symbol": "BTCUSD",
+      "key": "level_approach",
+      "title": "Prezzo sul resistenza a 47.287,7",
+      "direction": "neutro",
+      "score": 62,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 47277.31,
+      "atr_15m": 291.1732102880411,
+      "ema20_15m": 48015.652368741066,
+      "candle_range_atr": 0.9536248191422387,
+      "data_age_minutes": 5.8,
       "reasons": [
         "Livello costruito su 3 tocchi (min 24h)",
         "Distanza attuale: 10,4, meno di mezzo ATR",
