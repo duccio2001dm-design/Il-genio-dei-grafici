@@ -9037,7 +9037,7 @@
       "mfe_r": 1.1870143455930424,
       "mae_r": 0.6481561949479845,
       "tp1_ts": 1798678800000,
-      "last_checked_ts": 1798818300000,
+      "last_checked_ts": 1798819200000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -9207,26 +9207,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2027-01-01T16:10:48.696217+00:00",
+    "last_cycle_started_at": "2027-01-01T16:15:45.222711+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2027-01-01T16:10:50.285623+00:00",
-        "last_candle_ts": 1798818300000,
-        "data_age_minutes": 10.8,
-        "price": 49039.22,
-        "signals_detected": 2
+        "checked_at": "2027-01-01T16:15:46.664583+00:00",
+        "last_candle_ts": 1798819200000,
+        "data_age_minutes": 0.8,
+        "price": 49101.54,
+        "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2027-01-01T16:10:50.500864+00:00",
-        "last_candle_ts": 1798818300000,
-        "data_age_minutes": 10.8,
-        "price": 3575.94855,
+        "checked_at": "2027-01-01T16:15:46.905129+00:00",
+        "last_candle_ts": 1798819200000,
+        "data_age_minutes": 0.8,
+        "price": 3575.97468,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2027-01-01T16:10:50.500990+00:00",
+    "last_cycle_completed_at": "2027-01-01T16:15:46.905257+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9521,10 +9521,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-24T02:40+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-24T02:40+00:00",
         "trigger": "schedule"
@@ -19520,6 +19516,10 @@
       {
         "at": "2027-01-01T16:10+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2027-01-01T16:15+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -19534,28 +19534,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-30T10:40:47.391392+00:00",
-      "candle_ts": 1798625700000,
-      "symbol": "BTCUSD",
-      "key": "squeeze",
-      "title": "Compressione di volatilita'",
-      "direction": "neutro",
-      "score": 55,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 48613.99,
-      "atr_15m": 157.85168900281013,
-      "ema20_15m": 48566.38100470115,
-      "candle_range_atr": 0.38966957140957176,
-      "data_age_minutes": 10.8,
-      "reasons": [
-        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
-        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
-        "Contesto orario: laterale"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-30T10:40:47.391410+00:00",
       "candle_ts": 1798625700000,
@@ -43883,6 +43861,34 @@
         "tp2": 47934.7986806175,
         "structural_target": 48637.15166666667,
         "warning": null
+      }
+    },
+    {
+      "observed_at": "2027-01-01T16:15:46.668728+00:00",
+      "candle_ts": 1798819200000,
+      "symbol": "BTCUSD",
+      "key": "momentum_down_1h",
+      "title": "L'inerzia oraria passa al ribasso",
+      "direction": "short",
+      "score": 48,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 49101.54,
+      "atr_15m": 156.3651371395806,
+      "ema20_15m": 49176.00549277618,
+      "candle_range_atr": 0.8195560874007825,
+      "data_age_minutes": 0.8,
+      "reasons": [
+        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
+        "Trend orario attuale: laterale"
+      ],
+      "plan": {
+        "entry": 49101.54,
+        "sl": 49590.77954114188,
+        "tp1": 48612.300458858124,
+        "tp2": 48123.06091771625,
+        "structural_target": 49039.56999999999,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.13R: meno di mezzo R di spazio utile."
       }
     }
   ],
