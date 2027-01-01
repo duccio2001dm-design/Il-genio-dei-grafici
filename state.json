@@ -9037,7 +9037,7 @@
       "mfe_r": 1.1870143455930424,
       "mae_r": 0.6481561949479845,
       "tp1_ts": 1798678800000,
-      "last_checked_ts": 1798820100000,
+      "last_checked_ts": 1798821000000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -9207,26 +9207,26 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2027-01-01T16:40:45.389889+00:00",
+    "last_cycle_started_at": "2027-01-01T16:45:53.093999+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2027-01-01T16:40:47.006839+00:00",
-        "last_candle_ts": 1798820100000,
-        "data_age_minutes": 10.8,
-        "price": 49117.89,
+        "checked_at": "2027-01-01T16:45:54.301162+00:00",
+        "last_candle_ts": 1798821000000,
+        "data_age_minutes": 0.9,
+        "price": 48981.92,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "ok",
-        "checked_at": "2027-01-01T16:40:47.195004+00:00",
-        "last_candle_ts": 1798820100000,
-        "data_age_minutes": 10.8,
-        "price": 3575.91786,
+        "checked_at": "2027-01-01T16:45:54.394490+00:00",
+        "last_candle_ts": 1798821000000,
+        "data_age_minutes": 0.9,
+        "price": 3575.87035,
         "signals_detected": 0
       }
     },
-    "last_cycle_completed_at": "2027-01-01T16:40:47.195122+00:00",
+    "last_cycle_completed_at": "2027-01-01T16:45:54.394579+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9521,10 +9521,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-24T03:05+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-24T03:10+00:00",
         "trigger": "workflow_dispatch"
@@ -19520,6 +19516,10 @@
       {
         "at": "2027-01-01T16:40+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2027-01-01T16:45+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -19534,28 +19534,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-30T10:50:50.473541+00:00",
-      "candle_ts": 1798626600000,
-      "symbol": "BTCUSD",
-      "key": "squeeze",
-      "title": "Compressione di volatilita'",
-      "direction": "neutro",
-      "score": 55,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 48692.69,
-      "atr_15m": 162.67942550260958,
-      "ema20_15m": 48578.41043282485,
-      "candle_range_atr": 1.3857929440277374,
-      "data_age_minutes": 5.8,
-      "reasons": [
-        "L'ampiezza delle Bollinger e' ai minimi delle ultime 100 candele da 15m",
-        "Fasi cosi' finiscono quasi sempre con un'espansione, ma la direzione non e' deducibile da qui",
-        "Contesto orario: laterale"
-      ],
-      "plan": null
-    },
     {
       "observed_at": "2026-12-30T10:50:50.473556+00:00",
       "candle_ts": 1798626600000,
@@ -43905,6 +43883,34 @@
         "tp2": 48171.33113787937,
         "structural_target": 49039.56999999999,
         "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.17R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2027-01-01T16:45:54.306098+00:00",
+      "candle_ts": 1798821000000,
+      "symbol": "BTCUSD",
+      "key": "momentum_down_1h",
+      "title": "L'inerzia oraria passa al ribasso",
+      "direction": "short",
+      "score": 48,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 48981.92,
+      "atr_15m": 157.1287151866788,
+      "ema20_15m": 49152.513475946034,
+      "candle_range_atr": 0.952403892707966,
+      "data_age_minutes": 0.9,
+      "reasons": [
+        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
+        "Trend orario attuale: laterale"
+      ],
+      "plan": {
+        "entry": 48981.92,
+        "sl": 49591.008614556005,
+        "tp1": 48372.83138544399,
+        "tp2": 47763.742770887984,
+        "structural_target": 48637.15166666667,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato."
       }
     }
   ],
