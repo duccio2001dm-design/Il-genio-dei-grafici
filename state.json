@@ -9272,22 +9272,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2027-01-02T11:01:19.769987+00:00",
+    "last_cycle_started_at": "2027-01-02T11:05:36.007407+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2027-01-02T11:01:21.774084+00:00",
+        "checked_at": "2027-01-02T11:05:37.552758+00:00",
         "last_candle_ts": 1798886700000,
-        "data_age_minutes": 1.4,
+        "data_age_minutes": 5.6,
         "price": 47122.21,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2027-01-02T11:01:21.778850+00:00"
+        "checked_at": "2027-01-02T11:05:37.559047+00:00"
       }
     },
-    "last_cycle_completed_at": "2027-01-02T11:01:21.778866+00:00",
+    "last_cycle_completed_at": "2027-01-02T11:05:37.559067+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9582,10 +9582,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-24T21:31+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-24T21:35+00:00",
         "trigger": "workflow_dispatch"
@@ -19581,6 +19577,10 @@
       {
         "at": "2027-01-02T11:01+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2027-01-02T11:05+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -19595,38 +19595,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-30T19:05:44.131324+00:00",
-      "candle_ts": 1798656300000,
-      "symbol": "XAUUSD",
-      "key": "pullback_short",
-      "title": "Ritracciamento in trend ribassista",
-      "direction": "short",
-      "score": 76,
-      "decision": "symbol_paused",
-      "detail": "segnali operativi sospesi per questo simbolo (registro negativo)",
-      "price": 3525.51967,
-      "atr_15m": 6.219837596846007,
-      "ema20_15m": 3528.4667378127288,
-      "candle_range_atr": 0.6200981842284364,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
-        "Chiusura nella parte bassa della candela (96% del range)",
-        "RSI a 44: rimbalzo tecnico, non ipercomprato",
-        "1h coerente (ribassista)",
-        "4h coerente (ribassista)",
-        "ADX 15m a 30: il movimento ha ancora direzionalita'"
-      ],
-      "plan": {
-        "entry": 3525.51967,
-        "sl": 3551.951818798423,
-        "tp1": 3499.087521201577,
-        "tp2": 3472.655372403154,
-        "structural_target": 3517.6060500000003,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.30R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-30T19:10:54.096155+00:00",
       "candle_ts": 1798656300000,
@@ -43808,6 +43776,34 @@
       "ema20_15m": 46986.037937511646,
       "candle_range_atr": 0.4956891127116795,
       "data_age_minutes": 1.4,
+      "reasons": [
+        "L'istogramma MACD sull'orario ha superato lo zero",
+        "Trend orario attuale: ribassista"
+      ],
+      "plan": {
+        "entry": 47122.21,
+        "sl": 46602.31625976616,
+        "tp1": 47642.10374023384,
+        "tp2": 48161.99748046768,
+        "structural_target": 47365.01,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.47R: meno di mezzo R di spazio utile."
+      }
+    },
+    {
+      "observed_at": "2027-01-02T11:05:37.558985+00:00",
+      "candle_ts": 1798886700000,
+      "symbol": "BTCUSD",
+      "key": "momentum_up_1h",
+      "title": "L'inerzia oraria passa al rialzo",
+      "direction": "long",
+      "score": 48,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 47122.21,
+      "atr_15m": 162.27913411281787,
+      "ema20_15m": 46986.037937511646,
+      "candle_range_atr": 0.4956891127116795,
+      "data_age_minutes": 5.6,
       "reasons": [
         "L'istogramma MACD sull'orario ha superato lo zero",
         "Trend orario attuale: ribassista"
