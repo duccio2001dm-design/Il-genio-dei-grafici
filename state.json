@@ -9290,12 +9290,12 @@
       "tp1_hit": false,
       "tp2_hit": false,
       "risk_per_unit": 210.919473074282,
-      "mfe_units": 92.09999999999854,
+      "mfe_units": 191.20999999999913,
       "mae_units": 127.45000000000437,
-      "mfe_r": 0.4366595395749097,
+      "mfe_r": 0.9065545120751295,
       "mae_r": 0.6042590479785562,
       "tp1_ts": null,
-      "last_checked_ts": 1798892100000,
+      "last_checked_ts": 1798893000000,
       "outcome_ts": null,
       "outcome_note": null,
       "shadow": false,
@@ -9304,22 +9304,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2027-01-02T12:40:43.614243+00:00",
+    "last_cycle_started_at": "2027-01-02T12:45:42.318684+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2027-01-02T12:40:45.040648+00:00",
-        "last_candle_ts": 1798892100000,
-        "data_age_minutes": 10.8,
-        "price": 47031.93,
+        "checked_at": "2027-01-02T12:45:43.763153+00:00",
+        "last_candle_ts": 1798893000000,
+        "data_age_minutes": 0.7,
+        "price": 46948.54,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2027-01-02T12:40:45.045029+00:00"
+        "checked_at": "2027-01-02T12:45:43.767738+00:00"
       }
     },
-    "last_cycle_completed_at": "2027-01-02T12:40:45.045041+00:00",
+    "last_cycle_completed_at": "2027-01-02T12:45:43.767750+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9614,10 +9614,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-24T23:05+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-24T23:10+00:00",
         "trigger": "workflow_dispatch"
@@ -19613,6 +19609,10 @@
       {
         "at": "2027-01-02T12:40+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2027-01-02T12:45+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -19627,34 +19627,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-30T19:55:35.709690+00:00",
-      "candle_ts": 1798659000000,
-      "symbol": "BTCUSD",
-      "key": "momentum_down_1h",
-      "title": "L'inerzia oraria passa al ribasso",
-      "direction": "short",
-      "score": 48,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 48327.03,
-      "atr_15m": 198.5303166400137,
-      "ema20_15m": 48480.55120353588,
-      "candle_range_atr": 1.0201968315361012,
-      "data_age_minutes": 10.6,
-      "reasons": [
-        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
-        "Trend orario attuale: laterale"
-      ],
-      "plan": {
-        "entry": 48327.03,
-        "sl": 48922.589094992,
-        "tp1": 47731.470905008,
-        "tp2": 47135.911810016,
-        "structural_target": 48172.26,
-        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.26R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-30T20:15:53.842847+00:00",
       "candle_ts": 1798660800000,
@@ -43892,6 +43864,37 @@
         "sl": 47295.60534898065,
         "tp1": 46768.25465101935,
         "tp2": 46504.5793020387,
+        "structural_target": 46712.01,
+        "warning": null
+      }
+    },
+    {
+      "observed_at": "2027-01-02T12:45:43.767713+00:00",
+      "candle_ts": 1798893000000,
+      "symbol": "BTCUSD",
+      "key": "pullback_short",
+      "title": "Ritracciamento in trend ribassista",
+      "direction": "short",
+      "score": 68,
+      "decision": "cooldown",
+      "detail": "cooldown 90 minuti",
+      "price": 46948.54,
+      "atr_15m": 145.29560398773427,
+      "ema20_15m": 47031.20393057815,
+      "candle_range_atr": 0.9294155934091498,
+      "data_age_minutes": 0.7,
+      "reasons": [
+        "Il prezzo e' risalito sulla zona EMA20/50 dentro un trend orario ribassista",
+        "Chiusura nella parte bassa della candela (62% del range)",
+        "RSI a 45: rimbalzo tecnico, non ipercomprato",
+        "1h coerente (ribassista)",
+        "ADX 15m a 25: il movimento ha ancora direzionalita'"
+      ],
+      "plan": {
+        "entry": 46948.54,
+        "sl": 47295.36868119632,
+        "tp1": 46601.71131880368,
+        "tp2": 46254.88263760736,
         "structural_target": 46712.01,
         "warning": null
       }
