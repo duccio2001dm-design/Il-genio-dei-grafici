@@ -9221,40 +9221,40 @@
       "money_at_risk": 10.0,
       "entry_ts": 1798837200000,
       "created_at": 1798838151.2385645,
-      "status": "open",
+      "status": "tp2",
       "tp1_hit": true,
-      "tp2_hit": false,
+      "tp2_hit": true,
       "risk_per_unit": 914.4031265604644,
-      "mfe_units": 1719.6699999999983,
+      "mfe_units": 2024.0299999999988,
       "mae_units": 55.74000000000524,
-      "mfe_r": 1.880647550351837,
+      "mfe_r": 2.213498555733734,
       "mae_r": 0.06095779681951848,
       "tp1_ts": 1798839000000,
       "last_checked_ts": 1798848000000,
-      "outcome_ts": null,
-      "outcome_note": null,
+      "outcome_ts": 1798848900000,
+      "outcome_note": "Target 2 raggiunto sulla candela 15m.",
       "shadow": false,
       "be_hit": false,
-      "managed_r": null
+      "managed_r": 1.5
     }
   ],
   "health": {
-    "last_cycle_started_at": "2027-01-02T00:25:36.603654+00:00",
+    "last_cycle_started_at": "2027-01-02T00:31:06.162433+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2027-01-02T00:25:38.333844+00:00",
-        "last_candle_ts": 1798848000000,
-        "data_age_minutes": 10.6,
-        "price": 46860.19,
-        "signals_detected": 3
+        "checked_at": "2027-01-02T00:31:07.959828+00:00",
+        "last_candle_ts": 1798848900000,
+        "data_age_minutes": 1.1,
+        "price": 46629.34,
+        "signals_detected": 2
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2027-01-02T00:25:38.341408+00:00"
+        "checked_at": "2027-01-02T00:31:07.967357+00:00"
       }
     },
-    "last_cycle_completed_at": "2027-01-02T00:25:38.341429+00:00",
+    "last_cycle_completed_at": "2027-01-02T00:31:07.967396+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9549,10 +9549,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-24T10:50+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-24T10:55+00:00",
         "trigger": "workflow_dispatch"
@@ -19548,6 +19544,10 @@
       {
         "at": "2027-01-02T00:25+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2027-01-02T00:31+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -19562,56 +19562,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-30T15:10:53.928613+00:00",
-      "candle_ts": 1798641900000,
-      "symbol": "BTCUSD",
-      "key": "level_approach",
-      "title": "Prezzo sul resistenza a 49.101,9",
-      "direction": "neutro",
-      "score": 62,
-      "decision": "cooldown",
-      "detail": "cooldown 90 minuti",
-      "price": 49073.19,
-      "atr_15m": 197.67967733738985,
-      "ema20_15m": 48736.30470471871,
-      "candle_range_atr": 2.215250479454195,
-      "data_age_minutes": 10.9,
-      "reasons": [
-        "Livello costruito su 10 tocchi (max 24h)",
-        "Distanza attuale: 28,7, meno di mezzo ATR",
-        "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
-      ],
-      "plan": null
-    },
-    {
-      "observed_at": "2026-12-30T15:10:54.260687+00:00",
-      "candle_ts": 1798641900000,
-      "symbol": "XAUUSD",
-      "key": "momentum_up_1h",
-      "title": "L'inerzia oraria passa al rialzo",
-      "direction": "long",
-      "score": 48,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 3556.22605,
-      "atr_15m": 6.7004966077773815,
-      "ema20_15m": 3541.8236211830454,
-      "candle_range_atr": 1.6214469816146266,
-      "data_age_minutes": 10.9,
-      "reasons": [
-        "L'istogramma MACD sull'orario ha superato lo zero",
-        "Trend orario attuale: laterale"
-      ],
-      "plan": {
-        "entry": 3556.22605,
-        "sl": 3518.034941696111,
-        "tp1": 3594.417158303889,
-        "tp2": 3632.608266607778,
-        "structural_target": 3557.46517,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.03R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-30T15:15:48.696124+00:00",
       "candle_ts": 1798642800000,
@@ -43762,6 +43712,56 @@
         "Qui il mercato decide: o rimbalza o lo rompe. Vale la pena guardare come reagisce."
       ],
       "plan": null
+    },
+    {
+      "observed_at": "2027-01-02T00:31:07.967292+00:00",
+      "candle_ts": 1798848900000,
+      "symbol": "BTCUSD",
+      "key": "overextension",
+      "title": "Prezzo molto esteso al ribasso",
+      "direction": "neutro",
+      "score": 45,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 46629.34,
+      "atr_15m": 329.93519424301263,
+      "ema20_15m": 47729.82575501512,
+      "candle_range_atr": 1.7393112647974316,
+      "data_age_minutes": 1.1,
+      "reasons": [
+        "Il prezzo dista 3.3 ATR dalla EMA20 sui 15m",
+        "Entrare adesso nella direzione del movimento significa comprare caro o vendere a sconto",
+        "Statisticamente segue una pausa o un ritracciamento, ma un trend forte puo' restare esteso a lungo"
+      ],
+      "plan": null
+    },
+    {
+      "observed_at": "2027-01-02T00:31:07.967325+00:00",
+      "candle_ts": 1798848900000,
+      "symbol": "BTCUSD",
+      "key": "breakout_short",
+      "title": "Rottura al ribasso del range",
+      "direction": "short",
+      "score": 61,
+      "decision": "quiet_hours",
+      "detail": "orario di silenzio UTC",
+      "price": 46629.34,
+      "atr_15m": 329.93519424301263,
+      "ema20_15m": 47729.82575501512,
+      "candle_range_atr": 1.7393112647974316,
+      "data_age_minutes": 1.1,
+      "reasons": [
+        "Chiusura sotto il minimo delle ultime 40 candele da 15m",
+        "Candela ampia 1.7 volte l'ATR: c'e' partecipazione dietro la rottura"
+      ],
+      "plan": {
+        "entry": 46629.34,
+        "sl": 48900.310558272904,
+        "tp1": 44358.36944172709,
+        "tp2": 42087.39888345418,
+        "structural_target": 45994.956666666665,
+        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.28R: meno di mezzo R di spazio utile."
+      }
     }
   ],
   "oracle": {
@@ -55356,5 +55356,7 @@
       }
     ]
   },
-  "pending_notices": []
+  "pending_notices": [
+    "\u2705 <b>BTCUSD \u00b7 Target 2 raggiunto</b>\nVENDI da 48.370,2 (Rottura al ribasso del range, 01/01 21:00 UTC)\nStop 49.284,6 \u00b7 T1 47.455,8 \u00b7 T2 46.541,4\nOperazione completata."
+  ]
 }
