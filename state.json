@@ -9272,22 +9272,22 @@
     }
   ],
   "health": {
-    "last_cycle_started_at": "2027-01-02T10:55:34.380552+00:00",
+    "last_cycle_started_at": "2027-01-02T11:01:19.769987+00:00",
     "symbols": {
       "BTCUSD": {
         "status": "ok",
-        "checked_at": "2027-01-02T10:55:36.237604+00:00",
-        "last_candle_ts": 1798885800000,
-        "data_age_minutes": 10.6,
-        "price": 47094.97,
+        "checked_at": "2027-01-02T11:01:21.774084+00:00",
+        "last_candle_ts": 1798886700000,
+        "data_age_minutes": 1.4,
+        "price": 47122.21,
         "signals_detected": 1
       },
       "XAUUSD": {
         "status": "market_closed",
-        "checked_at": "2027-01-02T10:55:36.244136+00:00"
+        "checked_at": "2027-01-02T11:01:21.778850+00:00"
       }
     },
-    "last_cycle_completed_at": "2027-01-02T10:55:36.244168+00:00",
+    "last_cycle_completed_at": "2027-01-02T11:01:21.778866+00:00",
     "last_cycle_status": "ok",
     "gaps": [
       {
@@ -9582,10 +9582,6 @@
       }
     ],
     "cycles": [
-      {
-        "at": "2026-12-24T21:25+00:00",
-        "trigger": "workflow_dispatch"
-      },
       {
         "at": "2026-12-24T21:31+00:00",
         "trigger": "workflow_dispatch"
@@ -19581,6 +19577,10 @@
       {
         "at": "2027-01-02T10:55+00:00",
         "trigger": "workflow_dispatch"
+      },
+      {
+        "at": "2027-01-02T11:01+00:00",
+        "trigger": "workflow_dispatch"
       }
     ],
     "data_streaks": {
@@ -19595,34 +19595,6 @@
     }
   },
   "signal_audit": [
-    {
-      "observed_at": "2026-12-30T19:05:43.885302+00:00",
-      "candle_ts": 1798656300000,
-      "symbol": "BTCUSD",
-      "key": "momentum_down_1h",
-      "title": "L'inerzia oraria passa al ribasso",
-      "direction": "short",
-      "score": 48,
-      "decision": "below_min_score",
-      "detail": "soglia operativa 60",
-      "price": 48272.88,
-      "atr_15m": 203.7298720346822,
-      "ema20_15m": 48551.04553082749,
-      "candle_range_atr": 0.8280572618789956,
-      "data_age_minutes": 5.7,
-      "reasons": [
-        "L'istogramma MACD sull'orario e' sceso sotto lo zero",
-        "Trend orario attuale: laterale"
-      ],
-      "plan": {
-        "entry": 48272.88,
-        "sl": 48995.348961610405,
-        "tp1": 47550.41103838959,
-        "tp2": 46827.94207677918,
-        "structural_target": 48172.26,
-        "warning": "Stop tecnico molto largo rispetto alla volatilita': il rapporto rischio/rendimento parte penalizzato. \u26a0\ufe0f Ostacolo strutturale a 0.14R: meno di mezzo R di spazio utile."
-      }
-    },
     {
       "observed_at": "2026-12-30T19:05:44.131324+00:00",
       "candle_ts": 1798656300000,
@@ -43820,44 +43792,38 @@
         "structural_target": 46742.515,
         "warning": null
       }
+    },
+    {
+      "observed_at": "2027-01-02T11:01:21.778823+00:00",
+      "candle_ts": 1798886700000,
+      "symbol": "BTCUSD",
+      "key": "momentum_up_1h",
+      "title": "L'inerzia oraria passa al rialzo",
+      "direction": "long",
+      "score": 48,
+      "decision": "below_min_score",
+      "detail": "soglia operativa 60",
+      "price": 47122.21,
+      "atr_15m": 162.27913411281787,
+      "ema20_15m": 46986.037937511646,
+      "candle_range_atr": 0.4956891127116795,
+      "data_age_minutes": 1.4,
+      "reasons": [
+        "L'istogramma MACD sull'orario ha superato lo zero",
+        "Trend orario attuale: ribassista"
+      ],
+      "plan": {
+        "entry": 47122.21,
+        "sl": 46602.31625976616,
+        "tp1": 47642.10374023384,
+        "tp2": 48161.99748046768,
+        "structural_target": 47365.01,
+        "warning": "\u26a0\ufe0f Ostacolo strutturale a 0.47R: meno di mezzo R di spazio utile."
+      }
     }
   ],
   "oracle": {
     "pending": [
-      {
-        "symbol": "BTCUSD",
-        "ts": 1798872300000,
-        "price": 46863.92,
-        "h": {
-          "1h": {
-            "p_up": 0.5212,
-            "lean": "none",
-            "b80": [
-              46649.12,
-              47076.85
-            ],
-            "b50": [
-              46759.84,
-              46970.29
-            ]
-          },
-          "4h": {
-            "p_up": 0.5311,
-            "lean": "up",
-            "b80": [
-              46444.86,
-              47275.79
-            ],
-            "b50": [
-              46673.1,
-              47063.21
-            ]
-          }
-        },
-        "done": [
-          "1h"
-        ]
-      },
       {
         "symbol": "BTCUSD",
         "ts": 1798875900000,
@@ -43956,26 +43922,60 @@
             ]
           }
         },
+        "done": [
+          "1h"
+        ]
+      },
+      {
+        "symbol": "BTCUSD",
+        "ts": 1798886700000,
+        "price": 47122.21,
+        "h": {
+          "1h": {
+            "p_up": 0.4859,
+            "lean": "none",
+            "b80": [
+              46893.33,
+              47349.16
+            ],
+            "b50": [
+              47011.3,
+              47235.58
+            ]
+          },
+          "4h": {
+            "p_up": 0.519,
+            "lean": "none",
+            "b80": [
+              46582.27,
+              47654.21
+            ],
+            "b50": [
+              46876.18,
+              47379.46
+            ]
+          }
+        },
         "done": []
       }
     ],
     "score": {
       "BTCUSD:1h": {
-        "n": 726,
-        "hits": 358,
-        "brier": 182.71525960000002,
+        "n": 727,
+        "hits": 359,
+        "brier": 182.94059969000003,
         "lean_n": 286,
         "lean_hits": 145,
         "in80": 576,
         "in50": 379
       },
       "BTCUSD:4h": {
-        "n": 723,
-        "hits": 344,
-        "brier": 182.2457015399999,
-        "lean_n": 286,
-        "lean_hits": 141,
-        "in80": 557,
+        "n": 724,
+        "hits": 345,
+        "brier": 182.4655687499999,
+        "lean_n": 287,
+        "lean_hits": 142,
+        "in80": 558,
         "in50": 347
       }
     },
@@ -55571,6 +55571,22 @@
         "p_up": 0.4948,
         "up": 0,
         "in80": 1
+      },
+      {
+        "symbol": "BTCUSD",
+        "ts": 1798872300000,
+        "h": "4h",
+        "p_up": 0.5311,
+        "up": 1,
+        "in80": 1
+      },
+      {
+        "symbol": "BTCUSD",
+        "ts": 1798883100000,
+        "h": "1h",
+        "p_up": 0.5253,
+        "up": 1,
+        "in80": 0
       }
     ]
   },
